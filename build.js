@@ -23,6 +23,11 @@ function vevent(m){const x=/(\d+):(\d+) (AM|PM)/.exec(m.t);const head=(m.h||m.ti
 const idx=[];
 for(const cb of Object.keys(D.BOARDS).map(Number)){const ms=D.MEETINGS.filter(m=>m.cb===cb&&m.d>=today);
  const L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//NYC Community Board Meetings//EN','CALSCALE:GREGORIAN','METHOD:PUBLISH',`X-WR-CALNAME:${esc(bname(cb)+' meetings')}`,`X-WR-CALDESC:${esc('Upcoming public meetings of '+bname(cb)+' ('+D.BOARDS[cb].n+'). Updated weekly.')}`,'X-WR-TIMEZONE:America/New_York','REFRESH-INTERVAL;VALUE=DURATION:PT12H','X-PUBLISHED-TTL:PT12H',...ms.flatMap(vevent),'END:VCALENDAR'];
- fs.writeFileSync(path.join(out,'cal',cb+'.ics'),L.map(fold).join('\r\n')+'\r\n');idx.push(`<li><a href="cal/${cb}.ics">${bname(cb)}</a> (${ms.length} upcoming)</li>`)}
-fs.writeFileSync(path.join(out,'index.html'),`<!doctype html><meta charset="utf-8"><title>NYC community board calendar feeds</title><h1>NYC community board calendar feeds</h1><p>Data updated ${D.UPDATED}. Subscribe to a feed in your calendar app to get every upcoming meeting for that board.</p><ul>${idx.join('')}</ul>`);
+ fs.writeFileSync(path.join(out,'cal',cb+'.ics'),L.map(fold).join('\r\n')+'\r\n');idx.push(`<li><a href="${cb}.ics">${bname(cb)}</a> (${ms.length} upcoming)</li>`)}
+fs.writeFileSync(path.join(out,'cal','index.html'),`<!doctype html><meta charset="utf-8"><title>NYC community board calendar feeds</title><h1>NYC community board calendar feeds</h1><p>Data updated ${D.UPDATED}. Subscribe to a feed in your calendar app to get every upcoming meeting for that board.</p><ul>${idx.join('')}</ul>`);
+// The meeting finder page itself, served at the site root.
+const site=path.join(__dirname,'site.html');
+if(fs.existsSync(site)){let h=fs.readFileSync(site,'utf8');const gc=(process.env.GOATCOUNTER_CODE||'').trim();
+ if(gc)h=h.replace('<!--ANALYTICS-->',`<script data-goatcounter="https://${gc}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>`);
+ fs.writeFileSync(path.join(out,'index.html'),h);fs.copyFileSync(path.join(__dirname,'data.js'),path.join(out,'data.js'))}
 console.log('built',idx.length,'feeds');
