@@ -468,7 +468,7 @@ document.addEventListener("click",e=>{const op=document.querySelectorAll("detail
 function cmtText(m,hit){const p=plain(m);return`Hello ${bname(m.cb)},\n\nI live near ${BOARDS[m.cb].n.split(",")[0]} and care about ${(hit[0]||"this").toLowerCase()}. I'm writing about: ${p.head}.\n\n(Add a sentence or two on how this affects you and what you'd like the board to do.)\n\nThank you,\n(Your name)`}
 function whenLine(m){return`${esc(rel(m.d))} <span>${esc(m.t.replace(":00",""))}</span>`}
 function setView(v){const w=document.getElementById("wrap");if(w.dataset.v===v)return;w.dataset.v=v;document.querySelectorAll("#vt button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===v));const vt=document.getElementById("vt");if(vt.getBoundingClientRect().top<0)vt.scrollIntoView({block:"start"})}
-document.getElementById("vt").addEventListener("click",e=>{const b=e.target.closest("button");if(b)setView(b.dataset.v)});
+document.getElementById("vt").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const fresh=!document.getElementById("start").hidden;if(fresh)run(false);setView(b.dataset.v);if(fresh)document.getElementById("vt").scrollIntoView({behavior:"smooth",block:"start"})});
 document.getElementById("lq").onclick=()=>{const l=document.getElementById("lg"),q=document.getElementById("lq");l.hidden=!l.hidden;q.setAttribute("aria-expanded",!l.hidden)};
 function topicSet(){return new Set(ints.size?MEETINGS.filter(m=>m.d>=TODAY&&rel2(m).s>0).map(m=>m.id):[])}
 function run(scroll){const z=document.getElementById("zip2").value.trim();st.zip=z;st.zipCbs=ZIPS[z]||null;st.zc=ZLL[z]||null;st.board=null;st.sel=null;st.allTp=false;pop.hidden=true;
