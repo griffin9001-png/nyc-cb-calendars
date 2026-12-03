@@ -222,6 +222,15 @@ details.cal.sub summary::before{content:none}
 .tile .em{font-size:16px;margin:0}
 .start .where{margin-top:12px}
 @media(max-width:600px){.tiles{gap:5px}.tile{min-height:34px;padding:0 10px;font-size:13px;gap:5px}.tile .em{font-size:14px}.intro{font-size:15px}.top{padding-bottom:6px}}
+.shh{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
+.tlink{font-size:13px;font-weight:600;color:var(--acc);text-decoration:underline;text-underline-offset:3px}
+.topics{padding:28px max(4vw,16px) 8px;border-top:1px solid var(--line);margin-top:18px}
+.topics h2{font-weight:800;font-size:clamp(22px,3vw,30px);line-height:1.1;margin:0 0 6px}
+.topics .lead{max-width:62em}
+.tdl{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:0 28px;margin:12px 0 14px;max-width:1100px}
+.tdl div{border-top:1px solid color-mix(in srgb,var(--line) 35%,transparent);padding:10px 0}
+.tdl dt{font-weight:700;font-size:15px}.tdl dd{margin:2px 0 0;font-size:14px;line-height:1.45}.tdl .inc{color:var(--mute)}
+@media(max-width:820px){#topics,#start,#sum{scroll-margin-top:62px}}
 </style>
 </head>
 <body>
@@ -231,7 +240,7 @@ details.cal.sub summary::before{content:none}
 </header>
 <section class="start" id="start" aria-labelledby="sh">
 <div class="where zf"><label class="fld">Where do you live or spend most of your time? (ZIP code)<input type="text" id="zip2" inputmode="numeric" maxlength="5" placeholder="11211" autocomplete="postal-code"></label></div>
-<h2 id="sh">What do you care about?</h2>
+<div class="shh"><h2 id="sh">What do you care about?</h2><a href="#topics" class="tlink" id="tlink">What these mean ↓</a></div>
 <p class="lead">Pick any that apply. We'll put those meetings first.</p>
 <div class="tiles" id="tiles" role="group" aria-label="Interests"></div>
 <div class="where"><button type="button" id="go">Show me what's coming up</button><button type="button" class="skip" id="skip">Skip, show everything</button></div>
@@ -261,6 +270,12 @@ details.cal.sub summary::before{content:none}
 </div>
 <p class="jtip">Tip: attend a few meetings before you apply. If you want a City Council member to nominate you, contact their office after you submit your application.</p>
 </details>
+</section>
+<section class="topics" id="topics" aria-labelledby="th">
+<h2 id="th">What each topic covers</h2>
+<p class="lead">Community boards advise the city. They don't make final decisions, but their votes and comments carry weight with the agencies and officials who do. Here is what comes up under each topic.</p>
+<dl class="tdl" id="tdl"></dl>
+<a href="#start" class="tlink" id="tback">↑ Back to topics</a>
 </section>
 <p class="note" id="note"></p>
 <script src="data.js"></script>
@@ -406,6 +421,23 @@ document.getElementById("rad").addEventListener("change",e=>{st.rad=+e.target.va
 const ints=new Set();const tiles=document.getElementById("tiles");
 tiles.innerHTML=INTERESTS.map(i=>`<button type="button" class="tile" data-i="${i.id}" aria-pressed="false" title="${esc(i.s)}"><span class="em" aria-hidden="true">${i.e||""}</span>${esc(i.l)}</button>`).join("");
 tiles.addEventListener("click",e=>{const b=e.target.closest(".tile");if(!b)return;const k=b.dataset.i;ints.has(k)?ints.delete(k):ints.add(k);b.setAttribute("aria-pressed",ints.has(k))});
+const TD={rec:"Changes to fields, courts, pools and rec centers, plus requests from leagues and events to use them.",
+parks:"Park renovations, new playgrounds, tree plantings, dog runs and how park space gets used.",
+streets:"Bike lanes, bus routes, crosswalks, traffic signals, parking rules and subway station work.",
+housing:"Affordable housing plans, rent and tenant protections, and conditions in existing buildings.",
+build:"Proposals to build something new, build taller than the rules allow, or change what a property can be used for. Boards vote on many of these before the city decides.",
+historic:"Changes to buildings in landmark districts, such as new windows, storefronts or additions, which need the city's approval.",
+env:"Flooding, pollution cleanups, waterfront projects, clean energy and climate plans.",
+clean:"Garbage and recycling pickup, litter, rats and street cleaning.",
+safety:"Police precinct updates, crime concerns, and fire and emergency services.",
+bars:"Liquor license applications, outdoor dining and late-night noise. Boards weigh in before the state decides on a license.",
+biz:"Small businesses, street vendors, factories and warehouses, and the jobs they bring.",
+arts:"Museums, theaters, public art, and permits for street fairs and festivals.",
+kids:"Schools, libraries and after-school programs.",
+health:"Hospitals and clinics, senior centers, shelters and food pantries."};
+document.getElementById("tdl").innerHTML=INTERESTS.map(i=>`<div><dt><span aria-hidden="true">${i.e||""}</span> ${esc(i.l)}</dt><dd>${esc(TD[i.id]||"")}</dd></div>`).join("");
+document.getElementById("tback").onclick=e=>{e.preventDefault();const st0=document.getElementById("start");if(st0.hidden)document.getElementById("edit").click();else st0.scrollIntoView({behavior:"smooth",block:"start"})};
+document.getElementById("tlink").onclick=e=>{e.preventDefault();document.getElementById("topics").scrollIntoView({behavior:"smooth",block:"start"})};
 function hd(m){const h=m.h||m.title,i=h.indexOf(": agenda not posted");return i<0?esc(h):esc(h.slice(0,i))+' <span class="np">agenda not posted yet</span>'}
 const shay=m=>(m.title+" "+m.sum.join(" ")+" "+m.items.join(" ")+" "+m.tags.join(" ")+" "+m.kw.join(" ")).toLowerCase();
 const hood=cb=>BOARDS[cb].n.replace(/\s*\([^)]*\)/g,"").split(",").map(s=>s.trim()).slice(0,2).join(" & ");
