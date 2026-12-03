@@ -370,9 +370,9 @@ function render(){renderJoin();queueMicrotask(drawSubj);document.getElementById(
  const side=document.getElementById("side");let h="";
  const radTxt=st.rad>0?`within ${st.rad===0.5?"½":st.rad} mi`:"at any distance";
  if(st.board){const b=BOARDS[st.board];h+=`<div class="bcard"><button type="button" class="lnk" id="bclr">← All meetings</button><h2>${esc(bname(st.board))}</h2><p>${esc(b.n)}</p><p>${b.office?esc(b.office):""}${b.phone?" · "+esc(b.phone):""}${b.url?` · <a href="${esc(b.url)}" target="_blank" rel="noopener">Board website</a>`:""}</p>${subMenu([st.board])}</div>`}
- else if(st.zc){h+=`<div class="bcard"><h2>${nIn} meeting${nIn===1?"":"s"} ${radTxt} of ${esc(st.zip)}</h2>${st.zipCbs?`<p>Your board: ${esc(st.zipCbs.slice(0,2).map(c=>bname(c)+" ("+hood(c)+")").join(", "))}</p>${subMenu(st.zipCbs.slice(0,1))}`:`<p>This ZIP is outside ${BORO_LIST}; showing the nearest meetings we cover.</p>`}</div>`}
+ else if(st.zc){h+=`<div class="bcard"><h2>${nIn} meeting${nIn===1?"":"s"}</h2>${st.zipCbs?`<p>Your board: ${esc(st.zipCbs.slice(0,2).map(c=>bname(c)+" ("+hood(c)+")").join(", "))}</p>${subMenu(st.zipCbs.slice(0,1))}`:`<p>This ZIP is outside ${BORO_LIST}; showing the nearest meetings we cover.</p>`}</div>`}
  else if(st.zip){h+=`<div class="bcard"><h2>We don't recognize ZIP ${esc(st.zip)}</h2><p>Enter a New York City ZIP code. Showing all meetings.</p></div>`}
- else h+=`<div class="bcard"><h2>${vis.length} upcoming meetings</h2><p class="hint">Across ${BORO_LIST}. Add your ZIP code to see the ones near you.</p></div>`;
+ else h+=`<div class="bcard"><h2>${vis.length} meeting${vis.length===1?"":"s"}</h2><p class="hint">Across ${BORO_LIST}. Add your ZIP code to see the ones near you.</p></div>`;
  const RADS=[0.5,1,2,3,5,0],upAll=MEETINGS.filter(m=>m.d>=TODAY&&(!st.board||m.cb===st.board));
  const within=(r,f)=>upAll.filter(m=>(!st.zc||r===0||dmi(m.ll,st.zc)<=r)&&f(m)).length;
  const nextR=f=>st.zc&&st.rad>0&&!st.board?RADS.filter(r=>r===0||r>st.rad).find(r=>within(r,f)>0):undefined;
