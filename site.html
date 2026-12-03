@@ -159,10 +159,63 @@ details.cal.sub summary{background:var(--ink);color:var(--card)}
 details.cal .calm .subn{margin:4px 10px 6px;font-size:12.5px;color:var(--mute);line-height:1.4}
 details.cal .calm button.cpy{text-align:left;padding:9px 10px;border:0;border-radius:6px;background:none;color:var(--ink);font:inherit;font-size:14px;cursor:pointer}
 details.cal .calm button.cpy:hover{background:color-mix(in srgb,var(--ink) 10%,transparent)}
+:root{--pin:light-dark(#5d6b73,#9fb0b8)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{background:transparent;border:0;color:var(--ink);text-decoration:underline;text-underline-offset:3px;font-weight:600}
+.sum{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;padding:2px max(4vw,16px) 16px;font-size:16px}
+.sum[hidden],.rl[hidden]{display:none}
+.sum select{height:38px;font-size:15px}
+.lnk{background:none;border:0;color:var(--acc);padding:0 4px;min-height:36px;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.wrap{grid-template-columns:minmax(330px,1fr) minmax(0,1.5fr);border-top:1px solid var(--line)}
+.side{border-left:0;border-right:1px solid var(--line);max-height:680px}
+.mapbox{min-height:680px}
+.bcard{border-bottom:1px solid color-mix(in srgb,var(--line) 35%,transparent)}
+.bcard .lnk{padding:0;min-height:28px;margin-bottom:2px}
+.bcard a{color:var(--acc);font-weight:600}
+.sec{padding:16px 16px 4px;font-weight:800;font-size:14px;color:var(--ink);display:flex;gap:8px;align-items:baseline}.sec span{font-weight:400;color:var(--mute)}
+.mt{grid-template-columns:78px minmax(0,1fr);padding:11px 16px}
+.tm{font-size:14px;font-weight:700;line-height:1.3;white-space:normal}.tm span{display:block;font-weight:400;color:var(--mute);font-size:13px}
+.mt h3{font-size:16px;font-weight:600}
+.smore{margin:2px 12px 8px}
+.empty{padding:12px 16px;margin:0}
+.zb select{height:44px;font-size:14px;border-color:var(--line);width:auto}
+.lq{position:absolute;left:12px;bottom:12px;width:36px;min-height:36px;padding:0;border-radius:50%;background:var(--card);color:var(--ink);border-color:var(--line);font-weight:800}
+.legend{bottom:56px}.legend[hidden]{display:none}
+.vt{display:none}
+.pop .why{margin:6px 0;font-size:14px;line-height:1.45}
+.pop .sch{font-size:13px;color:var(--mute);margin:6px 0 0}
+.pop .first{font-size:12.5px;color:var(--mute);margin:12px 0 0;line-height:1.4}
+.pop h3{font-size:17px;font-weight:700;margin:10px 0 2px}
+.pop .cmt textarea{min-height:130px}
+.pop .cmt .btn{background:var(--ink);color:var(--card);padding:8px 12px;border-radius:8px;text-decoration:none;font-size:14px}
+.pop .cmt button.cp{min-height:36px;font-size:14px}.pop .cpd{font-size:13px;color:var(--mute)}
+details.cal summary::before{content:none}
+details.cal.mo summary{background:transparent}
+details.cal .calm button.ma{text-align:left;padding:9px 10px;border:0;border-radius:6px;background:none;color:var(--ink);font:inherit;font-size:14px;min-height:0;font-weight:400;cursor:pointer}
+details.cal .calm button.ma:hover{background:color-mix(in srgb,var(--ink) 10%,transparent)}
+.ja{border:0;border-top:1px solid color-mix(in srgb,var(--line) 35%,transparent);border-radius:0;background:transparent;padding:12px 0}
+.japply{grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0 28px;max-width:1100px}
+.jh{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:6px}.jh h3{margin:0}.ja .st{margin:0}
+.js{border:0;background:transparent;padding:0}
+.jmore{margin-top:12px}.jmore summary{cursor:pointer;font-weight:700;color:var(--acc);min-height:36px;display:flex;align-items:center}
+@media(max-width:820px){
+.vt{display:flex;position:sticky;top:0;z-index:20;gap:4px;padding:8px max(4vw,12px);background:color-mix(in srgb,var(--sea) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.vt button{flex:1;min-height:40px;border-radius:20px;background:var(--card);color:var(--ink);border:1.5px solid var(--ink)}
+.vt button[aria-pressed=true]{background:var(--ink);color:var(--card)}
+.wrap{grid-template-columns:minmax(0,1fr);border-top:0}
+.side{border-right:0;border-top:0;max-height:none}
+.mapbox{min-height:0;height:72vh}
+.wrap[data-v=list] .mapbox{position:absolute;left:-300vw;top:0;width:100vw}
+.wrap[data-v=map] .side{display:none}
+.pop,.pop:not(.moved){position:fixed;left:8px!important;right:8px;top:auto!important;bottom:8px;width:auto;max-height:74vh;z-index:30;box-shadow:0 -4px 30px rgb(0 0 0/.25);padding:12px 14px 14px}
+.pop .grip{display:none}
+}
+details.cal.sub summary::before{content:none}
+.pop .first{background:none;padding:0}
+#pop details.cal .calm a{font-weight:400;font-size:14px;color:var(--ink);text-decoration:none}
 </style>
 </head>
 <body>
-<nav class="jump" aria-label="Jump to"><a href="#top" data-j="top">Start</a><a href="#mb" data-j="mb">Map</a><a href="#side" data-j="side">List</a><a href="#join" data-j="join">Join</a></nav>
 <header class="top" id="top">
 <h1>Find your New York Community Board Meeting</h1>
 <p class="intro">Community board decisions impact every aspect of your daily life as a New Yorker, from housing affordability, to park renovations, to street safety, and more. See what is on the calendar next, find meetings that matter to you, and make your voice heard.</p>
@@ -170,40 +223,35 @@ details.cal .calm button.cpy:hover{background:color-mix(in srgb,var(--ink) 10%,t
 <section class="start" id="start" aria-labelledby="sh">
 <div class="where zf"><label class="fld">Where do you live or spend most of your time? (ZIP code)<input type="text" id="zip2" inputmode="numeric" maxlength="5" placeholder="11211" autocomplete="postal-code"></label></div>
 <h2 id="sh">What do you care about?</h2>
-<p class="lead">Pick anything that matters to you. We'll show the meetings where it's on the table.</p>
+<p class="lead">Pick anything that matters to you. We'll put those meetings first.</p>
 <div class="tiles" id="tiles" role="group" aria-label="Interests"></div>
-<div class="where"><button type="button" id="go">Show me what's coming up</button><a href="#browse" class="skip" id="skip">Just show me the map</a></div>
+<div class="where"><button type="button" id="go">Show me what's coming up</button><button type="button" class="skip" id="skip">Skip, show everything</button></div>
 </section>
-<section class="foryou" id="foryou" hidden aria-live="polite"></section>
-<h2 class="bh" id="browse">Browse every meeting</h2>
-<form class="ctl" id="f">
-<label class="fld">ZIP code<input type="text" id="zip" inputmode="numeric" maxlength="5" placeholder="11211" autocomplete="postal-code"></label>
-<label class="fld">Distance<select id="rad"><option value="0.5">Within ½ mi</option><option value="1" selected>Within 1 mi</option><option value="2">Within 2 mi</option><option value="3">Within 3 mi</option><option value="5">Within 5 mi</option><option value="0">Any distance</option></select></label>
-<label class="fld q">Interests<input type="text" id="q" placeholder="tennis, bike lanes, new buildings"></label>
-<button type="submit">Find meetings</button>
-<button type="button" class="ghost" id="clr">Clear</button>
-</form>
-<div class="chips" id="chips" role="group" aria-label="Committee topics"></div>
-<main class="wrap">
+<div class="sum" id="sum" hidden><span id="sumt"></span><label class="rl" id="rl"><span class="vh">Distance</span><select id="rad"><option value="0.5">Within ½ mi</option><option value="1" selected>Within 1 mi</option><option value="2">Within 2 mi</option><option value="3">Within 3 mi</option><option value="5">Within 5 mi</option><option value="0">Any distance</option></select></label><button type="button" class="lnk" id="edit">Edit</button></div>
+<div class="vt" id="vt" role="group" aria-label="View"><button type="button" data-v="list" aria-pressed="true">List</button><button type="button" data-v="map" aria-pressed="false">Map</button></div>
+<main class="wrap" id="wrap" data-v="list">
+<aside class="side" id="side" aria-live="polite"></aside>
 <div class="mapbox" id="mb">
 <svg id="map" role="img" aria-label="Map of New York City community districts with community board meeting locations"></svg>
 <div class="mode" role="group" aria-label="Map view"><button type="button" data-m="mtg" aria-pressed="true">Meeting places</button><button type="button" data-m="subj" aria-pressed="false">What's discussed</button></div>
-<div class="zb"><button type="button" id="zi" aria-label="Zoom in">+</button><button type="button" id="zo" aria-label="Zoom out">−</button><button type="button" class="wide" id="zmn">Manhattan</button><button type="button" class="wide" id="zbk">Brooklyn</button><button type="button" class="wide" id="zqn">Queens</button><button type="button" class="wide" id="zbx">Bronx</button><button type="button" class="wide" id="zall">City</button></div>
-<div class="pop" id="pop" hidden role="dialog" aria-label="Meeting details" title="Drag to move"></div>
-<div class="legend"><b>Pins</b><div class="lg"><span class="dot" style="background:var(--ink)"></span>Posted notice or calendar</div><div class="lg"><span class="dot" style="background:#257de0;border-radius:3px"></span>Full board meeting</div><div class="lg"><span class="ring"></span>From the board's regular schedule</div><div class="lg"><span class="dot" style="background:var(--mute);width:16px;height:16px"></span><span class="dot" style="background:var(--mute);width:8px;height:8px"></span>Bigger = sooner</div></div>
+<div class="zb"><button type="button" id="zi" aria-label="Zoom in">+</button><button type="button" id="zo" aria-label="Zoom out">−</button><select id="zt" aria-label="Zoom to"><option value="">Zoom to…</option><option value="near">Near me</option><option value="1">Manhattan</option><option value="3">Brooklyn</option><option value="4">Queens</option><option value="2">Bronx</option><option value="all">Whole city</option></select></div>
+<div class="pop" id="pop" hidden role="dialog" aria-label="Meeting details"></div>
+<button type="button" class="lq" id="lq" aria-label="What the pins mean" aria-expanded="false">?</button>
+<div class="legend" id="lg" hidden><div class="lg"><span class="dot" style="background:var(--acc)"></span>On your topics</div><div class="lg"><span class="dot" style="background:var(--pin)"></span>Other meetings</div><div class="lg"><span class="dot" style="background:var(--mute);width:16px;height:16px"></span><span class="dot" style="background:var(--mute);width:8px;height:8px"></span>Bigger = sooner</div></div>
 </div>
-<aside class="side" id="side" aria-live="polite"></aside>
 </main>
 <section class="join" id="join" aria-labelledby="jh">
 <h2 id="jh">Get a seat at the table</h2>
-<p class="lead">Each community board has up to 50 neighbors who volunteer. They review what's coming to the area and tell the city what they support. You don't need any experience, and there are three ways to get involved.</p>
-<div class="jsteps">
-<div class="js"><div class="jn">1</div><h3>Show up</h3><p>Every board and committee meeting is open to the public. Full board meetings set aside time when anyone can speak. Pick any meeting on this page.</p></div>
-<div class="js"><div class="jn">2</div><h3>Join a committee</h3><p>Many boards let residents serve on a committee as a <b>public member</b>. You help discuss issues and shape recommendations, but you don't vote at the full board. Ask your board's office how to join.</p></div>
-<div class="js"><div class="jn">3</div><h3>Become a board member</h3><p>Open to New Yorkers 16 and older who live, work or go to school in the district. The Borough President appoints members, half of them nominated by local City Council members. Terms last two years and are unpaid. Expect a monthly board meeting plus at least one committee, often 6 to 8 hours a month.</p></div>
-</div>
+<p class="lead">Each community board has up to 50 volunteer neighbors who review what's coming to the area and tell the city what they support. No experience needed.</p>
 <div class="japply" id="japply"></div>
-<p class="jtip">Tip: attending a few meetings before you apply helps. If you want a City Council member to nominate you, contact their office after you submit your application.</p>
+<details class="jmore"><summary>Learn more about getting involved</summary>
+<div class="jsteps">
+<div class="js"><div class="jn">1</div><h3>Show up</h3><p>Every board and committee meeting is open to the public. Full board meetings set aside time when anyone can speak.</p></div>
+<div class="js"><div class="jn">2</div><h3>Join a committee</h3><p>Many boards let residents serve on a committee as a <b>public member</b>. You help shape recommendations but don't vote at the full board. Ask your board's office how to join.</p></div>
+<div class="js"><div class="jn">3</div><h3>Become a board member</h3><p>Open to New Yorkers 16 and older who live, work or go to school in the district. The Borough President appoints members, half of them nominated by local City Council members. Terms last two years and are unpaid; expect 6 to 8 hours a month.</p></div>
+</div>
+<p class="jtip">Tip: attend a few meetings before you apply. If you want a City Council member to nominate you, contact their office after you submit your application.</p>
+</details>
 </section>
 <p class="note" id="note"></p>
 <script src="data.js"></script>
@@ -226,12 +274,10 @@ MEETINGS.forEach((m,i)=>{m.id=i;m.cat=GRP[m.cat]||m.cat;m.cats=[...new Set([m.ca
 const groups={};MEETINGS.forEach(m=>{const k=m.ll.join();(groups[k]=groups[k]||[]).push(m)});
 Object.values(groups).forEach(g=>g.forEach((m,i)=>{const p=px([m.ll[1],m.ll[0]]);if(g.length>1){const a=i/g.length*2*Math.PI;p[0]+=Math.cos(a)*2;p[1]+=Math.sin(a)*2}m.p=p}));
 const st={zip:"",q:"",cats:new Set(),board:null,sel:null,zipCbs:null,zc:null,rad:1};
-const chips=document.getElementById("chips");
-chips.innerHTML=Object.entries(CATS).map(([k,v])=>`<button type="button" class="chip" data-k="${k}" aria-pressed="false"><i style="background:${v.c};border-radius:${k==="board"?"3px":"50%"}"></i>${v.e?`<span aria-hidden="true">${v.e}</span>`:""}${esc(v.l)}</button>`).join("");
-chips.addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;const k=b.dataset.k;st.cats.has(k)?st.cats.delete(k):st.cats.add(k);b.setAttribute("aria-pressed",st.cats.has(k));render()});
+
 function terms(){const t=st.q.toLowerCase().split(/[,;]+|\s{2,}/).map(s=>s.trim()).filter(Boolean);return t.map(w=>[w,...(SYN[w]||SYN[w.replace(/s$/,"")]||[])])}
 function matchQ(m){const T=terms();if(!T.length)return{ok:true,hit:[]};const hit=[];T.forEach(g=>{const f=g.find(w=>m.hay.includes(w));if(f)hit.push(f)});return{ok:hit.length>0,hit}}
-function visible(m){if(m.d<TODAY)return false;if(st.zc&&st.rad>0&&dmi(m.ll,st.zc)>st.rad)return false;if(st.board&&m.cb!==st.board)return false;if(st.cats.size&&!m.cats.some(c=>st.cats.has(c)))return false;return matchQ(m).ok}
+function visible(m){if(m.d<TODAY)return false;if(st.zc&&st.rad>0&&dmi(m.ll,st.zc)>st.rad)return false;if(st.board&&m.cb!==st.board)return false;return true}
 const svg=d3.select("#map"),root=svg.append("g"),gD=root.append("g"),gS=root.append("g").style("pointer-events","none"),gB=root.append("g").style("pointer-events","none"),gX=root.append("g"),gL=root.append("g"),gP=root.append("g");
 const feats=Object.entries(CD).map(([k,rings])=>{const code=+k,boro=Math.floor(code/100),num=code%100;const pr=rings.map(r=>r.map(px));const d=pr.map(r=>"M"+r.map(p=>p[0].toFixed(2)+","+p[1].toFixed(2)).join("L")+"Z").join("");let big=pr[0];pr.forEach(r=>{if(Math.abs(d3.polygonArea(r))>Math.abs(d3.polygonArea(big)))big=r});return{code,boro,num,d,c:d3.polygonCentroid(big),joint:num>18}});
 gD.selectAll("path").data(feats).join("path").attr("d",f=>f.d).attr("class","dist").attr("fill-rule","evenodd").style("stroke","none").style("cursor",f=>COV.has(f.boro)&&!f.joint?"pointer":"default").on("click",(e,f)=>{if(!COV.has(f.boro)||f.joint)return;st.board=st.board===f.code?null:f.code;st.sel=null;pop.hidden=true;render();if(st.board){zoomTo(feats.filter(x=>x.code===st.board),0.12,true);const nx=MEETINGS.filter(m=>m.cb===st.board&&m.d>=TODAY&&visible(m)).sort((a,b)=>a.d.localeCompare(b.d)||tm(a.t)-tm(b.t))[0];if(nx){st.sel=nx.id;render();openPop(nx)}}});
@@ -242,58 +288,71 @@ gL.selectAll("text").data(feats.filter(f=>COV.has(f.boro)&&!f.joint)).join("text
 const zoom=d3.zoom().scaleExtent([0.5,40]).on("zoom",e=>{root.attr("transform",e.transform);const k=e.transform.k;gB.select("text.si").attr("font-size",20/k+"px").attr("stroke-width",4/k);gS.style("opacity",k>1.6?1:0.55);gL.selectAll("text").attr("font-size",13/k+"px").style("opacity",k>0.9?1:0);gP.selectAll("rect.pin").each(function(){sz(this,k)});gX.selectAll("circle.halo").attr("r",16/k);gX.selectAll("g.sub").each(function(x){d3.select(this).select(".emo").attr("transform",`translate(${x.c[0]},${x.c[1]}) scale(${1/k})`)});gX.selectAll("text.lbl").attr("font-size",12/k+"px").attr("stroke-width",3/k+"px").style("display",function(){return st.mode==="subj"&&k>7&&st.sel===null?null:"none"});placePop()});
 svg.call(zoom).on("dblclick.zoom",null);
 function bbox(fs){let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;fs.forEach(f=>{d3.select(gD.selectAll("path").filter(d=>d===f).node());const b=gD.selectAll("path").filter(d=>d===f).node().getBBox();x0=Math.min(x0,b.x);y0=Math.min(y0,b.y);x1=Math.max(x1,b.x+b.width);y1=Math.max(y1,b.y+b.height)});return[x0,y0,x1,y1]}
-function zoomTo(fs,pad=0.12,top=false){const n=svg.node(),W=n.clientWidth,H0=n.clientHeight,up=top&&innerWidth<=600,H=up?H0*0.55:H0;if(!W||!H||!fs.length)return;const[x0,y0,x1,y1]=bbox(fs);const k=Math.min(W/((x1-x0)*(1+pad*2)),H/((y1-y0)*(1+pad*2)));svg.transition().duration(500).call(zoom.transform,d3.zoomIdentity.translate(W/2-k*(x0+x1)/2,(up?H0*0.3:H/2)-k*(y0+y1)/2).scale(k))}
+function zoomTo(fs,pad=0.12,top=false){const n=svg.node(),W=n.clientWidth,H0=n.clientHeight,up=top&&innerWidth<=820,H=up?H0*0.55:H0;if(!W||!H||!fs.length)return;const[x0,y0,x1,y1]=bbox(fs);const k=Math.min(W/((x1-x0)*(1+pad*2)),H/((y1-y0)*(1+pad*2)));svg.transition().duration(500).call(zoom.transform,d3.zoomIdentity.translate(W/2-k*(x0+x1)/2,(up?H0*0.3:H/2)-k*(y0+y1)/2).scale(k))}
 const BK=()=>feats.filter(f=>COV.has(f.boro));
 document.getElementById("zi").onclick=()=>svg.transition().call(zoom.scaleBy,1.6);
 document.getElementById("zo").onclick=()=>svg.transition().call(zoom.scaleBy,1/1.6);
-document.getElementById("zbk").onclick=()=>zoomTo(feats.filter(f=>f.boro===3),0.04);document.getElementById("zbx").onclick=()=>zoomTo(feats.filter(f=>f.boro===2),0.03);document.getElementById("zqn").onclick=()=>zoomTo(feats.filter(f=>f.boro===4),0.03);document.getElementById("zmn").onclick=()=>zoomTo(feats.filter(f=>f.boro===1),0.1);
-document.getElementById("zall").onclick=()=>zoomTo(feats,0.03);
+document.getElementById("zt").onchange=e=>{const v=e.target.value;e.target.value="";if(!v)return;if(v==="near"){if(st.zc)fitRad();else zoomTo(BK(),0.04)}else if(v==="all")zoomTo(feats,0.03);else{const b=+v;zoomTo(feats.filter(f=>f.boro===b),b===1?0.1:b===3?0.04:0.03)}};
 function fmtDay(d){const dt=new Date(d+"T12:00:00");const s=dt.toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric"});return d===TODAY?"Tonight · "+s:s}
-function sz(el,k){const m=el.__data__,r=(+el.dataset.r)/k,sq=m.cat==="board";el.setAttribute("x",m.p[0]-r);el.setAttribute("y",m.p[1]-r);el.setAttribute("width",2*r);el.setAttribute("height",2*r);el.setAttribute("rx",sq?r*0.28:r);el.setAttribute("stroke-width",(+el.dataset.sw)/k)}
+function sz(el,k){const m=el.__data__,r=(+el.dataset.r)/k,sq=false;el.setAttribute("x",m.p[0]-r);el.setAttribute("y",m.p[1]-r);el.setAttribute("width",2*r);el.setAttribute("height",2*r);el.setAttribute("rx",sq?r*0.28:r);el.setAttribute("stroke-width",(+el.dataset.sw)/k)}
 function pr(m){const n=Math.round((new Date(m.d+"T12:00:00")-new Date(TODAY+"T12:00:00"))/864e5);return n<=1?11:n<=3?8.5:n<=7?6.5:n<=14?5.5:4.5}
-function renderJoin(){const el=document.getElementById("japply");if(!el||typeof JOIN==="undefined")return;const mine=(st.zipCbs||[]).filter(c=>BOARDS[c]);const boros=Object.keys(JOIN);const today=TODAY;
-el.innerHTML=boros.map(b=>{const j=JOIN[b];const open=j.open&&(!j.deadline||j.deadline>=today);const yb=mine.filter(c=>BOARDS[c].boro===b);
-const dl=j.deadline?new Date(j.deadline+"T12:00:00").toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"}):"";
-return `<div class="ja${yb.length?" yours":""}"><span class="st ${open?"o":"c"}">${open?"Applications open"+(dl?" until "+esc(dl):""):"Applications closed for now"}</span><h3>${esc(b)} boards</h3><p>${esc(open||!j.open?j.note:"The application deadline has passed. Check back for the next round.")}</p>${yb.map(c=>{const B=BOARDS[c];return `<p class="yb"><b>Your board: ${esc(bname(c))}</b> (${esc(hood(c))})<br>${esc(B.phone)} · <a href="mailto:${esc(B.email)}">${esc(B.email)}</a></p>`}).join("")}<a class="btn" href="${esc(j.url)}" target="_blank" rel="noopener">${open?"Apply through the "+esc(j.who):"See the "+esc(j.who)+"'s page"}</a></div>`}).join("");}
+function renderJoin(){const el=document.getElementById("japply");if(!el||typeof JOIN==="undefined")return;const mine=(st.zipCbs||[]).filter(c=>BOARDS[c]);const myB=[...new Set(mine.map(c=>BOARDS[c].boro))].filter(b=>JOIN[b]);const boros=myB.length?myB:Object.keys(JOIN);
+el.innerHTML=boros.map(b=>{const j=JOIN[b];const open=j.open&&(!j.deadline||j.deadline>=TODAY);const yb=mine.filter(c=>BOARDS[c].boro===b);const dl=j.deadline?new Date(j.deadline+"T12:00:00").toLocaleDateString("en-US",{month:"long",day:"numeric"}):"";
+return `<div class="ja"><div class="jh"><h3>${esc(b)}</h3><span class="st ${open?"o":"c"}">${open?"Applications open"+(dl?" until "+esc(dl):""):"Applications closed for now"}</span></div>${myB.length?`<p>${esc(open||!j.open?j.note:"The deadline has passed. Check back for the next round.")}</p>`:""}${yb.map(c=>{const B=BOARDS[c];return `<p class="yb">Your board: <b>${esc(bname(c))}</b> · ${esc(B.phone||"")}${B.email?` · <a href="mailto:${esc(B.email)}">${esc(B.email)}</a>`:""}</p>`}).join("")}<a class="btn" href="${esc(j.url)}" target="_blank" rel="noopener">${open?"Apply":"Application page"}</a></div>`}).join("")}
 function render(){renderJoin();queueMicrotask(drawSubj);document.getElementById("mb").classList.toggle("hasSel",st.sel!==null);
  const vis=MEETINGS.filter(visible);const vs=new Set(vis.map(m=>m.id));
  const hiCb=new Set(st.zipCbs||[]);if(st.board)hiCb.add(st.board);
  gD.selectAll("path").style("fill",f=>f.joint?"var(--park)":!COV.has(f.boro)?"var(--land2)":hiCb.has(f.code)?"var(--hi)":"var(--land)").style("opacity",f=>COV.has(f.boro)||f.joint?1:0.75);
  const k=d3.zoomTransform(svg.node()).k;
- gP.selectAll("rect.pin").data(MEETINGS,m=>m.id).join("rect").attr("class","pin").each(function(m){const on=vs.has(m.id)&&(st.mode!=="subj"||st.sel===m.id||!!m.subj),r=on?(st.mode==="subj"&&st.sel!==m.id?4:pr(m)+(st.sel===m.id?2.5:0)):3,sw=on?(m.st==="schedule"?2.6:1.6):0;this.dataset.r=r;this.dataset.sw=sw}).each(function(){sz(this,k)}).style("fill",m=>!vs.has(m.id)?"var(--mute)":m.st==="schedule"?"var(--card)":CATS[m.cat].c).style("stroke",m=>m.st==="schedule"?CATS[m.cat].c:"var(--ring)").style("opacity",m=>!vs.has(m.id)?0.35:(st.sel!==null&&st.sel!==m.id?0.3:1)).style("cursor","pointer").on("click",(e,m)=>{e.stopPropagation();select(m.id,true)}).sort((a,b)=>vs.has(a.id)-vs.has(b.id)||(a.id===st.sel)-(b.id===st.sel)||b.d.localeCompare(a.d));
+  const tp=topicSet();
+ gP.selectAll("rect.pin").data(MEETINGS,m=>m.id).join("rect").attr("class","pin").each(function(m){const on=vs.has(m.id)&&(st.mode!=="subj"||st.sel===m.id||!!m.subj),r=on?(st.mode==="subj"&&st.sel!==m.id?4:pr(m)+(st.sel===m.id?2.5:0)):3,sw=on?1.6:0;this.dataset.r=r;this.dataset.sw=sw}).each(function(){sz(this,k)}).style("fill",m=>!vs.has(m.id)?"var(--mute)":tp.has(m.id)?"var(--acc)":"var(--pin)").style("stroke","var(--ring)").style("opacity",m=>!vs.has(m.id)?0.25:(st.sel!==null&&st.sel!==m.id?0.3:1)).style("cursor","pointer").on("click",(e,m)=>{e.stopPropagation();select(m.id,true)}).sort((a,b)=>vs.has(a.id)-vs.has(b.id)||tp.has(a.id)-tp.has(b.id)||(a.id===st.sel)-(b.id===st.sel)||b.d.localeCompare(a.d));
  gP.selectAll("rect.pin").selectAll("title").data(m=>[m]).join("title").text(m=>`${cbn(m.cb)} · ${m.title} · ${fmtDay(m.d)}, ${m.t}`);
  const side=document.getElementById("side");let h="";
- const showB=st.board||(st.zipCbs&&st.zipCbs.length===1?st.zipCbs[0]:null);
  const radTxt=st.rad>0?`within ${st.rad===0.5?"½":st.rad} mi`:"at any distance";
- if(st.zc){h+=`<div class="bcard"><h2>${vis.length} meeting${vis.length===1?"":"s"} ${radTxt} of ${esc(st.zip)}</h2><p>${st.zipCbs?"Your board"+(st.zipCbs.length>1?"s":"")+": "+esc(st.zipCbs.map(bname).join(", ")):"This ZIP is outside "+BORO_LIST+"; showing the nearest meetings we cover."}</p>${st.zipCbs?subMenu(st.zipCbs):""}</div>`}
- if(st.board){const b=BOARDS[st.board];h+=`<div class="bcard"><h2>${esc(bname(st.board))}</h2><p>${esc(b.n)}</p><p>${b.office?"Office: "+esc(b.office):""}${b.phone?" · "+esc(b.phone):""}</p><p><a href="${esc(b.url)}" style="color:var(--acc);font-weight:600">Board meeting page</a></p></div>`}
- if(st.zip&&!st.zc)h+=`<div class="bcard"><h2>We don't recognize ZIP ${esc(st.zip)}</h2><p>Enter a New York City ZIP code. Showing all meetings.</p></div>`;
- if(!vis.length&&st.zc&&st.rad>0&&st.rad<5){const nx=[0.5,1,2,3,5].find(r=>r>st.rad);h+=`<div class="empty">No meetings ${radTxt} of ${esc(st.zip)} match. <button type="button" class="ghost" id="wider">Show within ${nx} mi</button></div>`}
- else if(!vis.length){h+=`<div class="empty">No meetings match. Try a broader topic, clear the filters, or check the board page above${showB?"":" for your district"}.</div>`}
- let last="";vis.sort((a,b)=>a.d.localeCompare(b.d)||tm(a.t)-tm(b.t)||a.cb-b.cb).forEach(m=>{if(m.d!==last){h+=`<div class="day">${esc(fmtDay(m.d))}</div>`;last=m.d}const hit=matchQ(m).hit;
-  h+=`<div class="mt${st.sel===m.id?" on":""}" data-id="${m.id}" tabindex="0" role="button"><div class="tm">${esc(m.t.replace(" PM","p").replace(" AM","a").replace("Time TBC","TBC"))}</div><div><h3>${hd(m)}</h3><div class="cm"><span class="dot" style="background:${CATS[m.cat].c}"></span>${esc(m.title)}</div><div class="meta">${st.zc?`<b class="mi">${dmi(m.ll,st.zc).toFixed(1)} mi</b> · `:""}${esc(hood(m.cb).split(" & ")[0])} (${cbn(m.cb)}) · ${esc(m.place)}${m.st==="schedule"?' · <span class="tag">regular schedule, confirm</span>':""}${hit.map(x=>`<span class="tag m">${esc(x)}</span>`).join("")}</div>${kwh(m.kw)}</div></div>`});
- side.innerHTML=h;const wb=document.getElementById("wider");if(wb)wb.onclick=()=>{st.rad=[0.5,1,2,3,5].find(r=>r>st.rad);document.getElementById("rad").value=String(st.rad);saveRad();render();fitRad()};drawRad();
+ if(st.board){const b=BOARDS[st.board];h+=`<div class="bcard"><button type="button" class="lnk" id="bclr">← All meetings</button><h2>${esc(bname(st.board))}</h2><p>${esc(b.n)}</p><p>${b.office?esc(b.office):""}${b.phone?" · "+esc(b.phone):""}${b.url?` · <a href="${esc(b.url)}" target="_blank" rel="noopener">Board website</a>`:""}</p>${subMenu([st.board])}</div>`}
+ else if(st.zc){h+=`<div class="bcard"><h2>${vis.length} meeting${vis.length===1?"":"s"} ${radTxt} of ${esc(st.zip)}</h2>${st.zipCbs?`<p>Your board: ${esc(st.zipCbs.slice(0,2).map(c=>bname(c)+" ("+hood(c)+")").join(", "))}</p>${subMenu(st.zipCbs.slice(0,1))}`:`<p>This ZIP is outside ${BORO_LIST}; showing the nearest meetings we cover.</p>`}</div>`}
+ else if(st.zip){h+=`<div class="bcard"><h2>We don't recognize ZIP ${esc(st.zip)}</h2><p>Enter a New York City ZIP code. Showing all meetings.</p></div>`}
+ else h+=`<div class="bcard"><h2>${vis.length} upcoming meetings</h2><p>Across ${BORO_LIST}. Add your ZIP code to see the ones near you.</p></div>`;
+ const canW=st.zc&&st.rad>0&&st.rad<5,wBtn=canW?` <button type="button" class="lnk" id="wider">Show within ${[0.5,1,2,3,5].find(r=>r>st.rad)} mi</button>`:"";
+ if(!vis.length)h+=`<p class="empty">No meetings ${st.zc?radTxt+" of "+esc(st.zip)+" ":""}are on the calendar yet.${wBtn}</p>`;
+ vis.sort((a,b)=>a.d.localeCompare(b.d)||tm(a.t)-tm(b.t)||a.cb-b.cb);
+ const row=m=>`<div class="mt${st.sel===m.id?" on":""}" data-id="${m.id}" tabindex="0" role="button"><div class="tm">${esc(rel(m.d).replace(",",""))}<span>${esc(m.t.replace(":00","").replace(" PM","pm").replace(" AM","am"))}</span></div><div><h3>${hd(m)}</h3><div class="meta">${esc(hood(m.cb))}${st.zc?` · ${dmi(m.ll,st.zc).toFixed(1)} mi`:""}</div></div></div>`;
+ if(ints.size&&vis.length){const a=vis.filter(m=>tp.has(m.id)),b=vis.filter(m=>!tp.has(m.id)),lim=st.allTp?a.length:3;
+  h+=`<div class="sec">On your topics <span>${a.length}</span></div>`;
+  if(!a.length)h+=`<p class="empty">Nothing ${st.zc?radTxt+" ":""}touches your topics yet. Agendas usually post a few days ahead.${wBtn}</p>`;
+  h+=a.slice(0,lim).map(row).join("");if(a.length>lim)h+=`<button type="button" class="lnk smore" id="smore">Show ${a.length-lim} more on your topics</button>`;
+  if(b.length)h+=`<div class="sec">Other meetings${st.zc?" nearby":""} <span>${b.length}</span></div>`+b.map(row).join("")}
+ else h+=vis.map(row).join("");
+ side.innerHTML=h;
+ const wb=document.getElementById("wider");if(wb)wb.onclick=()=>{st.rad=[0.5,1,2,3,5].find(r=>r>st.rad);document.getElementById("rad").value=String(st.rad);saveRad();render();fitRad()};
+ const sm=document.getElementById("smore");if(sm)sm.onclick=()=>{st.allTp=true;render()};
+ const bc=document.getElementById("bclr");if(bc)bc.onclick=()=>{st.board=null;st.sel=null;pop.hidden=true;render();if(st.zc)fitRad();else zoomTo(BK(),0.04)};
+ drawRad();
 }
 function tm(t){const m=/(\d+):(\d+) (AM|PM)/.exec(t);if(!m)return 9999;return(+m[1]%12+(m[3]==="PM"?12:0))*60+ +m[2]}
 const pop=document.getElementById("pop");
 const mapUrl=(a,cd)=>"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(a.replace(/^CB\d+ office:\s*/,"").replace(/\s*\([^)]*\)/g,"").replace(/,.*$/,"")+", "+(cd&&BOARDS[cd]?city(cd):"New York")+", NY");
 function rel(d){const a=new Date(TODAY+"T12:00:00"),b=new Date(d+"T12:00:00"),n=Math.round((b-a)/864e5);return n===0?"Tonight":n===1?"Tomorrow":b.toLocaleDateString("en-US",{weekday:"short",month:"short",day:"numeric"})}
-function openPop(m){const full=new Date(m.d+"T12:00:00").toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric"});const r=rel(m.d);pop.innerHTML=`<button type="button" class="x" aria-label="Close">×</button><div class="grip" title="Drag to move"><div class="bar" style="background:${CATS[m.cat].c}"></div></div><div class="when">${esc(r)} <span>${esc(m.t.replace(":00",""))}</span></div><div class="dsub">${r.includes(",")?"":esc(full)+" · "}${esc(hood(m.cb))} (${cbn(m.cb)})</div><h3>${esc(m.title)}</h3><ul>${m.sum.slice(0,2).map(s=>`<li>${esc(s)}</li>`).join("")}</ul><div class="foot"><a class="map" href="${mapUrl(m.addr,m.cb)}">${esc(m.place.length<34?m.place:m.addr)} ↗</a>${kwh(m.kw)}</div>${aboutHtml(m)}${m.st==="schedule"?'<div class="where" style="margin-top:6px">Based on the regular schedule; confirm first.</div>':""}<div class="pacts">${calMenu(m)}<a href="${esc(m.src)}">Full notice</a></div>`;pop.classList.remove("moved");pop.style.left=pop.style.top=pop.style.width="";pop.hidden=false;pop.querySelectorAll(".pl button").forEach(b=>b.onclick=()=>{st.subKey=b.dataset.k;const x=SUBS.find(s=>s.key===st.subKey);if(st.mode==="subj")st.anchor=x.c;render();openPop(m);if(!x.s.area)fitSub(x)});pop.querySelector(".x").onclick=closePop;placePop()}
+function openPop(m){const full=new Date(m.d+"T12:00:00").toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric"});const r=rel(m.d),p=plain(m),rr=rel2(m),tp=ints.size&&rr.s>0,b=BOARDS[m.cb];
+pop.innerHTML=`<button type="button" class="x" aria-label="Close">×</button><div class="grip"><div class="bar" style="background:${tp?"var(--acc)":"var(--pin)"}"></div></div><div class="when">${esc(r)} <span>${esc(m.t.replace(":00",""))}</span></div><div class="dsub">${r.includes(",")?"":esc(full)+" · "}${esc(hood(m.cb))} · ${esc(m.title)}</div><h3>${esc((m.h||p.head).replace(/: agenda not posted.*$/,""))}</h3><p class="why">${esc(p.spec?p.why:(m.sum[0]||p.why))}</p><a class="map" href="${mapUrl(m.addr,m.cb)}" target="_blank" rel="noopener">${esc(m.place.length<34?m.place:m.addr)} ↗</a>${aboutHtml(m)}${m.st==="schedule"?'<p class="sch">Based on the board\'s regular schedule. Confirm before you go.</p>':""}<div class="pacts">${calMenu(m,"p")}<details class="cal mo"><summary>More</summary><div class="calm"><a href="${mapUrl(m.addr,m.cb)}" target="_blank" rel="noopener">Directions</a><button type="button" class="ma" data-a="cmt">Write a comment</button><button type="button" class="ma" data-a="map">Show on map</button><a href="${esc(m.src)}" target="_blank" rel="noopener">Full notice</a></div></details></div><div class="cmt" hidden><textarea aria-label="Comment draft">${esc(cmtText(m,rr.hit))}</textarea><p class="sendto"><b>Send to ${esc(bname(m.cb))}</b>${b.email?` · <span class="sel">${esc(b.email)}</span>`:""}</p><div class="pacts">${b.email?`<a class="btn mail" href="#">Email it to the board</a>`:""}<button type="button" class="ghost cp">Copy text</button><span class="cpd"></span></div></div><p class="first">Anyone can attend. Most boards give the public about 2 minutes to speak; sign up when you arrive.</p>`;
+pop.classList.remove("moved");pop.style.left=pop.style.top=pop.style.width="";pop.hidden=false;pop.scrollTop=0;pop.querySelectorAll(".pl button").forEach(b=>b.onclick=()=>{st.subKey=b.dataset.k;const x=SUBS.find(s=>s.key===st.subKey);if(st.mode==="subj")st.anchor=x.c;render();openPop(m);if(!x.s.area)fitSub(x)});pop.querySelector(".x").onclick=closePop;
+pop.querySelectorAll(".ma").forEach(x=>x.onclick=()=>{x.closest("details").open=false;if(x.dataset.a==="cmt"){const c=pop.querySelector(".cmt");c.hidden=!c.hidden;if(!c.hidden)c.scrollIntoView({block:"nearest",behavior:"smooth"})}else{setView("map");focusPin(m)}});
+const ml=pop.querySelector(".mail");if(ml)ml.onclick=()=>{ml.href="mailto:"+b.email+"?subject="+encodeURIComponent("Comment: "+p.head)+"&body="+encodeURIComponent(pop.querySelector(".cmt textarea").value)};
+const cp=pop.querySelector(".cp");if(cp)cp.onclick=async()=>{const t=pop.querySelector(".cmt textarea"),o=pop.querySelector(".cpd");try{await navigator.clipboard.writeText(t.value);o.textContent="Copied"}catch(_){t.select();o.textContent="Select all and copy"}};
+placePop()}
 function closePop(){pop.hidden=true;st.sel=null;st.anchor=null;render()}
-function placePop(){if(pop.hidden||st.sel===null||pop.classList.contains("moved"))return;if(innerWidth<=600){pop.style.left="";pop.style.top="";return}const m=MEETINGS[st.sel],t=d3.zoomTransform(svg.node()),box=document.getElementById("mb"),W=box.clientWidth,H=box.clientHeight;const a=st.anchor||m.p,sx=t.x+t.k*a[0],sy=t.y+t.k*a[1],pw=pop.offsetWidth,ph=pop.offsetHeight;let x=sx+16,y=sy-24;const xs=SUBS.filter(s=>s.m===m&&!s.s.area);if(xs.length){const pts=[m.p,...xs.flatMap(s=>s.rings.flat())].map(p=>t.x+t.k*p[0]);const lo=Math.min(...pts),hi=Math.max(...pts);if(W-hi>=lo){x=Math.max(hi+16,W-pw-12)}else{x=Math.min(lo-16-pw,12)}y=56;pop.style.left=Math.max(8,Math.min(x,W-pw-8))+"px";pop.style.top=y+"px";return}if(x+pw>W-8)x=sx-16-pw;x=Math.max(8,Math.min(x,W-pw-8));y=Math.max(8,Math.min(y,H-ph-8));pop.style.left=x+"px";pop.style.top=y+"px"}
-function select(id,fromMap){st.sel=id;st.anchor=null;st.subKey=null;render();openPop(MEETINGS[id]);if(fromMap&&MEETINGS[id].subj&&!MEETINGS[id].subj.every(s=>s.area))fitMeeting(MEETINGS[id],false);
- if(fromMap){if(innerWidth<=820)return;const el=document.querySelector(`.mt[data-id="${id}"]`);if(el)el.scrollIntoView({block:"nearest",behavior:"smooth"})}
- else if(MEETINGS[id].subj&&!MEETINGS[id].subj.every(s=>s.area)){fitMeeting(MEETINGS[id],false);if(innerWidth<=820)document.getElementById("mb").scrollIntoView({behavior:"smooth"})}
- else{const m=MEETINGS[id],n=svg.node(),W=n.clientWidth,H=n.clientHeight,k=Math.max(d3.zoomTransform(n).k,9),cx=innerWidth<=600?H*0.3:H/2;svg.transition().duration(450).call(zoom.transform,d3.zoomIdentity.translate(W/2-k*m.p[0],cx-k*m.p[1]).scale(k));if(innerWidth<=820)document.getElementById("mb").scrollIntoView({behavior:"smooth"})}}
+function placePop(){if(pop.hidden||st.sel===null||pop.classList.contains("moved"))return;if(innerWidth<=820){pop.style.left="";pop.style.top="";return}const m=MEETINGS[st.sel],t=d3.zoomTransform(svg.node()),box=document.getElementById("mb"),W=box.clientWidth,H=box.clientHeight;const a=st.anchor||m.p,sx=t.x+t.k*a[0],sy=t.y+t.k*a[1],pw=pop.offsetWidth,ph=pop.offsetHeight;let x=sx+16,y=sy-24;const xs=SUBS.filter(s=>s.m===m&&!s.s.area);if(xs.length){const pts=[m.p,...xs.flatMap(s=>s.rings.flat())].map(p=>t.x+t.k*p[0]);const lo=Math.min(...pts),hi=Math.max(...pts);if(W-hi>=lo){x=Math.max(hi+16,W-pw-12)}else{x=Math.min(lo-16-pw,12)}y=56;pop.style.left=Math.max(8,Math.min(x,W-pw-8))+"px";pop.style.top=y+"px";return}if(x+pw>W-8)x=sx-16-pw;x=Math.max(8,Math.min(x,W-pw-8));y=Math.max(8,Math.min(y,H-ph-8));pop.style.left=x+"px";pop.style.top=y+"px"}
+function focusPin(m){if(m.subj&&!m.subj.every(s=>s.area)){fitMeeting(m,false);return}const n=svg.node(),W=n.clientWidth,H=n.clientHeight,k=Math.max(d3.zoomTransform(n).k,9),cy=innerWidth<=820?H*0.3:H/2;svg.transition().duration(450).call(zoom.transform,d3.zoomIdentity.translate(W/2-k*m.p[0],cy-k*m.p[1]).scale(k))}
+function select(id,fromMap){st.sel=id;st.anchor=null;st.subKey=null;render();const m=MEETINGS[id];openPop(m);
+ if(fromMap){if(m.subj&&!m.subj.every(s=>s.area))fitMeeting(m,false);if(innerWidth>820){const el=document.querySelector(`.mt[data-id="${id}"]`);if(el)el.scrollIntoView({block:"nearest",behavior:"smooth"})}}
+ else focusPin(m)}
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!pop.hidden)closePop()});
-{let dg=null;pop.addEventListener("pointerdown",e=>{if(e.button||e.target.closest("button,a,textarea,input,summary,details"))return;if(e.pointerType!=="mouse"&&!e.target.closest(".grip"))return;const box=document.getElementById("mb").getBoundingClientRect(),r=pop.getBoundingClientRect();dg={dx:e.clientX-r.left,dy:e.clientY-r.top,box,w:r.width,h:r.height,sx:e.clientX,sy:e.clientY,on:false};pop.setPointerCapture(e.pointerId)});
+{let dg=null;pop.addEventListener("pointerdown",e=>{if(innerWidth<=820||e.button||e.target.closest("button,a,textarea,input,summary,details"))return;if(e.pointerType!=="mouse"&&!e.target.closest(".grip"))return;const box=document.getElementById("mb").getBoundingClientRect(),r=pop.getBoundingClientRect();dg={dx:e.clientX-r.left,dy:e.clientY-r.top,box,w:r.width,h:r.height,sx:e.clientX,sy:e.clientY,on:false};pop.setPointerCapture(e.pointerId)});
 pop.addEventListener("pointermove",e=>{if(!dg)return;if(!dg.on&&Math.hypot(e.clientX-dg.sx,e.clientY-dg.sy)<5)return;if(!dg.on){dg.on=true;pop.classList.add("moved","dragging");pop.style.width=dg.w+"px"}const x=Math.max(0,Math.min(e.clientX-dg.box.left-dg.dx,dg.box.width-dg.w)),y=Math.max(0,Math.min(e.clientY-dg.box.top-dg.dy,dg.box.height-40));pop.style.left=x+"px";pop.style.top=y+"px";e.preventDefault()});
 const end=()=>{if(dg&&dg.on)pop.classList.remove("dragging");dg=null};pop.addEventListener("pointerup",end);pop.addEventListener("pointercancel",end)}
 document.getElementById("side").addEventListener("click",e=>{if(e.target.closest("a"))return;const r=e.target.closest(".mt");if(r)select(+r.dataset.id,false)});
 document.getElementById("side").addEventListener("keydown",e=>{const r=e.target.closest(".mt");if(r&&(e.key==="Enter"||e.key===" ")){e.preventDefault();select(+r.dataset.id,false)}});
-document.getElementById("f").addEventListener("submit",e=>{e.preventDefault();st.zip=document.getElementById("zip").value.trim();st.q=document.getElementById("q").value.trim();st.zipCbs=ZIPS[st.zip]||null;st.zc=ZLL[st.zip]||null;st.board=null;st.sel=null;pop.hidden=true;try{localStorage.setItem("cbm",JSON.stringify({zip:st.zip,q:st.q}))}catch(_){}render();if(st.zc)fitRad();else if(st.zipCbs)zoomTo(feats.filter(f=>st.zipCbs.includes(f.code)));});
-document.getElementById("clr").onclick=()=>{st.zip=st.q="";st.zipCbs=null;st.zc=null;st.board=null;st.sel=null;st.cats.clear();pop.hidden=true;document.getElementById("zip").value=document.getElementById("q").value="";chips.querySelectorAll(".chip").forEach(c=>c.setAttribute("aria-pressed","false"));try{localStorage.removeItem("cbm")}catch(_){}render();zoomTo(BK(),0.04)};
-try{const s=JSON.parse(localStorage.getItem("cbm")||"null");if(s){document.getElementById("zip").value=s.zip||"";document.getElementById("q").value=s.q||"";st.zip=s.zip||"";st.q=s.q||"";st.zipCbs=ZIPS[st.zip]||null}}catch(_){}
+
 st.mode="mtg";st.anchor=null;
 const SH=Object.fromEntries(Object.entries(SHAPES).map(([k,r])=>[k,r.map(s=>{const v=s.split(",").map(Number),o=[];let x=0,y=0;for(let i=0;i<v.length;i+=2){x+=v[i];y+=v[i+1];o.push(px([x/1e5,y/1e5]))}return o})]));
 const SUBS=[];MEETINGS.forEach(m=>(m.subj||[]).forEach((s,j)=>{const rings=s.shapes.flatMap(k=>SH[k]||[]);if(!rings.length)return;let big=rings[0];rings.forEach(r=>{if(Math.abs(d3.polygonArea(r))>Math.abs(d3.polygonArea(big)))big=r});SUBS.push({m,s,rings,ctx:(s.context||[]).flatMap(k=>SH[k]||[]),c:d3.polygonCentroid(big),key:m.id+"_"+j})}));
@@ -305,9 +364,9 @@ function aboutHtml(m){const xs=SUBS.filter(x=>x.m===m);if(!xs.length)return"";co
  const chips=xs.length>1?`<div class="pl">${xs.map(x=>`<button type="button" data-k="${x.key}" aria-pressed="${x.key===ck}">${esc(short2(x.s.label))}</button>`).join("")}</div>`:`<div>${esc(cur.s.label)}</div>`;
  return`<div class="about"><b>${st.mode==="subj"?"Meeting is at "+esc(m.place):"Shown on the map"}</b>${chips}${d!==null&&d>=0.1?`<span class="dd">${d.toFixed(1)} mi from the meeting</span>`:""}</div>`}
 const short2=l=>l.split(/,| \(/)[0];
-function fitBox(x0,y0,x1,y1,pad){const n=svg.node(),W=n.clientWidth,H0=n.clientHeight,up=innerWidth<=600,H=up?H0*0.4:H0;const k=Math.min(18,W/((x1-x0)*(1+pad*2)||1),H/((y1-y0)*(1+pad*2)||1));svg.transition().duration(500).call(zoom.transform,d3.zoomIdentity.translate(W/2-k*(x0+x1)/2,(up?H0*0.32:H/2)-k*(y0+y1)/2).scale(k))}
+function fitBox(x0,y0,x1,y1,pad){const n=svg.node(),W=n.clientWidth,H0=n.clientHeight,up=innerWidth<=820,H=up?H0*0.4:H0;const k=Math.min(18,W/((x1-x0)*(1+pad*2)||1),H/((y1-y0)*(1+pad*2)||1));svg.transition().duration(500).call(zoom.transform,d3.zoomIdentity.translate(W/2-k*(x0+x1)/2,(up?H0*0.32:H/2)-k*(y0+y1)/2).scale(k))}
 function fitSub(x){fitMeeting(x.m,false,x)}
-function fitMeeting(m,both,one){const ck=curKey(m);const xs=one?[one]:SUBS.filter(x=>x.m===m&&!x.s.area&&x.key===ck);if(!xs.length)return;const pts=[m.p,...xs.flatMap(x=>x.rings.flat())];const X=pts.map(p=>p[0]),Y=pts.map(p=>p[1]);let x0=Math.min(...X),x1=Math.max(...X);const y0=Math.min(...Y),y1=Math.max(...Y);if(innerWidth>600){const W=svg.node().clientWidth,w=Math.max(x1-x0,(y1-y0)*W/svg.node().clientHeight*0.5);x1=x0+w*1.9}fitBox(x0,y0,x1,y1,innerWidth<=600?0.25:0.2)}
+function fitMeeting(m,both,one){const ck=curKey(m);const xs=one?[one]:SUBS.filter(x=>x.m===m&&!x.s.area&&x.key===ck);if(!xs.length)return;const pts=[m.p,...xs.flatMap(x=>x.rings.flat())];const X=pts.map(p=>p[0]),Y=pts.map(p=>p[1]);let x0=Math.min(...X),x1=Math.max(...X);const y0=Math.min(...Y),y1=Math.max(...Y);if(innerWidth>600){const W=svg.node().clientWidth,w=Math.max(x1-x0,(y1-y0)*W/svg.node().clientHeight*0.5);x1=x0+w*1.9}fitBox(x0,y0,x1,y1,innerWidth<=820?0.25:0.2)}
 function drawSubj(){const subjMode=st.mode==="subj";const list=subjMode?SUBS.filter(x=>visible(x.m)&&(!x.s.area||x.m.id===st.sel)):SUBS.filter(x=>x.m.id===st.sel&&x.key===curKey(x.m));const k=d3.zoomTransform(svg.node()).k;
  gX.selectAll("g.sub").data(list,x=>x.key).join(en=>{const g=en.append("g").attr("class","sub");g.append("path").attr("class","ctx");g.append("path").attr("class","shp");g.append("line").attr("class","lnk");g.append("circle").attr("class","halo");const eg=g.append("g").attr("class","emo");eg.append("rect");eg.append("text");g.append("text").attr("class","lbl").attr("text-anchor","middle");return g})
  .each(function(x){const g=d3.select(this),col=CATS[x.m.cat].c,on=x.m.id===st.sel;
@@ -325,8 +384,7 @@ function selectSub(x){st.subKey=x.key;st.sel=x.m.id;st.anchor=st.mode==="subj"?x
 document.querySelector(".mode").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;st.mode=b.dataset.m;document.querySelectorAll(".mode button").forEach(x=>x.setAttribute("aria-pressed",x===b));st.sel=null;st.anchor=null;pop.hidden=true;render();if(st.mode==="subj"){const xs=SUBS.filter(x=>visible(x.m)&&!x.s.area);if(xs.length){const pts=xs.flatMap(x=>x.rings.flat()),X=pts.map(p=>p[0]),Y=pts.map(p=>p[1]);fitBox(Math.min(...X),Math.min(...Y),Math.max(...X),Math.max(...Y),0.15)}}});
 {const empty=Object.keys(BOARDS).filter(b=>!MEETINGS.some(m=>m.cb===+b&&m.d>=TODAY));const u=new Date(UPDATED+"T12:00:00").toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"});document.getElementById("note").textContent=`Updated ${u}. Meeting details come from each board's own site, notice PDFs and calendars. Boards change dates and rooms often, so open the source link before you go. Pins without a posted location sit at the board office. Places under "What's being discussed" are drawn from city tax-lot, park and precinct maps; the McCarren outline marks the park block where the asphalt field sits.${empty.length?` No upcoming listing found online for ${empty.map(bname).join(", ")}.`:""}${NEXT_LIST?` ${NEXT_LIST.charAt(0).toUpperCase()+NEXT_LIST.slice(1)} ${NEXT_LIST.includes(" and ")?"are":"is"} next.`:""} District lines: NYC Department of City Planning.`}
 
-{const jl=[...document.querySelectorAll(".jump a")];jl.forEach(a=>a.addEventListener("click",e=>{e.preventDefault();const el=document.getElementById(a.dataset.j==="top"?"top":a.dataset.j);if(a.dataset.j==="side"&&!document.querySelector("#side .mt")){document.getElementById("side").scrollIntoView({behavior:"smooth"});return}el.scrollIntoView({behavior:"smooth",block:"start"})}));
- try{const io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){jl.forEach(a=>a.classList.toggle("on",a.dataset.j===en.target.dataset.jk))}})},{rootMargin:"-45% 0px -50% 0px"});[["top","top"],["mb","mb"],["side","side"],["join","join"]].forEach(([id,k])=>{const el=document.getElementById(id);el.dataset.jk=k;io.observe(el)});const st2=document.getElementById("start");st2.dataset.jk="top";io.observe(st2);const fy=document.getElementById("foryou");fy.dataset.jk="top";io.observe(fy)}catch(_){}}
+
 
 const gR=root.insert("g","g:last-child").style("pointer-events","none");
 function drawRad(){const d=st.zc&&st.rad>0?[1]:[];const c=st.zc?px([st.zc[1],st.zc[0]]):[0,0],r=st.rad*1000/69;
@@ -357,38 +415,31 @@ return["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//NYC Community Board Meetings//
 function icsName(m){let h=0;for(const c of m.title)h=(h*31+c.charCodeAt(0))>>>0;return`${m.cb}-${m.d}-${h.toString(36)}.ics`}
 const FEED_BASE="https://nyc-cb-calendars.onrender.com";
 function feedUrl(cb){return FEED_BASE+"/cal/"+cb+".ics"}
-function subMenu(cbs){if(!FEED_BASE||FEED_BASE.startsWith("__")||!cbs||!cbs.length)return"";return`<div class="subs">${cbs.filter(c=>BOARDS[c]).map(cb=>{const u=feedUrl(cb),w=u.replace(/^https?:/,"webcal:"),n=bname(cb)+" meetings",e=encodeURIComponent;const cnt=MEETINGS.filter(m=>m.cb===cb&&m.d>=TODAY).length;return`<details class="cal sub"><summary>Add all ${esc(bname(cb))} meetings to my calendar</summary><div class="calm"><p class="subn">Subscribes you to a calendar of this board's ${cnt} upcoming meetings. New meetings are added each week.</p><a href="https://calendar.google.com/calendar/r?cid=${e(w)}" target="_blank" rel="noopener">Google Calendar</a><a href="https://outlook.live.com/calendar/0/addfromweb?url=${e(u)}&name=${e(n)}" target="_blank" rel="noopener">Outlook.com</a><a href="https://outlook.office.com/calendar/0/addfromweb?url=${e(u)}&name=${e(n)}" target="_blank" rel="noopener">Outlook (work or school)</a><a href="${esc(w)}">Apple Calendar</a><button type="button" class="cpy" data-u="${esc(u)}">Copy feed link</button></div></details>`}).join("")}</div>`}
+function subMenu(cbs){if(!FEED_BASE||FEED_BASE.startsWith("__")||!cbs||!cbs.length)return"";return`<div class="subs">${cbs.filter(c=>BOARDS[c]).map(cb=>{const u=feedUrl(cb),w=u.replace(/^https?:/,"webcal:"),n=bname(cb)+" meetings",e=encodeURIComponent;const cnt=MEETINGS.filter(m=>m.cb===cb&&m.d>=TODAY).length;return`<details class="cal sub"><summary>Add all ${cbn(cb)} meetings to my calendar</summary><div class="calm"><p class="subn">Subscribes you to a calendar of this board's ${cnt} upcoming meetings. New meetings are added each week.</p><a href="https://calendar.google.com/calendar/r?cid=${e(w)}" target="_blank" rel="noopener">Google Calendar</a><a href="https://outlook.live.com/calendar/0/addfromweb?url=${e(u)}&name=${e(n)}" target="_blank" rel="noopener">Outlook.com</a><a href="https://outlook.office.com/calendar/0/addfromweb?url=${e(u)}&name=${e(n)}" target="_blank" rel="noopener">Outlook (work or school)</a><a href="${esc(w)}">Apple Calendar</a><button type="button" class="cpy" data-u="${esc(u)}">Copy feed link</button></div></details>`}).join("")}</div>`}
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("button.cpy");if(!b)return;const u=b.dataset.u;const done=()=>{b.textContent="Link copied. Paste it into your calendar's subscribe option.";setTimeout(()=>b.textContent="Copy feed link",4000)};try{navigator.clipboard.writeText(u).then(done,()=>{prompt("Copy this link:",u)})}catch(_){done()}});
 function calMenu(m,cls){const fn=`cb${m.cb}-${m.d}.ics`;return`<details class="cal ${cls||""}"><summary>Add to calendar</summary><div class="calm"><a href="${esc(gcal(m))}" target="_blank" rel="noopener">Google Calendar</a><a href="${esc(olook(m,"outlook.live.com"))}" target="_blank" rel="noopener">Outlook.com</a><a href="${esc(olook(m,"outlook.office.com"))}" target="_blank" rel="noopener">Outlook (work or school)</a></div></details>`}
 document.addEventListener("click",e=>{const op=document.querySelectorAll("details.cal[open]");op.forEach(d=>{if(!d.contains(e.target))d.open=false})});
 function cmtText(m,hit){const p=plain(m);return`Hello ${bname(m.cb)},\n\nI live near ${BOARDS[m.cb].n.split(",")[0]} and care about ${(hit[0]||"this").toLowerCase()}. I'm writing about: ${p.head}.\n\n(Add a sentence or two on how this affects you and what you'd like the board to do.)\n\nThank you,\n(Your name)`}
 function whenLine(m){return`${esc(rel(m.d))} <span>${esc(m.t.replace(":00",""))}</span>`}
-function showFor(keep){if(!keep)st.hero=null;const fy=document.getElementById("foryou");const z=document.getElementById("zip2").value.trim();st.zip=z;st.zipCbs=ZIPS[z]||null;st.zc=ZLL[z]||null;document.getElementById("zip").value=z;
+function setView(v){const w=document.getElementById("wrap");if(w.dataset.v===v)return;w.dataset.v=v;document.querySelectorAll("#vt button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===v));const vt=document.getElementById("vt");if(vt.getBoundingClientRect().top<0)vt.scrollIntoView({block:"start"})}
+document.getElementById("vt").addEventListener("click",e=>{const b=e.target.closest("button");if(b)setView(b.dataset.v)});
+document.getElementById("lq").onclick=()=>{const l=document.getElementById("lg"),q=document.getElementById("lq");l.hidden=!l.hidden;q.setAttribute("aria-expanded",!l.hidden)};
+function topicSet(){return new Set(ints.size?MEETINGS.filter(m=>m.d>=TODAY&&rel2(m).s>0).map(m=>m.id):[])}
+function run(scroll){const z=document.getElementById("zip2").value.trim();st.zip=z;st.zipCbs=ZIPS[z]||null;st.zc=ZLL[z]||null;st.board=null;st.sel=null;st.allTp=false;pop.hidden=true;
  try{localStorage.setItem("cbi",JSON.stringify({i:[...ints],z}))}catch(_){}
- const scored=MEETINGS.filter(m=>m.d>=TODAY).map(m=>({m,...rel2(m)})).filter(x=>x.s>0).sort((a,b)=>b.s-a.s||a.m.d.localeCompare(b.m.d)||tm(a.m.t)-tm(b.m.t));
- const names=INTERESTS.filter(i=>ints.has(i.id)).map(i=>(i.e?i.e+" ":"")+i.l);
- let h=`<div class="fyh"><h2>For you</h2><p>${esc(names.join(", ")||"Everything")}${st.zipCbs?" · near "+esc(z):""}</p><button type="button" class="ghost" id="edit">Change</button></div>`;h+=st.zipCbs?subMenu(st.zipCbs.slice(0,1)):"";
- const top=scored.find(x=>x.m.id===st.hero)||scored[0];
- if(!top){h+=`<p class="none">Nothing on the calendar touches ${esc(names.join(", ").toLowerCase())} right now. Agendas often post a few days ahead, so check back, or browse every meeting below.</p>`}
- else{const m=top.m,p=plain(m),sg=STAGES[p.stage];
-  h+=`<article class="hero"><div class="stage">${esc(hood(m.cb))} <span>${cbn(m.cb)}</span></div><div class="hw">${whenLine(m)}</div><div class="hd">${esc(new Date(m.d+"T12:00:00").toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric"}))} · ${esc(m.place)}</div><h3>${esc(p.head)}</h3>${m.subj?`<p class="hd" style="margin:-2px 0 8px">On the map: ${esc(m.subj.map(s=>s.label).join("; "))}</p>`:""}<p class="why">${esc(p.why)}</p><p class="first"><b>First time?</b> Anyone can attend. Most boards let the public speak for about 2 minutes; sign up when you arrive. You don't need to be an expert.</p><div class="acts">${calMenu(m,"p")}<a class="s" href="${mapUrl(m.addr,m.cb)}">Directions</a><button type="button" class="s" id="cmtb">Write a comment</button><button type="button" class="s" id="onmap">Show on map</button><a class="s" href="${esc(m.src)}">Full notice</a></div><div class="cmt" id="cmt" hidden><textarea id="cmtt" aria-label="Comment draft">${esc(cmtText(m,top.hit))}</textarea>${(()=>{const b=BOARDS[m.cb];return`<p class="sendto"><b>Send to ${esc(bname(m.cb))}</b>${b.email?` · <span class="sel">${esc(b.email)}</span>`:""}${b.phone?` · <span class="sel">${esc(b.phone)}</span>`:""}</p><div class="acts">${b.email?`<a class="p" id="mail" href="#">Email it to the board</a>`:""}<button type="button" class="s" id="copy">Copy text</button><span class="hd" id="copied" style="align-self:center"></span></div><p class="hd">${b.email?"Opens your email app with the draft filled in. ":"This board lists no email; call the office or read it aloud at the meeting. "}You can also read it aloud during public comment.</p>`})()}</div></article>`;
-  const rest=scored.filter(x=>x!==top).slice(0,6);if(rest.length)h+=`<p class="hd" style="margin:18px 0 0;font-weight:700">Also on your radar <span style="font-weight:400">· tap one to see details and options</span></p><div class="more">${rest.map(x=>{const q=plain(x.m);return`<button type="button" class="mc" data-id="${x.m.id}"><b>${whenLine(x.m)}</b><span class="h">${esc(q.head)}</span><small>${esc(hood(x.m.cb))} · ${cbn(x.m.cb)}</small></button>`}).join("")}</div>`}
- fy.innerHTML=h;fy.hidden=false;document.getElementById("start").hidden=true;
- const c=document.getElementById("cmtb");if(c)c.onclick=()=>{const b=document.getElementById("cmt");b.hidden=!b.hidden};
- const ml=document.getElementById("mail");if(ml)ml.onclick=()=>{const b=BOARDS[top.m.cb];ml.href="mailto:"+b.email+"?subject="+encodeURIComponent("Comment: "+plain(top.m).head)+"&body="+encodeURIComponent(document.getElementById("cmtt").value)};
- const cp=document.getElementById("copy");if(cp)cp.onclick=async()=>{try{await navigator.clipboard.writeText(document.getElementById("cmtt").value);document.getElementById("copied").textContent="Copied"}catch(_){document.getElementById("cmtt").select();document.getElementById("copied").textContent="Select all and copy"}};
- document.getElementById("edit").onclick=()=>{fy.hidden=true;document.getElementById("start").hidden=false};
- fy.querySelectorAll(".mc").forEach(b=>b.onclick=()=>{st.hero=+b.dataset.id;showFor(true)});
- const sm=document.getElementById("onmap");if(sm)sm.onclick=()=>{document.getElementById("browse").scrollIntoView({behavior:"smooth"});select(top.m.id,false)};
- st.board=null;st.sel=null;pop.hidden=true;render();if(st.zipCbs)zoomTo(feats.filter(f=>st.zipCbs.includes(f.code)));
- (keep?fy.querySelector(".hero"):fy).scrollIntoView({behavior:"smooth",block:"start"})}
-document.getElementById("go").onclick=()=>showFor();
-document.getElementById("zip2").addEventListener("keydown",e=>{if(e.key==="Enter")showFor()});
-document.getElementById("skip").onclick=e=>{e.preventDefault();document.getElementById("browse").scrollIntoView({behavior:"smooth"})};
-try{const s=JSON.parse(localStorage.getItem("cbi")||"null");if(s&&s.i&&s.i.length){s.i.forEach(i=>{ints.add(i);const b=tiles.querySelector(`[data-i="${i}"]`);if(b)b.setAttribute("aria-pressed","true")});document.getElementById("zip2").value=s.z||"";queueMicrotask(()=>showFor())}}catch(_){}
+ const names=INTERESTS.filter(i=>ints.has(i.id)).map(i=>i.l),nt=names.length>3?names.slice(0,2).join(", ")+` and ${names.length-2} more`:names.join(", ");
+ document.getElementById("sumt").innerHTML=`<b>${esc(nt||"All topics")}</b>${z?` · near ${esc(z)}`:""}`;
+ document.getElementById("rl").hidden=!st.zc;document.getElementById("start").hidden=true;document.getElementById("sum").hidden=false;
+ render();if(st.zc)fitRad();else if(st.zipCbs)zoomTo(feats.filter(f=>st.zipCbs.includes(f.code)));else zoomTo(BK(),0.04);
+ if(scroll)document.getElementById("sum").scrollIntoView({behavior:"smooth",block:"start"})}
+document.getElementById("go").onclick=()=>run(true);
+document.getElementById("zip2").addEventListener("keydown",e=>{if(e.key==="Enter")run(true)});
+document.getElementById("skip").onclick=()=>{ints.clear();tiles.querySelectorAll(".tile").forEach(b=>b.setAttribute("aria-pressed","false"));run(true)};
+document.getElementById("edit").onclick=()=>{document.getElementById("sum").hidden=true;const s=document.getElementById("start");s.hidden=false;s.scrollIntoView({behavior:"smooth",block:"start"})};
+try{const s=JSON.parse(localStorage.getItem("cbi")||"null");if(s&&((s.i&&s.i.length)||s.z)){(s.i||[]).forEach(i=>{if(!INTERESTS.some(x=>x.id===i))return;ints.add(i);const b=tiles.querySelector(`[data-i="${i}"]`);if(b)b.setAttribute("aria-pressed","true")});document.getElementById("zip2").value=s.z||"";queueMicrotask(()=>run(false))}}catch(_){}
 
 render();
-const ro=new ResizeObserver(()=>{if(st.zipCbs)zoomTo(feats.filter(f=>st.zipCbs.includes(f.code)),0.12);else zoomTo(BK(),0.04)});ro.observe(svg.node());
+const ro=new ResizeObserver(()=>{if(st.sel!==null)return;if(st.zipCbs)zoomTo(feats.filter(f=>st.zipCbs.includes(f.code)),0.12);else zoomTo(BK(),0.04)});ro.observe(svg.node());
 }
 </script>
 </body>
