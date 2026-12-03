@@ -255,6 +255,12 @@ body.scrolled .top h1{transform:scale(.55)}
 .lede{padding:0 max(4vw,16px) 12px}.lede .intro{margin:2px 0 0}
 @media(max-width:820px){.vt{top:var(--hh,48px)}#topics,#start,#sum,#join{scroll-margin-top:calc(var(--hh,48px) + 62px)}}
 @media(min-width:821px){#topics,#start,#sum,#join{scroll-margin-top:70px}}
+.miss{margin:12px 12px 4px;padding:12px 14px;border-radius:10px;background:color-mix(in srgb,var(--tp) 14%,var(--card));border:1.5px solid color-mix(in srgb,var(--tp) 55%,transparent);display:flex;flex-direction:column;gap:4px}
+.miss b{font-size:16px}.miss span{font-size:14px;color:var(--mute)}
+.wbtn{align-self:flex-start;margin-top:6px;min-height:38px;font-size:14px;padding:0 14px}
+.sec.out{color:var(--mute)}
+.about{padding:6px 10px;margin-top:6px}.about div{font-size:13px}
+@media(max-width:600px){.start .lead,.bcard p.hint{display:none}.pop .why{font-size:13.5px}.pop h3{font-size:16px}}
 </style>
 </head>
 <body>
@@ -364,18 +370,27 @@ function render(){renderJoin();queueMicrotask(drawSubj);document.getElementById(
  if(st.board){const b=BOARDS[st.board];h+=`<div class="bcard"><button type="button" class="lnk" id="bclr">← All meetings</button><h2>${esc(bname(st.board))}</h2><p>${esc(b.n)}</p><p>${b.office?esc(b.office):""}${b.phone?" · "+esc(b.phone):""}${b.url?` · <a href="${esc(b.url)}" target="_blank" rel="noopener">Board website</a>`:""}</p>${subMenu([st.board])}</div>`}
  else if(st.zc){h+=`<div class="bcard"><h2>${vis.length} meeting${vis.length===1?"":"s"} ${radTxt} of ${esc(st.zip)}</h2>${st.zipCbs?`<p>Your board: ${esc(st.zipCbs.slice(0,2).map(c=>bname(c)+" ("+hood(c)+")").join(", "))}</p>${subMenu(st.zipCbs.slice(0,1))}`:`<p>This ZIP is outside ${BORO_LIST}; showing the nearest meetings we cover.</p>`}</div>`}
  else if(st.zip){h+=`<div class="bcard"><h2>We don't recognize ZIP ${esc(st.zip)}</h2><p>Enter a New York City ZIP code. Showing all meetings.</p></div>`}
- else h+=`<div class="bcard"><h2>${vis.length} upcoming meetings</h2><p>Across ${BORO_LIST}. Add your ZIP code to see the ones near you.</p></div>`;
- const canW=st.zc&&st.rad>0&&st.rad<5,wBtn=canW?` <button type="button" class="lnk" id="wider">Show within ${[0.5,1,2,3,5].find(r=>r>st.rad)} mi</button>`:"";
- if(!vis.length)h+=`<p class="empty">No meetings ${st.zc?radTxt+" of "+esc(st.zip)+" ":""}are on the calendar yet.${wBtn}</p>`;
- vis.sort((a,b)=>a.d.localeCompare(b.d)||tm(a.t)-tm(b.t)||a.cb-b.cb);
- const row=m=>`<div class="mt${st.sel===m.id?" on":""}" data-id="${m.id}" tabindex="0" role="button"><div class="tm">${esc(rel(m.d).replace(",",""))}<span>${esc(m.t.replace(":00","").replace(" PM","pm").replace(" AM","am"))}</span></div><div><h3>${hd(m)}</h3><div class="meta">${(()=>{const ts=topicsOf(m);return ts.length?`<span class="rem">${ts.map(i=>`<span role="img" title="${esc(i.l)}" aria-label="${esc(i.l)}">${i.e||""}</span>`).join("")}</span>`:""})()}${esc(hood(m.cb))}${st.zc?` · ${dmi(m.ll,st.zc).toFixed(1)} mi`:""}</div></div></div>`;
- if(ints.size&&vis.length){const a=vis.filter(m=>tp.has(m.id)),b=vis.filter(m=>!tp.has(m.id)),lim=st.allTp?a.length:3;
-  h+=`<div class="sec">On your topics <span>${a.length}</span></div>`;
-  if(!a.length)h+=`<p class="empty">Nothing ${st.zc?radTxt+" ":""}touches your topics yet. Agendas usually post a few days ahead.${wBtn}</p>`;
-  h+=a.slice(0,lim).map(row).join("");if(a.length>lim)h+=`<button type="button" class="lnk smore" id="smore">Show ${a.length-lim} more on your topics</button>`;
-  if(b.length)h+=`<div class="sec">Other meetings${st.zc?" nearby":""} <span>${b.length}</span></div>`+b.map(row).join("")}
+ else h+=`<div class="bcard"><h2>${vis.length} upcoming meetings</h2><p class="hint">Across ${BORO_LIST}. Add your ZIP code to see the ones near you.</p></div>`;
+ const RADS=[0.5,1,2,3,5,0],upAll=MEETINGS.filter(m=>m.d>=TODAY&&(!st.board||m.cb===st.board));
+ const within=(r,f)=>upAll.filter(m=>(!st.zc||r===0||dmi(m.ll,st.zc)<=r)&&f(m)).length;
+ const nextR=f=>st.zc&&st.rad>0&&!st.board?RADS.filter(r=>r===0||r>st.rad).find(r=>within(r,f)>0):undefined;
+ const rl=r=>r===0?"any distance":"within "+(r===0.5?"½":r)+" mi";
+ const widen=(r,lab)=>`<button type="button" class="wbtn" data-r="${r}">${lab||"Search "+rl(r)}</button>`;
+ const miss=(msg,sub,btn)=>`<div class="miss" role="status"><b>${msg}</b>${sub?`<span>${sub}</span>`:""}${btn||""}</div>`;
+ const where=st.zc&&st.rad>0&&!st.board?" "+radTxt+" of "+esc(st.zip):"";
+ const srt=(a,b)=>a.d.localeCompare(b.d)||tm(a.t)-tm(b.t)||a.cb-b.cb;vis.sort(srt);
+ const row=m=>`<div class="mt${st.sel===m.id?" on":""}" data-id="${m.id}" tabindex="0" role="button"><div class="tm">${esc(rel(m.d).replace(",",""))}<span>${esc(m.t.replace(":00","").replace(" PM","pm").replace(" AM","am"))}</span></div><div><h3>${hd(m)}</h3><div class="meta">${(()=>{const ts=topicsOf(m);return ts.length?`<span class="rem">${ts.map(i=>`<span role="img" title="${esc(i.l)}" aria-label="${esc(i.l)}">${i.e||""}</span>`).join("")}</span>`:""})()}${st.zc?`${dmi(m.ll,st.zc).toFixed(1)} mi`:esc(hood(m.cb))}</div></div></div>`;
+ if(!vis.length){const nr=nextR(()=>true);
+  h+=miss(`No meetings${where||" found"}`,nr!==undefined?"Here are the closest ones instead.":"Boards usually post meetings a week or two ahead.",nr!==undefined?widen(nr):"");
+  if(nr!==undefined){const near=upAll.slice().sort((x,y)=>dmi(x.ll,st.zc)-dmi(y.ll,st.zc)).slice(0,8).sort(srt);h+=`<div class="sec out">Closest meetings <span>outside your search</span></div>`+near.map(row).join("")}}
+ else if(ints.size){const a=vis.filter(m=>tp.has(m.id)),b=vis.filter(m=>!tp.has(m.id)),lim=st.allTp?a.length:3;
+  if(!a.length){const nr=nextR(m=>tp.has(m.id)),n=nr!==undefined?within(nr,m=>tp.has(m.id)):0;
+   h+=miss(`No meetings on your topics${where}`,nr!==undefined?`${n} on your topics ${rl(nr)}. The meetings below are not on your topics.`:"Agendas usually post a few days ahead. The meetings below are not on your topics.",nr!==undefined?widen(nr):"")}
+  else{h+=`<div class="sec">On your topics <span>${a.length}</span></div>`+a.slice(0,lim).map(row).join("");if(a.length>lim)h+=`<button type="button" class="lnk smore" id="smore">Show ${a.length-lim} more on your topics</button>`}
+  if(b.length)h+=`<div class="sec${a.length?"":" out"}">Other meetings${st.zc?" nearby":""} <span>${b.length}</span></div>`+b.map(row).join("")}
  else h+=vis.map(row).join("");
  side.innerHTML=h;
+ side.querySelectorAll(".wbtn").forEach(x=>x.onclick=()=>{st.rad=+x.dataset.r;document.getElementById("rad").value=String(st.rad);saveRad();st.sel=null;pop.hidden=true;render();if(st.zc)fitRad()});
  const wb=document.getElementById("wider");if(wb)wb.onclick=()=>{st.rad=[0.5,1,2,3,5].find(r=>r>st.rad);document.getElementById("rad").value=String(st.rad);saveRad();render();fitRad()};
  const sm=document.getElementById("smore");if(sm)sm.onclick=()=>{st.allTp=true;render()};
  const bc=document.getElementById("bclr");if(bc)bc.onclick=()=>{st.board=null;st.sel=null;pop.hidden=true;render();if(st.zc)fitRad();else zoomTo(BK(),0.04)};
@@ -385,8 +400,10 @@ function tm(t){const m=/(\d+):(\d+) (AM|PM)/.exec(t);if(!m)return 9999;return(+m
 const pop=document.getElementById("pop");
 const mapUrl=(a,cd)=>"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(a.replace(/^CB\d+ office:\s*/,"").replace(/\s*\([^)]*\)/g,"").replace(/,.*$/,"")+", "+(cd&&BOARDS[cd]?city(cd):"New York")+", NY");
 function rel(d){const a=new Date(TODAY+"T12:00:00"),b=new Date(d+"T12:00:00"),n=Math.round((b-a)/864e5);return n===0?"Tonight":n===1?"Tomorrow":b.toLocaleDateString("en-US",{weekday:"short",month:"short",day:"numeric"})}
+function cleanWhy(t){return String(t||"").replace(/;?\s*(agenda (to be posted|pending|not posted( yet)?)|regular monthly slot)\.?\s*$/i,"").trim()}
+function shortPlace(m){let t=m.place.replace(/\s*\([^)]*\)/g,"").trim();if(/^online/i.test(m.place))return m.place.replace(/^Online\s*\((.*)\)$/i,"Online ($1)");if(/^CB\d+ (district )?office/i.test(t)||/room not listed|location not posted/i.test(t))t="Board office";if(/\+ (video|zoom|webex)/i.test(t))t=t.replace(/\s*\+.*$/,"");return t.length<=32?t:m.addr.replace(/^CB\d+ office:\s*/,"")}
 function openPop(m){const full=new Date(m.d+"T12:00:00").toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric"});const r=rel(m.d),p=plain(m),rr=rel2(m),tp=ints.size&&rr.s>0,b=BOARDS[m.cb];
-pop.innerHTML=`<button type="button" class="x" aria-label="Close">×</button><div class="grip"><div class="bar" style="background:${tp?"var(--tp)":"var(--pin)"}"></div></div><div class="when">${esc(r)} <span>${esc(m.t.replace(":00",""))}</span></div><div class="dsub">${r.includes(",")?"":esc(full)+" · "}${esc(hood(m.cb))} · ${esc(m.title)}</div><h3>${esc((m.h||p.head).replace(/: agenda not posted.*$/,""))}</h3>${(()=>{const ts=topicsOf(m);return ts.length?`<div class="ptop">${ts.map(i=>`<span class="pt${ints.has(i.id)?" on":""}" role="img" title="${esc(i.l)}" aria-label="${esc(i.l)}">${i.e||""}</span>`).join("")}</div>`:""})()}<p class="why">${esc(p.spec?p.why:(m.sum[0]||p.why))}</p><a class="map" href="${mapUrl(m.addr,m.cb)}" target="_blank" rel="noopener">${esc(m.place.length<34?m.place:m.addr)} ↗</a>${aboutHtml(m)}${m.st==="schedule"?'<p class="sch">Based on the board\'s regular schedule. Confirm before you go.</p>':""}<div class="pacts">${calMenu(m,"p")}<details class="cal mo"><summary>More</summary><div class="calm"><a href="${mapUrl(m.addr,m.cb)}" target="_blank" rel="noopener">Directions</a><button type="button" class="ma" data-a="cmt">Write a comment</button><button type="button" class="ma" data-a="map">Show on map</button><a href="${esc(m.src)}" target="_blank" rel="noopener">Full notice</a></div></details><span class="cst" role="status"></span></div><div class="cmt" hidden><textarea aria-label="Comment draft">${esc(cmtText(m,rr.hit))}</textarea><p class="sendto"><b>Send to ${esc(bname(m.cb))}</b>${b.email?` · <span class="sel">${esc(b.email)}</span>`:""}</p><div class="pacts">${b.email?`<a class="btn mail" href="#">Email it to the board</a>`:""}<button type="button" class="ghost cp">Copy text</button><span class="cpd"></span></div></div><p class="first">Anyone can attend. Most boards give the public about 2 minutes to speak; sign up when you arrive.</p>`;
+pop.innerHTML=`<button type="button" class="x" aria-label="Close">×</button><div class="grip"><div class="bar" style="background:${tp?"var(--tp)":"var(--pin)"}"></div></div><div class="when">${esc(r)} <span>${esc(m.t.replace(":00",""))}</span></div><div class="dsub">${r.includes(",")?"":esc(full)+" · "}${esc((BOARDS[m.cb].boro==="Staten Island"?"SI":BOARDS[m.cb].boro)+" CB"+(m.cb%100))}${st.zc?` · ${dmi(m.ll,st.zc).toFixed(1)} mi away`:""}</div><h3>${esc((m.h||p.head).replace(/: agenda not posted.*$/,""))}</h3>${(()=>{const ts=topicsOf(m);return ts.length?`<div class="ptop">${ts.map(i=>`<span class="pt${ints.has(i.id)?" on":""}" role="img" title="${esc(i.l)}" aria-label="${esc(i.l)}">${i.e||""}</span>`).join("")}</div>`:""})()}${(()=>{const w=cleanWhy(p.spec?p.why:(m.sum[0]||""));return w&&w.toLowerCase()!==(m.h||"").replace(/: agenda not posted.*$/,"").toLowerCase()?`<p class="why">${esc(w)}</p>`:""})()}<a class="map" href="${mapUrl(m.addr,m.cb)}" target="_blank" rel="noopener">${esc(shortPlace(m))} ↗</a>${aboutHtml(m)}${m.st==="schedule"?'<p class="sch">Date from the usual schedule; confirm</p>':""}<div class="pacts">${calMenu(m,"p")}<details class="cal mo"><summary>More</summary><div class="calm"><a href="${mapUrl(m.addr,m.cb)}" target="_blank" rel="noopener">Directions</a><button type="button" class="ma" data-a="cmt">Write a comment</button><button type="button" class="ma" data-a="map">Show on map</button><a href="${esc(m.src)}" target="_blank" rel="noopener">Full notice</a></div></details><span class="cst" role="status"></span></div><div class="cmt" hidden><textarea aria-label="Comment draft">${esc(cmtText(m,rr.hit))}</textarea><p class="sendto"><b>Send to ${esc(bname(m.cb))}</b>${b.email?` · <span class="sel">${esc(b.email)}</span>`:""}</p><div class="pacts">${b.email?`<a class="btn mail" href="#">Email it to the board</a>`:""}<button type="button" class="ghost cp">Copy text</button><span class="cpd"></span></div></div>`;
 pop.classList.remove("moved");pop.style.left=pop.style.top=pop.style.width="";pop.hidden=false;pop.scrollTop=0;pop.querySelectorAll(".pl button").forEach(b=>b.onclick=()=>{st.subKey=b.dataset.k;const x=SUBS.find(s=>s.key===st.subKey);if(st.mode==="subj")st.anchor=x.c;render();openPop(m);if(!x.s.area)fitSub(x)});pop.querySelector(".x").onclick=closePop;
 pop.querySelectorAll(".ma").forEach(x=>x.onclick=()=>{x.closest("details").open=false;if(x.dataset.a==="cmt"){const c=pop.querySelector(".cmt");c.hidden=!c.hidden;if(!c.hidden)c.scrollIntoView({block:"nearest",behavior:"smooth"})}else{pop.querySelector(".cmt").hidden=true;setView("map");focusPin(m)}});
 const done=t=>{pop.querySelector(".cmt").hidden=true;const o=pop.querySelector(".cst");o.textContent=t;clearTimeout(o._t);o._t=setTimeout(()=>o.textContent="",5000)};
@@ -415,7 +432,7 @@ const short=l=>l.length>42?l.slice(0,40).replace(/[ ,]+\S*$/,"")+"…":l;
 function curKey(m){const xs=SUBS.filter(x=>x.m===m);const f=xs.find(x=>x.key===st.subKey);return(f||xs[0]||{}).key}
 function aboutHtml(m){const xs=SUBS.filter(x=>x.m===m);if(!xs.length)return"";const ck=curKey(m),cur=xs.find(x=>x.key===ck);const d=cur.s.area?null:miles(cur.c,m.p);
  const chips=xs.length>1?`<div class="pl">${xs.map(x=>`<button type="button" data-k="${x.key}" aria-pressed="${x.key===ck}">${esc(short2(x.s.label))}</button>`).join("")}</div>`:`<div>${esc(cur.s.label)}</div>`;
- return`<div class="about"><b>${st.mode==="subj"?"Meeting is at "+esc(m.place):"Shown on the map"}</b>${chips}${d!==null&&d>=0.1?`<span class="dd">${d.toFixed(1)} mi from the meeting</span>`:""}</div>`}
+ return`<div class="about">${st.mode==="subj"?`<b>Meeting is at ${esc(m.place)}</b>`:""}${chips}${d!==null&&d>=0.1?`<span class="dd">${d.toFixed(1)} mi from the meeting</span>`:""}</div>`}
 const short2=l=>l.split(/,| \(/)[0];
 function fitBox(x0,y0,x1,y1,pad){const n=svg.node(),W=n.clientWidth,H0=n.clientHeight,up=innerWidth<=820,H=up?H0*0.4:H0;const k=Math.min(18,W/((x1-x0)*(1+pad*2)||1),H/((y1-y0)*(1+pad*2)||1));svg.transition().duration(500).call(zoom.transform,d3.zoomIdentity.translate(W/2-k*(x0+x1)/2,(up?H0*0.32:H/2)-k*(y0+y1)/2).scale(k))}
 function fitSub(x){fitMeeting(x.m,false,x)}
@@ -467,7 +484,7 @@ health:"Hospitals and clinics, senior centers, shelters and food pantries."};
 document.getElementById("tdl").innerHTML=INTERESTS.map(i=>`<div><dt><span aria-hidden="true">${i.e||""}</span> ${esc(i.l)}</dt><dd>${esc(TD[i.id]||"")}</dd></div>`).join("");
 document.getElementById("tback").onclick=e=>{e.preventDefault();const st0=document.getElementById("start");if(st0.hidden)document.getElementById("edit").click();else st0.scrollIntoView({behavior:"smooth",block:"start"})};
 document.getElementById("tlink").onclick=e=>{e.preventDefault();document.getElementById("topics").open=true;document.getElementById("topics").scrollIntoView({behavior:"smooth",block:"start"})};
-function hd(m){const h=m.h||m.title,i=h.indexOf(": agenda not posted");return i<0?esc(h):esc(h.slice(0,i))+' <span class="np">agenda not posted yet</span>'}
+function hd(m){const h=m.h||m.title,i=h.indexOf(": agenda not posted");return esc(i<0?h:h.slice(0,i))}
 const shay=m=>(m.title+" "+m.sum.join(" ")+" "+m.items.join(" ")+" "+m.tags.join(" ")+" "+m.kw.join(" ")).toLowerCase();
 const hood=cb=>BOARDS[cb].n.replace(/\s*\([^)]*\)/g,"").split(",").map(s=>s.trim()).slice(0,2).join(" & ");
 function plain(m){const p=m.plain;if(p)return{...p,spec:true};if(m.cat==="board")return{head:`${bname(m.cb)}'s monthly meeting`,why:"The full board votes on what its committees reviewed, and anyone can speak during the public session.",stage:m.st==="schedule"?"pending":"routine",spec:false};return{head:m.title,why:`This committee covers ${CATS[m.cat].l.toLowerCase()} for ${BOARDS[m.cb].n}. Specific items usually go up a few days before.`,stage:"pending",spec:false}}
