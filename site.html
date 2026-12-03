@@ -213,6 +213,15 @@ details.cal .calm button.ma:hover{background:color-mix(in srgb,var(--ink) 10%,tr
 details.cal.sub summary::before{content:none}
 .pop .first{background:none;padding:0}
 #pop details.cal .calm a{font-weight:400;font-size:14px;color:var(--ink);text-decoration:none}
+.start{padding:0 max(4vw,16px) 18px}
+.start h2{font-size:18px;margin:0 0 2px}
+.start .lead{margin:0 0 8px;font-size:14px}
+.where.zf{margin:0 0 14px}
+.tiles{display:flex;flex-wrap:wrap;gap:6px;max-width:1000px}
+.tile{flex-direction:row;align-items:center;gap:6px;min-height:38px;padding:0 12px;border-radius:19px;font-size:14px;font-weight:600}
+.tile .em{font-size:16px;margin:0}
+.start .where{margin-top:12px}
+@media(max-width:600px){.tiles{gap:5px}.tile{min-height:34px;padding:0 10px;font-size:13px;gap:5px}.tile .em{font-size:14px}.intro{font-size:15px}.top{padding-bottom:6px}}
 </style>
 </head>
 <body>
@@ -223,7 +232,7 @@ details.cal.sub summary::before{content:none}
 <section class="start" id="start" aria-labelledby="sh">
 <div class="where zf"><label class="fld">Where do you live or spend most of your time? (ZIP code)<input type="text" id="zip2" inputmode="numeric" maxlength="5" placeholder="11211" autocomplete="postal-code"></label></div>
 <h2 id="sh">What do you care about?</h2>
-<p class="lead">Pick anything that matters to you. We'll put those meetings first.</p>
+<p class="lead">Pick any that apply. We'll put those meetings first.</p>
 <div class="tiles" id="tiles" role="group" aria-label="Interests"></div>
 <div class="where"><button type="button" id="go">Show me what's coming up</button><button type="button" class="skip" id="skip">Skip, show everything</button></div>
 </section>
@@ -395,7 +404,7 @@ function saveRad(){try{localStorage.setItem("cbr",String(st.rad))}catch(_){}}
 try{const v=localStorage.getItem("cbr");if(v!==null&&[0,0.5,1,2,3,5].includes(+v)){st.rad=+v;document.getElementById("rad").value=v}}catch(_){}
 document.getElementById("rad").addEventListener("change",e=>{st.rad=+e.target.value;saveRad();st.sel=null;pop.hidden=true;render();if(st.zc)fitRad()});
 const ints=new Set();const tiles=document.getElementById("tiles");
-tiles.innerHTML=INTERESTS.map(i=>`<button type="button" class="tile" data-i="${i.id}" aria-pressed="false"><span class="em" aria-hidden="true">${i.e||""}</span>${esc(i.l)}<small>${esc(i.s)}</small></button>`).join("");
+tiles.innerHTML=INTERESTS.map(i=>`<button type="button" class="tile" data-i="${i.id}" aria-pressed="false" title="${esc(i.s)}"><span class="em" aria-hidden="true">${i.e||""}</span>${esc(i.l)}</button>`).join("");
 tiles.addEventListener("click",e=>{const b=e.target.closest(".tile");if(!b)return;const k=b.dataset.i;ints.has(k)?ints.delete(k):ints.add(k);b.setAttribute("aria-pressed",ints.has(k))});
 function hd(m){const h=m.h||m.title,i=h.indexOf(": agenda not posted");return i<0?esc(h):esc(h.slice(0,i))+' <span class="np">agenda not posted yet</span>'}
 const shay=m=>(m.title+" "+m.sum.join(" ")+" "+m.items.join(" ")+" "+m.tags.join(" ")+" "+m.kw.join(" ")).toLowerCase();
