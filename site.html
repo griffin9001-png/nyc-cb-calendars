@@ -233,6 +233,7 @@ details.cal.sub summary::before{content:none}
 @media(max-width:820px){#topics,#start,#sum{scroll-margin-top:62px}}
 h1 .nyc{color:light-dark(#003884,#8FB0FF)}
 .ptop{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 2px}.pt{font-size:20px;line-height:1}
+.rem{display:inline-flex;gap:3px;font-size:15px;line-height:1;margin-right:4px}
 </style>
 </head>
 <body>
@@ -342,7 +343,7 @@ function render(){renderJoin();queueMicrotask(drawSubj);document.getElementById(
  const canW=st.zc&&st.rad>0&&st.rad<5,wBtn=canW?` <button type="button" class="lnk" id="wider">Show within ${[0.5,1,2,3,5].find(r=>r>st.rad)} mi</button>`:"";
  if(!vis.length)h+=`<p class="empty">No meetings ${st.zc?radTxt+" of "+esc(st.zip)+" ":""}are on the calendar yet.${wBtn}</p>`;
  vis.sort((a,b)=>a.d.localeCompare(b.d)||tm(a.t)-tm(b.t)||a.cb-b.cb);
- const row=m=>`<div class="mt${st.sel===m.id?" on":""}" data-id="${m.id}" tabindex="0" role="button"><div class="tm">${esc(rel(m.d).replace(",",""))}<span>${esc(m.t.replace(":00","").replace(" PM","pm").replace(" AM","am"))}</span></div><div><h3>${hd(m)}</h3><div class="meta">${esc(hood(m.cb))}${st.zc?` · ${dmi(m.ll,st.zc).toFixed(1)} mi`:""}</div></div></div>`;
+ const row=m=>`<div class="mt${st.sel===m.id?" on":""}" data-id="${m.id}" tabindex="0" role="button"><div class="tm">${esc(rel(m.d).replace(",",""))}<span>${esc(m.t.replace(":00","").replace(" PM","pm").replace(" AM","am"))}</span></div><div><h3>${hd(m)}</h3><div class="meta">${(()=>{const ts=topicsOf(m);return ts.length?`<span class="rem">${ts.map(i=>`<span role="img" title="${esc(i.l)}" aria-label="${esc(i.l)}">${i.e||""}</span>`).join("")}</span>`:""})()}${esc(hood(m.cb))}${st.zc?` · ${dmi(m.ll,st.zc).toFixed(1)} mi`:""}</div></div></div>`;
  if(ints.size&&vis.length){const a=vis.filter(m=>tp.has(m.id)),b=vis.filter(m=>!tp.has(m.id)),lim=st.allTp?a.length:3;
   h+=`<div class="sec">On your topics <span>${a.length}</span></div>`;
   if(!a.length)h+=`<p class="empty">Nothing ${st.zc?radTxt+" ":""}touches your topics yet. Agendas usually post a few days ahead.${wBtn}</p>`;
