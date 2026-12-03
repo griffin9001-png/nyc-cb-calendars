@@ -427,7 +427,7 @@ document.querySelector(".mode").addEventListener("click",e=>{const b=e.target.cl
 
 
 const gR=root.insert("g","g:last-child").style("pointer-events","none");
-function drawRad(){const d=st.zc&&st.rad>0?[1]:[];const c=st.zc?px([st.zc[1],st.zc[0]]):[0,0],r=st.rad*1000/69;
+function drawRad(){const d=[];const c=st.zc?px([st.zc[1],st.zc[0]]):[0,0],r=st.rad*1000/69;
  gR.selectAll("circle").data(d).join("circle").attr("cx",c[0]).attr("cy",c[1]).attr("r",r).attr("fill","var(--acc)").attr("fill-opacity",.05).attr("stroke","var(--acc)").attr("stroke-width",2).attr("stroke-dasharray","6 5").attr("vector-effect","non-scaling-stroke");
  gR.selectAll("path").data(st.zc?[1]:[]).join("path").attr("d",`M${c[0]-0.9},${c[1]}h1.8M${c[0]},${c[1]-0.9}v1.8`).attr("stroke","var(--acc)").attr("stroke-width",2.5).attr("vector-effect","non-scaling-stroke")}
 function fitRad(){if(!st.zc)return;const c=px([st.zc[1],st.zc[0]]),r=(st.rad>0?st.rad:3)*1000/69;fitBox(c[0]-r,c[1]-r,c[0]+r,c[1]+r,0.08)}
