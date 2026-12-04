@@ -21,7 +21,7 @@ MN7({d:"2026-12-10",t:"10:00 AM",title:"Senior Task Force",cat:"human",place:"On
 MN7({d:"2026-12-10",title:"Preservation Committee",cat:"landuse",h:"Changes to historic buildings on Broadway, W 78th and W 71st",
  items:["2626 Broadway","321 West 78th Street","160 West 71 Street","Discussion of CB7 items at the 12/1 LPC meeting"],
  sum:["Proposed changes to 3 buildings in historic districts: 2626 Broadway, 321 W 78th St and 160 W 71st St","Recap of the city preservation agency's Dec 1 decisions on Upper West Side items"],
- kw:["historic buildings"],tags:["landmarks","historic district","preservation","lpc","upper west side"],subj:["2626 Broadway","321 West 78th St","160 West 71st St"]});
+ kw:["historic buildings"],tags:["landmarks","historic district","preservation","lpc","upper west side"]});
 MN7({d:"2026-12-16",title:"Housing & Land Use Committee",cat:"landuse",h:"Housing and new buildings"+NP,kw:["housing","new buildings"]});
 MN7({d:"2026-12-17",title:"Youth, Education & Libraries Committee",cat:"youth",h:"Schools, youth and libraries"+NP,kw:["schools","youth","libraries"]});
 MN7({d:"2026-12-21",title:"Parks & Environment Committee",cat:"parks",h:"Trash and recycling planning; volunteer help for parks",
@@ -45,7 +45,7 @@ MN8({d:"2026-12-16",title:"Full Board Meeting",cat:"board",place:"The Mezzanine,
 MN8({d:"2026-12-17",title:"Sanitation & Environment Committee",cat:"services",src:"https://cb8m.com/meetings/E153",h:"Trash and environment"+NP,kw:["sanitation","pollution"],tags:["sanitation","environment"]});
 MN8({d:"2027-01-04",title:"Transportation Committee",cat:"transport",src:"https://cb8m.com/meetings/E158",h:"No-parking zone on East 87th St at Madison Ave",
  items:["Request to change parking regulations at East 87th Street, from the northeast corner of Madison Ave to the hydrant in front of 55 E 87th St, to a No Parking Anytime zone"],
- sum:["Request to make the curb on East 87th St from Madison Ave to 55 E 87th St a no-parking-anytime zone"],kw:["streets"],tags:["transportation","parking","east 87th street","madison avenue"],subj:["East 87th St at Madison Ave"]});
+ sum:["Request to make the curb on East 87th St from Madison Ave to 55 E 87th St a no-parking-anytime zone"],kw:["streets"],tags:["transportation","parking","east 87th street","madison avenue"]});
 MN8({d:"2027-01-05",title:"Street Life Committee",cat:"services",src:"https://cb8m.com/meetings/E157",h:"Street fairs and sidewalks"+NP,kw:["public space"],tags:["street life","street fairs","sidewalks"]});
 MN8({d:"2027-01-06",title:"Roosevelt Island Committee",cat:"gov",src:"https://cb8m.com/meetings/E156",h:"Roosevelt Island"+NP,kw:["neighborhood plans"],tags:["roosevelt island"]});
 
@@ -192,6 +192,7 @@ for(const m of D.MEETINGS){const miss=req.filter(k=>m[k]==null);if(miss.length){
  m.kw.forEach(k=>{if(!D.KW[k]){console.log("BAD KW",k,m.cb,m.d);bad++}});
  if(m.online&&!/^https:\/\/([a-z0-9-]+\.)*(zoom\.us|webex\.com|teams\.microsoft\.com)\//.test(m.online.url)){console.log("BAD ONLINE",m.cb,m.d);bad++}
  const plainTxt=[m.h,...m.sum,...(m.plain?[m.plain.head,m.plain.why]:[])].join(" ");if(JAR.test(plainTxt)){console.log("JARGON",m.cb,m.d,plainTxt.match(JAR)[0]);bad++}
+ (m.subj||[]).forEach(x=>{if(!x||!Array.isArray(x.shapes)||!x.shapes.every(k=>D.SHAPES[k])||!x.e){console.log("BAD SUBJ",m.cb,m.d);bad++}});
  if(!/^\d{4}-\d\d-\d\d$/.test(m.d)||!/^(\d{1,2}:\d\d [AP]M|Time TBC)$/.test(m.t)){console.log("BAD DT",m.cb,m.d,m.t);bad++}}
 const noM=Object.keys(D.BOARDS).filter(cb=>!D.MEETINGS.some(m=>m.cb==cb));if(noM.length)console.log("NO MEETINGS",noM.join(","));
 if(noM.some(cb=>!["201","212"].includes(cb)))process.exit(1);
