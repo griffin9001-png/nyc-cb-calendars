@@ -171,8 +171,8 @@ mk({cb:413})({d:"2026-12-07",t:"7:00 PM",title:"Land Use Committee",cat:"landuse
 
 // ---- boards with nothing left in the window: directory-schedule entries
 const sch=(o)=>mk({st:"schedule",place:"Location not posted yet",kw:["full board meeting"],tags:["full board"],title:"Monthly Board Meeting",cat:"board",h:"Monthly board meeting"})(o);
-sch({cb:201,d:"2026-12-17",t:"6:00 PM",addr:"CB1 office: 3024 3rd Ave",ll:[40.8205,-73.9118],src:"https://www.nyc.gov/site/bronxcb1/calendar/calendar.page",items:["Estimated date: the directory lists the last Thursday (Dec 31); in November the board met the Thursday before the holiday. Confirm with the board"],sum:["Monthly full board meeting; date estimated, confirm with the board"]});
-sch({cb:212,d:"2027-01-28",t:"7:00 PM",addr:"CB12 office: 4101 White Plains Rd",ll:[40.8885,-73.8607],src:"https://www.nyc.gov/site/bronxcb12/index.page",items:["Fourth-Thursday slot per the city's community board directory; no December meeting posted (Dec 24 is Christmas Eve)"],sum:["Monthly full board meeting","Fourth-Thursday slot per the city directory"]});
+// Bronx CB1: the directory rule (last Thu) lands on Dec 31 and no December date is posted; no entry added.
+// Bronx CB12: the rule (4th Thu) lands on Dec 24 and the next slot (Jan 28) is past the window; no entry added.
 sch({cb:402,d:"2027-01-07",t:"6:30 PM",addr:"CB2 office: 43-22 50th St",ll:[40.7425,-73.9177],src:"https://www.nyc.gov/site/queenscb2/meetings/meeting-agendas-minutes.page",items:["First-Thursday slot per the city's community board directory"],sum:["Monthly full board meeting","First-Thursday slot per the city directory"]});
 sch({cb:410,d:"2027-01-07",t:"7:00 PM",addr:"CB10 office: 115-01 Lefferts Blvd",ll:[40.6862,-73.8236],src:"https://www.nyc.gov/site/queenscb10/meetings/agendas-minutes.page",items:["First-Thursday slot per the city's community board directory; December met at Old Mill Yacht Club, 163-15 Cross Bay Blvd"],sum:["Monthly full board meeting and public hearing","First-Thursday slot per the city directory"]});
 // ---- plain-language fixes on existing entries
@@ -194,6 +194,7 @@ for(const m of D.MEETINGS){const miss=req.filter(k=>m[k]==null);if(miss.length){
  const plainTxt=[m.h,...m.sum,...(m.plain?[m.plain.head,m.plain.why]:[])].join(" ");if(JAR.test(plainTxt)){console.log("JARGON",m.cb,m.d,plainTxt.match(JAR)[0]);bad++}
  if(!/^\d{4}-\d\d-\d\d$/.test(m.d)||!/^(\d{1,2}:\d\d [AP]M|Time TBC)$/.test(m.t)){console.log("BAD DT",m.cb,m.d,m.t);bad++}}
 const noM=Object.keys(D.BOARDS).filter(cb=>!D.MEETINGS.some(m=>m.cb==cb));if(noM.length)console.log("NO MEETINGS",noM.join(","));
+if(noM.some(cb=>!["201","212"].includes(cb)))process.exit(1);
 if(bad)process.exit(1);
 const j=x=>JSON.stringify(x);const head=txt.slice(0,txt.indexOf('const UPDATED'));
 fs.writeFileSync('data.js',head+`const UPDATED=${j(D.UPDATED)};
