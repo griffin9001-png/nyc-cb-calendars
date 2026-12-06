@@ -2,6 +2,14 @@
 
 Checked for all 59 boards on 2026-12-03. The weekly scheduled task reads the same list (its "KNOWN AGENDA LOCATIONS" section); update both when a board moves its agendas.
 
+## Linking rule for src ("View full details")
+
+Every meeting's src is the most specific public page for that meeting, in this order:
+1. The agenda file itself when the listing links one: a Google Drive AGENDA file in a Google Calendar description (use https://drive.google.com/file/d/<id>/view), an agenda PDF, a notice post, or the monthly committee agenda Google Doc (Manhattan CB7: https://docs.google.com/document/d/<doc id>/edit).
+2. The meeting's own event page (cbmanhattan/cbbronx/cbbrooklyn /event/... pages, cb8m.com/meetings/E<number>, cb12m.org/en/calendar/<slug>, brooklyncb11.org/event/..., cb14brooklyn.com/meeting/...).
+3. Otherwise the board page that shows the meeting with its details (the page embedding the board's Google Calendar, the calendar page that prints agendas inline), never the board's homepage when a calendar page exists.
+Do not use Google Calendar event links (they ask many visitors to sign in) or dl.airtable.com attachment links (they expire). Re-check src on kept meetings each week: when an agenda file appears, switch src to it.
+
 ## Fetching notes
 
 - FETCHING: www.nyc.gov pages and PDFs work with WebFetch or curl but block headless browsers; pages marked (browser) build their content with JavaScript, so open them with the pre-installed Playwright Chromium.
