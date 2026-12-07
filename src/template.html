@@ -20,7 +20,7 @@ PICTURE: the five-borough district map, Brooklyn lit, meeting pins coloured by c
 COLOUR and TYPE: sea blue, paper land, contour brown lines, ink text, magenta for streets; Overpass.
 LAYOUT: map large on the left, legend-style list in the margin; stacks map then list on phones.
 */
-:root{color-scheme:light dark;--sea:light-dark(#bfe3ee,#0d1c24);--land:light-dark(#fbfbf2,#16303b);--land2:light-dark(#ecebdd,#112630);--line:light-dark(#a8551b,#c98a5a);--ink:light-dark(#13242e,#e7eef1);--mute:light-dark(#5a6b74,#9fb2ba);--card:light-dark(#ffffff,#122631);--hi:light-dark(#dce6f5,#1d3a5c);--park:light-dark(#d9ecd2,#1d3a2c);--acc:light-dark(#003884,#8FB0FF);--ring:light-dark(#ffffff,#e7eef1);--st:light-dark(#d9cdb8,#2c4a57);--hwy:light-dark(#e3b27a,#6b5a3c)}
+:root{color-scheme:light dark;--sea:light-dark(#bfe3ee,#0d1c24);--land:light-dark(#fbfbf2,#16303b);--land2:light-dark(#ecebdd,#112630);--line:light-dark(#a8551b,#c98a5a);--ink:light-dark(#13242e,#e7eef1);--mute:light-dark(#4c5c64,#9fb2ba);--card:light-dark(#ffffff,#122631);--hi:light-dark(#dce6f5,#1d3a5c);--park:light-dark(#d9ecd2,#1d3a2c);--acc:light-dark(#003884,#8FB0FF);--ring:light-dark(#ffffff,#e7eef1);--st:light-dark(#d9cdb8,#2c4a57);--hwy:light-dark(#e3b27a,#6b5a3c)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--sea);color:var(--ink);font:16px/1.5 Overpass,system-ui,sans-serif;overflow-x:clip}
@@ -35,7 +35,7 @@ input[type=text]{font:inherit;font-size:16px;height:44px;padding:0 12px;border:1
 #q{width:230px}
 button{font:inherit;font-size:15px;min-height:44px;padding:0 14px;border-radius:8px;border:1.5px solid var(--ink);background:var(--ink);color:var(--card);cursor:pointer;font-weight:600}
 button.ghost{background:transparent;color:var(--ink)}
-button:focus-visible,input:focus-visible,.chip:focus-visible,.mt:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+button:focus-visible,input:focus-visible,.chip:focus-visible,.mtb:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .chips{display:flex;flex-wrap:wrap;gap:6px;padding:0 max(4vw,16px) 14px}
 .chip{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 12px;border-radius:18px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font-size:14px;cursor:pointer;font-weight:600}
 .chip i{width:11px;height:11px;border-radius:50%;flex:none}
@@ -59,7 +59,7 @@ button:focus-visible,input:focus-visible,.chip:focus-visible,.mt:focus-visible{o
 .mt{display:grid;grid-template-columns:62px minmax(0,1fr);gap:4px 12px;padding:12px 16px;border-bottom:1px solid color-mix(in srgb,var(--line) 25%,transparent);cursor:pointer}
 .mt:hover{background:var(--land2)}.mt.on{background:var(--hi)}
 .tm{font-weight:800;font-size:15px;white-space:nowrap;line-height:1.3}
-.mt h3{margin:0;font-size:16px;line-height:1.3;font-weight:700}
+.mt h3{margin:0;font-size:16px;line-height:1.3;font-weight:700}.mtb{all:unset;cursor:pointer;font:inherit;color:inherit;text-align:left;border-radius:3px}.mtb:focus-visible{outline-offset:3px}.mt h3 .np{display:inline-block}
 .meta{font-size:13px;color:var(--mute);display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:2px}
 .tag{font-size:12px;padding:1px 8px;border-radius:10px;background:var(--land2);border:1px solid color-mix(in srgb,var(--line) 40%,transparent);white-space:nowrap}
 .tag.m{background:var(--acc);color:var(--card);border-color:var(--acc)}
@@ -123,7 +123,7 @@ button:focus-visible,input:focus-visible,.chip:focus-visible,.mt:focus-visible{o
 .jump a.on{background:var(--ink);color:var(--card)}
 #mb,#side,#top{scroll-margin-top:60px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
-.mt .cm .dot{display:inline-block;margin-right:6px;vertical-align:1px}.mt .cm{font-size:12px;color:var(--mute);margin:1px 0 3px}.mt h3 .np{font-weight:400;font-size:12px;color:var(--mute);white-space:nowrap}
+.mt .cm .dot{display:inline-block;margin-right:6px;vertical-align:1px}.mt .cm{font-size:12px;color:var(--mute);margin:1px 0 3px}.pnp{margin:4px 0 0;font-size:13px;color:var(--mute)}.mt h3 .np{font-weight:400;font-size:12px;color:var(--mute);white-space:nowrap}
 .join{padding:28px max(4vw,16px) 8px;border-top:1px solid var(--line);margin-top:18px}
 .join h2{font-weight:800;font-size:clamp(22px,3vw,30px);line-height:1.1;margin:0 0 6px}
 .join .lead{max-width:62em}
@@ -204,7 +204,7 @@ details.cal .calm button.ma:hover{background:color-mix(in srgb,var(--ink) 10%,tr
 .wrap{grid-template-columns:minmax(0,1fr);border-top:0}
 .side{border-right:0;border-top:0;max-height:none}
 .mapbox{min-height:0;height:72vh}
-.wrap[data-v=list] .mapbox{position:absolute;left:-300vw;top:0;width:100vw}
+.wrap[data-v=list] .mapbox{position:absolute;left:-300vw;top:0;width:100vw;visibility:hidden}
 .wrap[data-v=map] .side{display:none}
 .pop,.pop:not(.moved){position:fixed;left:8px!important;right:8px;top:auto!important;bottom:8px;width:auto;max-height:74vh;z-index:30;box-shadow:0 -4px 30px rgb(0 0 0/.25);padding:12px 14px 14px}
 .pop .grip{display:none}
@@ -286,12 +286,13 @@ body.scrolled .top h1{transform:scale(.55)}
 <div class="sum" id="sum" hidden><span id="sumt"></span><label class="rl" id="rl"><span class="vh">Distance</span><select id="rad"><option value="0.5">Within ½ mi</option><option value="1" selected>Within 1 mi</option><option value="2">Within 2 mi</option><option value="3">Within 3 mi</option><option value="5">Within 5 mi</option><option value="0">Any distance</option></select></label><button type="button" class="lnk" id="edit">Edit</button></div>
 <div class="vt" id="vt" role="group" aria-label="View"><button type="button" data-v="list" aria-pressed="true">List</button><button type="button" data-v="map" aria-pressed="false">Map</button></div>
 <main class="wrap" id="wrap" data-v="list">
-<aside class="side" id="side" aria-live="polite"></aside>
+<p class="vh" id="cnt" role="status"></p>
+<aside class="side" id="side" aria-label="Meetings"></aside>
 <div class="mapbox" id="mb">
 <svg id="map" role="img" aria-label="Map of New York City community districts with community board meeting locations"></svg>
 <div class="mode" role="group" aria-label="Map view"><button type="button" data-m="mtg" aria-pressed="true">Meeting places</button><button type="button" data-m="subj" aria-pressed="false">What's discussed</button></div>
 <div class="zb"><button type="button" id="zi" aria-label="Zoom in"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-plus"/></svg></button><button type="button" id="zo" aria-label="Zoom out"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-minus"/></svg></button><select id="zt" aria-label="Zoom to"><option value="">Zoom to…</option><option value="near">Near me</option><option value="1">Manhattan</option><option value="3">Brooklyn</option><option value="4">Queens</option><option value="2">Bronx</option><option value="5">Staten Island</option><option value="all">Whole city</option></select></div>
-<div class="pop" id="pop" hidden role="dialog" aria-label="Meeting details"></div>
+<div class="pop" id="pop" hidden role="dialog" aria-labelledby="poph"></div>
 <button type="button" class="lq" id="lq" aria-label="What the pins mean" aria-expanded="false">?</button>
 <div class="legend" id="lg" hidden><div class="lg"><span class="dot" style="background:var(--tp)"></span>On your topics</div><div class="lg"><span class="dot" style="background:var(--pin)"></span>Other meetings</div><div class="lg"><span class="dot" style="background:var(--acc)"></span>Meetings in a district you tapped, or all meetings when no topic is picked</div><div class="lg"><span class="dot" style="background:var(--mute);width:16px;height:16px"></span><span class="dot" style="background:var(--mute);width:8px;height:8px"></span>Bigger = sooner</div></div>
 </div>
@@ -322,7 +323,8 @@ body.scrolled .top h1{transform:scale(.55)}
 <script>const DEC=s=>{const v=s.split(",").map(Number),o=[];let x=0,y=0;for(let i=0;i<v.length;i+=2){x+=v[i];y+=v[i+1];o.push([x/1e4,y/1e4])}return o};
 const CD=Object.fromEntries(Object.entries(__CDE__).map(([k,r])=>[k,r.map(DEC)]));
 const STREETS=__STE__.flatMap(([n,t,p])=>p.map(s=>[n,t,DEC(s)]));</script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="d3.min.js"></script>
+<script>window.d3||document.write('<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"><\/script>')</script>
 <script>
 const ICO={rec:"volleyball",parks:"trees",streets:"bus",housing:"house",build:"building-2",historic:"landmark",env:"leaf",clean:"trash-2",safety:"shield",bars:"utensils",biz:"store",arts:"drama",kids:"school",health:"heart-pulse"};function ic(n,c){return n?`<svg class="ic${c?" "+c:""}" aria-hidden="true" focusable="false"><use href="#i-${n}"/></svg>`:""}
 
@@ -388,17 +390,17 @@ function render(){renderJoin();queueMicrotask(drawSubj);document.getElementById(
  const miss=(msg,sub,btn)=>`<div class="miss" role="status"><b>${msg}</b>${sub?`<span>${sub}</span>`:""}${btn||""}</div>`;
  const where=st.zc&&st.rad>0&&!st.board?" "+radTxt+" of "+esc(st.zip):"";
  const srt=(a,b)=>a.d.localeCompare(b.d)||tm(a.t)-tm(b.t)||a.cb-b.cb;vis.sort(srt);
- const row=m=>`<div class="mt${st.sel===m.id?" on":""}" data-id="${m.id}" tabindex="0" role="button"><div class="tm">${esc(rel(m.d).replace(",",""))}<span>${esc(m.t.replace(":00","").replace(" PM","pm").replace(" AM","am"))}</span></div><div><h3>${hd(m)}</h3><div class="meta">${(()=>{const ts=topicsOf(m);return ts.length?`<span class="rem">${ts.map(i=>`<span role="img" title="${esc(i.l)}" aria-label="${esc(i.l)}">${ic(ICO[i.id])}</span>`).join("")}</span>`:""})()}${st.zc?`${dmi(m.ll,st.zc).toFixed(1)} mi`:esc(hood(m.cb))}</div></div></div>`;
+ const row=m=>`<div class="mt${st.sel===m.id?" on":""}${np(m)?" npr":""}" data-id="${m.id}"><div class="tm">${esc(rel(m.d).replace(",",""))}<span>${esc(m.t.replace(":00","").replace(" PM","pm").replace(" AM","am"))}</span></div><div><h3><button type="button" class="mtb"${st.sel===m.id?' aria-current="true"':""}>${hd(m)}</button>${np(m)?' <span class="np">Agenda not posted yet</span>':""}</h3><div class="meta">${(()=>{const ts=topicsOf(m);return ts.length?`<span class="rem">${ts.map(i=>`<span role="img" title="${esc(i.l)}" aria-label="${esc(i.l)}">${ic(ICO[i.id])}</span>`).join("")}</span>`:""})()}${st.zc?`${dmi(m.ll,st.zc).toFixed(1)} mi`:esc(hood(m.cb))}</div></div></div>`;
  if(!vis.length){const nr=nextR(()=>true);
   h+=miss(`No meetings${where||" found"}`,nr!==undefined?"Here are the closest ones instead.":"Boards usually post meetings a week or two ahead.",nr!==undefined?widen(nr):"");
   if(nr!==undefined){const near=upAll.slice().sort((x,y)=>dmi(x.ll,st.zc)-dmi(y.ll,st.zc)).slice(0,8).sort(srt);h+=`<div class="sec out">Closest meetings <span>outside your search</span></div>`+near.map(row).join("")}}
- else if(ints.size){const a=vis.filter(m=>tp.has(m.id)&&inR(m)),fr=vis.filter(m=>st.far&&st.far.has(m.id)).sort((x,y)=>dmi(x.ll,st.zc)-dmi(y.ll,st.zc)),b=vis.filter(m=>!tp.has(m.id)&&inR(m)),lim=st.allTp?a.length:3;
+ else if(ints.size){const a=vis.filter(m=>tp.has(m.id)&&inR(m)).sort((x,y)=>np(x)-np(y)),fr=vis.filter(m=>st.far&&st.far.has(m.id)).sort((x,y)=>dmi(x.ll,st.zc)-dmi(y.ll,st.zc)),b=vis.filter(m=>!tp.has(m.id)&&inR(m)),lim=st.allTp?a.length:3;
   if(a.length){h+=`<div class="sec">On your topics <span>${a.length}</span></div>`+a.slice(0,lim).map(row).join("");if(a.length>lim)h+=`<button type="button" class="lnk smore" id="smore">Show ${a.length-lim} more on your topics</button>`}
   else if(fr.length){const nr=nextR(m=>tp.has(m.id));h+=miss(`No meetings on your topics${where}`,"The closest meetings on your topics are below.",nr!==undefined?widen(nr):"")+`<div class="sec">On your topics <span>outside your search</span></div>`+fr.map(row).join("")}
   else h+=miss("No meetings match your topics","Try different topics, or check back as boards post new agendas.",`<button type="button" class="wbtn" id="chgt">Change topics</button>`);
   if(b.length)h+=`<div class="sec${a.length?"":" out"}">Other meetings${st.zc?" nearby":""} <span>${b.length}</span></div>`+b.map(row).join("")}
  else h+=vis.map(row).join("");
- side.innerHTML=h;
+ side.innerHTML=h;{const c=document.getElementById("cnt"),s=`${vis.length} meeting${vis.length===1?"":"s"} shown`;if(c.textContent!==s)c.textContent=s}
 const ct=document.getElementById("chgt");if(ct)ct.onclick=()=>document.getElementById("edit").click();
  side.querySelectorAll(".wbtn[data-r]").forEach(x=>x.onclick=()=>{st.rad=+x.dataset.r;document.getElementById("rad").value=String(st.rad);saveRad();st.sel=null;pop.hidden=true;render();if(st.zc)fitRad()});
  const wb=document.getElementById("wider");if(wb)wb.onclick=()=>{st.rad=[0.5,1,2,3,5].find(r=>r>st.rad);document.getElementById("rad").value=String(st.rad);saveRad();render();fitRad()};
@@ -415,14 +417,14 @@ function shortPlace(m){let t=m.place.replace(/\s*\([^)]*\)/g,"").trim();if(/^onl
 function locLinks(m){const on=/^online/i.test(m.place),o=m.online;return o?`<div class="locs"><button type="button" class="map jn">${esc(o.svc)} details</button></div>`:""}
 function joinView(m){const o=m.online;pop.innerHTML=`<button type="button" class="x" aria-label="Close"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-x"/></svg></button><button type="button" class="lnk bk"><svg class="ic in" aria-hidden="true" focusable="false"><use href="#i-arrow-left"/></svg> Back</button><div class="when" style="margin-top:6px">${esc(o.svc)} details</div><div class="dsub">${esc(rel(m.d))} ${esc(m.t.replace(":00",""))} · ${esc((m.h||m.title).replace(/: agenda not posted.*$/,""))}</div><dl class="jd"><dt>Link</dt><dd><a href="${esc(o.url)}" target="_blank" rel="noopener">Open in ${esc(o.svc)}${ic("arrow-up-right","ext")}</a></dd>${o.id?`<dt>Meeting ID</dt><dd class="sel">${esc(o.id)}</dd>`:""}${o.pass?`<dt>Passcode</dt><dd class="sel">${esc(o.pass)}</dd>`:""}${o.phone?`<dt>Call in</dt><dd><a href="tel:${esc(o.phone.replace(/[^0-9+]/g,""))}">${esc(o.phone)}</a></dd>`:""}</dl><button type="button" class="ghost cpl">Copy link</button><span class="cpd"></span>`;pop.scrollTop=0;pop.querySelector(".x").onclick=closePop;pop.querySelector(".bk").onclick=()=>openPop(m);pop.querySelector(".cpl").onclick=async()=>{try{await navigator.clipboard.writeText(o.url);pop.querySelector(".cpd").textContent=" Copied"}catch(_){pop.querySelector(".cpd").textContent=" "+o.url}}}
 function openPop(m){const full=new Date(m.d+"T12:00:00").toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric"});const r=rel(m.d),p=plain(m),rr=rel2(m),tp=ints.size&&rr.s>0,b=BOARDS[m.cb];
-pop.innerHTML=`<button type="button" class="x" aria-label="Close"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-x"/></svg></button><div class="grip"><div class="bar" style="background:${tp?"var(--tp)":"var(--pin)"}"></div></div><div class="when">${esc(r)} <span>${esc(m.t.replace(":00",""))}</span></div><h3>${esc((m.h||p.head).replace(/: agenda not posted.*$/,""))}</h3>${(()=>{const ts=topicsOf(m);return ts.length?`<div class="ptop">${ts.map(i=>`<span class="pt${ints.has(i.id)?" on":""}" role="img" title="${esc(i.l)}" aria-label="${esc(i.l)}">${ic(ICO[i.id])}</span>`).join("")}</div>`:""})()}${(()=>{const w=cleanWhy(p.spec?p.why:(m.sum[0]||""));return w&&w.toLowerCase()!==(m.h||"").replace(/: agenda not posted.*$/,"").toLowerCase()?`<p class="why">${esc(w)}</p>`:""})()}${locLinks(m)}${aboutHtml(m)}${m.st==="schedule"?'<p class="sch">Date from the usual schedule; confirm</p>':""}<div class="pacts">${calMenu(m,"p")}<details class="cal mo"><summary>More</summary><div class="calm">${/^online/i.test(m.place)?"":`<a href="${mapUrl(m.addr,m.cb)}" target="_blank" rel="noopener">Directions</a>`}<button type="button" class="ma" data-a="cmt">Write a comment</button><a href="${esc(m.src)}" target="_blank" rel="noopener">View full details</a></div></details><span class="cst" role="status"></span></div><div class="cmt" hidden><textarea aria-label="Comment draft">${esc(cmtText(m,rr.hit))}</textarea><p class="sendto"><b>Send to ${esc(bname(m.cb))}</b>${b.email?` · <span class="sel">${esc(b.email)}</span>`:""}</p><div class="pacts">${b.email?`<a class="btn mail" href="#">Email it to the board</a>`:""}<button type="button" class="ghost cp">Copy text</button><span class="cpd"></span></div></div>`;
+pop.innerHTML=`<button type="button" class="x" aria-label="Close"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-x"/></svg></button><div class="grip"><div class="bar" style="background:${tp?"var(--tp)":"var(--pin)"}"></div></div><div class="when">${esc(r)} <span>${esc(m.t.replace(":00",""))}</span></div><h3 id="poph" tabindex="-1">${esc((m.h||p.head).replace(/: agenda not posted.*$/,""))}</h3>${np(m)?'<p class="np pnp">Agenda not posted yet</p>':""}${(()=>{const ts=topicsOf(m);return ts.length?`<div class="ptop">${ts.map(i=>`<span class="pt${ints.has(i.id)?" on":""}" role="img" title="${esc(i.l)}" aria-label="${esc(i.l)}">${ic(ICO[i.id])}</span>`).join("")}</div>`:""})()}${(()=>{const w=cleanWhy(p.spec?p.why:(m.sum[0]||""));return w&&w.toLowerCase()!==(m.h||"").replace(/: agenda not posted.*$/,"").toLowerCase()?`<p class="why">${esc(w)}</p>`:""})()}${locLinks(m)}${aboutHtml(m)}${m.st==="schedule"?'<p class="sch">Date from the usual schedule; confirm</p>':""}<div class="pacts">${calMenu(m,"p")}<details class="cal mo"><summary>More</summary><div class="calm">${/^online/i.test(m.place)?"":`<a href="${mapUrl(m.addr,m.cb)}" target="_blank" rel="noopener">Directions</a>`}<button type="button" class="ma" data-a="cmt">Write a comment</button><a href="${esc(m.src)}" target="_blank" rel="noopener">View full details</a></div></details><span class="cst" role="status"></span></div><div class="cmt" hidden><textarea aria-label="Comment draft">${esc(cmtText(m,rr.hit))}</textarea><p class="sendto"><b>Send to ${esc(bname(m.cb))}</b>${b.email?` · <span class="sel">${esc(b.email)}</span>`:""}</p><div class="pacts">${b.email?`<a class="btn mail" href="#">Email it to the board</a>`:""}<button type="button" class="ghost cp">Copy text</button><span class="cpd"></span></div></div>`;
 pop.classList.remove("moved");pop.style.left=pop.style.top=pop.style.width="";pop.hidden=false;pop.scrollTop=0;pop.querySelectorAll(".pl button").forEach(b=>b.onclick=()=>{st.subKey=b.dataset.k;const x=SUBS.find(s=>s.key===st.subKey);if(st.mode==="subj")st.anchor=x.c;render();openPop(m);if(!x.s.area)fitSub(x)});pop.querySelector(".x").onclick=closePop;const jb=pop.querySelector(".jn");if(jb)jb.onclick=()=>joinView(m);
 pop.querySelectorAll(".ma").forEach(x=>x.onclick=()=>{x.closest("details").open=false;if(x.dataset.a==="cmt"){const c=pop.querySelector(".cmt");c.hidden=!c.hidden;if(!c.hidden)c.scrollIntoView({block:"nearest",behavior:"smooth"})}else{pop.querySelector(".cmt").hidden=true;setView("map");focusPin(m)}});
 const done=t=>{pop.querySelector(".cmt").hidden=true;const o=pop.querySelector(".cst");o.textContent=t;clearTimeout(o._t);o._t=setTimeout(()=>o.textContent="",5000)};
 const ml=pop.querySelector(".mail");if(ml)ml.onclick=()=>{ml.href="mailto:"+b.email+"?subject="+encodeURIComponent("Comment: "+p.head)+"&body="+encodeURIComponent(pop.querySelector(".cmt textarea").value);setTimeout(()=>done("Email draft opened"),0)};
 const cp=pop.querySelector(".cp");if(cp)cp.onclick=async()=>{const t=pop.querySelector(".cmt textarea"),o=pop.querySelector(".cpd");try{await navigator.clipboard.writeText(t.value);done("Copied")}catch(_){t.select();o.textContent="Select all and copy"}};
-placePop()}
-function closePop(){pop.hidden=true;st.sel=null;st.anchor=null;render()}
+placePop();const ph=pop.querySelector("#poph");if(ph)ph.focus({preventScroll:true})}
+function closePop(){const id=st.sel;pop.hidden=true;st.sel=null;st.anchor=null;render();const b=id!==null&&document.querySelector(`.mt[data-id="${id}"] .mtb`);if(b&&b.offsetParent)b.focus({preventScroll:true})}
 function placePop(){if(pop.hidden||st.sel===null||pop.classList.contains("moved"))return;if(innerWidth<=820){pop.style.left="";pop.style.top="";return}const m=MEETINGS[st.sel],t=d3.zoomTransform(svg.node()),box=document.getElementById("mb"),W=box.clientWidth,H=box.clientHeight;const a=st.anchor||m.p,sx=t.x+t.k*a[0],sy=t.y+t.k*a[1],pw=pop.offsetWidth,ph=pop.offsetHeight;let x=sx+16,y=sy-24;const xs=SUBS.filter(s=>s.m===m&&!s.s.area);if(xs.length){const pts=[m.p,...xs.flatMap(s=>s.rings.flat())].map(p=>t.x+t.k*p[0]);const lo=Math.min(...pts),hi=Math.max(...pts);if(W-hi>=lo){x=Math.max(hi+16,W-pw-12)}else{x=Math.min(lo-16-pw,12)}y=56;pop.style.left=Math.max(8,Math.min(x,W-pw-8))+"px";pop.style.top=y+"px";return}if(x+pw>W-8)x=sx-16-pw;x=Math.max(8,Math.min(x,W-pw-8));y=Math.max(8,Math.min(y,H-ph-8));pop.style.left=x+"px";pop.style.top=y+"px"}
 function focusPin(m){if(m.subj&&!m.subj.every(s=>s.area)){fitMeeting(m,false);return}const n=svg.node(),W=n.clientWidth,H=n.clientHeight,k=Math.max(d3.zoomTransform(n).k,9),cy=innerWidth<=820?H*0.3:H/2;svg.transition().duration(450).call(zoom.transform,d3.zoomIdentity.translate(W/2-k*m.p[0],cy-k*m.p[1]).scale(k))}
 function select(id,fromMap){st.sel=id;st.anchor=null;st.subKey=null;render();const m=MEETINGS[id];openPop(m);
@@ -433,7 +435,6 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!pop.hidden)closePo
 pop.addEventListener("pointermove",e=>{if(!dg)return;if(!dg.on&&Math.hypot(e.clientX-dg.sx,e.clientY-dg.sy)<5)return;if(!dg.on){dg.on=true;pop.classList.add("moved","dragging");pop.style.width=dg.w+"px"}const x=Math.max(0,Math.min(e.clientX-dg.box.left-dg.dx,dg.box.width-dg.w)),y=Math.max(0,Math.min(e.clientY-dg.box.top-dg.dy,dg.box.height-40));pop.style.left=x+"px";pop.style.top=y+"px";e.preventDefault()});
 const end=()=>{if(dg&&dg.on)pop.classList.remove("dragging");dg=null};pop.addEventListener("pointerup",end);pop.addEventListener("pointercancel",end)}
 document.getElementById("side").addEventListener("click",e=>{if(e.target.closest("a"))return;const r=e.target.closest(".mt");if(r)select(+r.dataset.id,false)});
-document.getElementById("side").addEventListener("keydown",e=>{const r=e.target.closest(".mt");if(r&&(e.key==="Enter"||e.key===" ")){e.preventDefault();select(+r.dataset.id,false)}});
 
 st.mode="mtg";st.anchor=null;
 const SH=Object.fromEntries(Object.entries(SHAPES).map(([k,r])=>[k,r.map(s=>{const v=s.split(",").map(Number),o=[];let x=0,y=0;for(let i=0;i<v.length;i+=2){x+=v[i];y+=v[i+1];o.push(px([x/1e5,y/1e5]))}return o})]));
@@ -498,6 +499,7 @@ health:"Hospitals and clinics, senior centers, shelters and food pantries."};
 document.getElementById("tdl").innerHTML=INTERESTS.map(i=>`<div><dt><span aria-hidden="true">${ic(ICO[i.id])}</span> ${esc(i.l)}</dt><dd>${esc(TD[i.id]||"")}</dd></div>`).join("");
 document.getElementById("tback").onclick=e=>{e.preventDefault();const st0=document.getElementById("start");if(st0.hidden)document.getElementById("edit").click();else st0.scrollIntoView({behavior:"smooth",block:"start"})};
 document.getElementById("tlink").onclick=e=>{e.preventDefault();document.getElementById("topics").open=true;document.getElementById("topics").scrollIntoView({behavior:"smooth",block:"start"})};
+function np(m){return /: agenda not posted/.test(m.h||m.title)}
 function hd(m){const h=m.h||m.title,i=h.indexOf(": agenda not posted");return esc(i<0?h:h.slice(0,i))}
 const shay=m=>(m.title+" "+m.sum.join(" ")+" "+m.items.join(" ")+" "+m.tags.join(" ")+" "+m.kw.join(" ")).toLowerCase();
 const hood=cb=>BOARDS[cb].n.replace(/\s*\([^)]*\)/g,"").split(",").map(s=>s.trim()).slice(0,2).join(" & ");
@@ -536,10 +538,10 @@ function run(scroll){const z=document.getElementById("zip2").value.trim();st.zip
  document.getElementById("sumt").innerHTML=`<b>${esc(nt||"All topics")}</b>${z?` · near ${esc(z)}`:""}`;
  document.getElementById("rl").hidden=!st.zc;document.getElementById("start").hidden=true;document.getElementById("sum").hidden=false;
  render();if(st.zc)fitRad();else if(st.zipCbs)zoomTo(feats.filter(f=>st.zipCbs.includes(f.code)));else zoomTo(BK(),0.04);
- if(scroll)document.getElementById("sum").scrollIntoView({behavior:"smooth",block:"start"})}
+ if(scroll){document.getElementById("sum").scrollIntoView({behavior:"smooth",block:"start"});const h2=document.querySelector("#side .bcard h2");if(h2){h2.tabIndex=-1;h2.focus({preventScroll:true})}}}
 document.getElementById("go").onclick=()=>run(true);
 document.getElementById("zip2").addEventListener("keydown",e=>{if(e.key==="Enter")run(true)});
-document.getElementById("edit").onclick=()=>{document.getElementById("sum").hidden=true;const s=document.getElementById("start");s.hidden=false;s.scrollIntoView({behavior:"smooth",block:"start"})};
+document.getElementById("edit").onclick=()=>{document.getElementById("sum").hidden=true;const s=document.getElementById("start");s.hidden=false;s.scrollIntoView({behavior:"smooth",block:"start"});document.getElementById("zip2").focus({preventScroll:true})};
 try{const s=JSON.parse(localStorage.getItem("cbi")||"null");if(s&&((s.i&&s.i.length)||s.z)){(s.i||[]).forEach(i=>{if(!INTERESTS.some(x=>x.id===i))return;ints.add(i);const b=tiles.querySelector(`[data-i="${i}"]`);if(b)b.setAttribute("aria-pressed","true")});document.getElementById("zip2").value=s.z||"";syncAll();queueMicrotask(()=>run(false))}}catch(_){}
 
 {const hd=document.getElementById("top");const setH=()=>document.documentElement.style.setProperty("--hh",hd.offsetHeight+"px");const onS=()=>{const c=document.body.classList.contains("scrolled"),on=c?scrollY>8:scrollY>40;if(c!==on)document.body.classList.toggle("scrolled",on)};addEventListener("scroll",onS,{passive:true});addEventListener("resize",setH);onS();setH();document.getElementById("home").onclick=e=>{e.preventDefault();scrollTo({top:0,behavior:"smooth"})}}
