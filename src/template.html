@@ -341,7 +341,7 @@ body.scrolled .top h1{transform:scale(.7)}
 .mode button[aria-disabled=true]{opacity:.55;cursor:not-allowed}
 #sjc{font-weight:400}
 .plbl{font-style:italic;font-weight:600;fill:light-dark(#2f6b2a,#9fd79a);paint-order:stroke;stroke:var(--land);pointer-events:none}
-.slbl{fill:light-dark(#6b5a45,#b9c7cc);paint-order:stroke;stroke:var(--land);pointer-events:none;font-weight:600}
+.slbl{fill:light-dark(#6b5a45,#b9c7cc);paint-order:stroke;stroke:var(--land);stroke-opacity:.7;pointer-events:none;font-weight:600}
 .hit{fill:transparent;cursor:pointer}
 @media(pointer:coarse){.tile{min-height:44px}.tall,.tlink{display:inline-flex;align-items:center;min-height:44px}.mode button{min-height:44px}.lnk{min-height:44px}.pl button{min-height:44px}.lq{min-height:44px}}
 @media(max-width:820px){.mapbox{height:calc(100svh - var(--hh,52px) - var(--vth,57px))}}
@@ -431,7 +431,7 @@ gD.selectAll("path").data(feats).join("path").attr("d",f=>f.d).attr("class","dis
 gB.selectAll("path").data(feats).join("path").attr("d",f=>f.d).attr("fill","none").attr("vector-effect","non-scaling-stroke").attr("stroke-linejoin","round").attr("stroke","var(--line)").attr("stroke-width",1.1);
 gS.selectAll("path").data(STREETS).join("path").attr("d",s=>"M"+s[2].map(px).map(p=>p[0].toFixed(2)+","+p[1].toFixed(2)).join("L")).attr("fill","none").attr("vector-effect","non-scaling-stroke").attr("stroke-linecap","round").attr("stroke-linejoin","round").style("stroke",s=>s[1]?"var(--hwy)":"var(--st)").attr("stroke-width",s=>s[1]?2:1.1);
 gL.selectAll("text").data(feats.filter(f=>COV.has(f.boro)&&!f.joint)).join("text").attr("x",f=>f.c[0]).attr("y",f=>f.c[1]).attr("text-anchor","middle").attr("dy","0.35em").text(f=>f.num).style("fill","var(--line)").style("font-weight",800).style("pointer-events","none");
-let lblT;const labelsT=t=>{clearTimeout(lblT);gSL&&gSL.selectAll("text").attr("font-size",10/t.k+"px").attr("stroke-width",3/t.k+"px");lblT=setTimeout(()=>labels(t),120)};
+let lblT;const labelsT=t=>{clearTimeout(lblT);gSL&&gSL.selectAll("text").attr("font-size",10/t.k+"px").attr("stroke-width",2/t.k+"px");lblT=setTimeout(()=>labels(t),120)};
 const zoom=d3.zoom().scaleExtent([0.5,40]).on("zoom",e=>{root.attr("transform",e.transform);const k=e.transform.k;gB.select("text.si").attr("font-size",20/k+"px").attr("stroke-width",4/k);gS.style("opacity",k>1.6?1:0.55);gL.selectAll("text").attr("font-size",13/k+"px").style("opacity",k>0.9?1:0);gP.selectAll("rect.pin").each(function(){sz(this,k)});hits(k);gX.selectAll("circle.halo").attr("r",16/k);labelsT(e.transform);gX.selectAll("text.lbl").attr("font-size",12/k+"px").attr("stroke-width",3/k+"px").style("display",function(){return st.mode==="subj"&&k>7&&st.sel===null?null:"none"});placePop()});
 zoom.filter(e=>e.type==="wheel"?(e.ctrlKey||e.metaKey):(!e.ctrlKey&&!e.button));
 svg.call(zoom).on("dblclick.zoom",null);
@@ -446,7 +446,7 @@ const SLAB=(()=>{const by={};STREETS.forEach(([n,h,c])=>{if(!n)return;const P=c.
 const gSL=root.append("g").style("pointer-events","none");
 function labels(t){const k=t.k,W=svg.node().clientWidth,H=svg.node().clientHeight;gN.selectAll("text.plbl").attr("font-size",11/k+"px").attr("stroke-width",3/k+"px").style("display",k>=2.2?null:"none");
  if(k<9){gSL.selectAll("text").remove();return}const boxes=[],out=[];for(const s of SLAB){const sx=t.x+k*s.x,sy=t.y+k*s.y;if(sx<-40||sy<-40||sx>W+40||sy>H+40)continue;const w=s.n.length*6.2+8;if(s.L*k<w*1.1)continue;const r=Math.abs(s.ang)*Math.PI/180,bw=Math.abs(w*Math.cos(r))+12*Math.abs(Math.sin(r)),bh=Math.abs(w*Math.sin(r))+12*Math.abs(Math.cos(r));const b=[sx-bw/2,sy-bh/2,sx+bw/2,sy+bh/2];if(boxes.some(o=>b[0]<o[2]&&b[2]>o[0]&&b[1]<o[3]&&b[3]>o[1]))continue;boxes.push(b);out.push(s);if(out.length>=60)break}
- gSL.selectAll("text").data(out,s=>s.n).join("text").attr("class","slbl").attr("text-anchor","middle").attr("dy","0.35em").attr("transform",s=>`translate(${s.x},${s.y}) rotate(${s.ang})`).attr("font-size",10/k+"px").attr("stroke-width",3/k+"px").text(s=>s.n)}
+ gSL.selectAll("text").data(out,s=>s.n).join("text").attr("class","slbl").attr("text-anchor","middle").attr("dy","0.35em").attr("transform",s=>`translate(${s.x},${s.y}) rotate(${s.ang})`).attr("font-size",10/k+"px").attr("stroke-width",2/k+"px").text(s=>s.n)}
 document.getElementById("zi").onclick=()=>svg.transition().duration(DUR(250)).call(zoom.scaleBy,1.6);
 document.getElementById("zo").onclick=()=>svg.transition().duration(DUR(250)).call(zoom.scaleBy,1/1.6);
 document.getElementById("zt").onchange=e=>{const v=e.target.value;e.target.value="";if(!v)return;if(v==="near"){if(st.zc)fitRad();else zoomTo(BK(),0.04)}else if(v==="all")zoomTo(feats,0.03);else{const b=+v;zoomTo(feats.filter(f=>f.boro===b),b===1?0.1:b===3?0.04:0.03)}};
