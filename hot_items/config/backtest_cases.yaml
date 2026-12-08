@@ -8,11 +8,10 @@ positives:
     committee: Full Board
     title: "NYC DOT presentation: DeKalb Ave / Lafayette Ave protected bike lane and bus lane redesign"
     hot_by: "2026-12-04"
-  - item_id: bk1-mccarren-park-plan
+  - item_id: bk1-2026-12-02-parks-mccarren
     board: BK1
-    meeting_date: null          # unconfirmed. Candidate: BK1 Parks Committee, Wed Dec 2, 2026, 6 PM, 86 Kent Ave
-                                # (Bushwick Daily, Nov 30: "the field's design"; not confirmed to be McCarren).
-                                # Fill from the board calendar; backtest.py skips a case with no date.
-    committee: Parks Committee
-    title: "NYC Parks: McCarren Park plan, including the tennis courts"
-    hot_by: null                # 3 days before meeting_date when null
+    meeting_date: "2026-12-02"   # Parks & Waterfront Committee, 6 PM, 86 Kent Ave (data.js history, commit 040b4b9)
+    committee: Parks & Waterfront Committee
+    kw: [tennis, parks, public space]   # the meeting's kw in data.js, which the live agenda collector passes on
+    title: "Hearing: NYC Parks presentation on the McCarren Park asphalt field (N 12th St between Bedford Ave and Berry St), presented by the North Brooklyn Parks administrator"
+    hot_by: "2026-11-29"

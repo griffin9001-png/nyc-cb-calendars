@@ -65,6 +65,7 @@ def search(fetcher, items, feeds=None, max_requests=60):
     feeds = [f for f in (feeds or cfg("sources.yaml")["feeds"]) if searchable(f)]
     out, n, errs = [], 0, 0
     for it in items:
+        n = 0  # budget per item, so one item cannot use up the searches for the rest
         boro = it["board"][:2]
         fs = [f for f in feeds if f["districts"] == "all" or any(d.startswith(boro) for d in f["districts"])]
         for canon, variants in list(it["terms"]["places"].items())[:2]:

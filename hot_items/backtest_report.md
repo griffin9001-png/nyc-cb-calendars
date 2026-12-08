@@ -1,6 +1,6 @@
 # Backtest report
 
-Run 2026-12-08 13:46 ET. 22 items, 2052 signals in the pool.
+Run 2026-12-08 15:31 ET. 23 items, 2322 signals in the pool.
 
 History available: Bluesky (search with until), WordPress feed search (older news), RSS (only items feeds still list), store (signals collected by daily runs). Mobilize (future events only) and petition counts (no history) contribute only from daily runs.
 
@@ -32,6 +32,35 @@ History available: Bluesky (search with until), WordPress feed search (older new
 | 2026-12-07 | 48 | hot (held) | 11 | mobilization 6.2, diversity 15, volume 16.3, baseline 10 |
 
 First Hot: 2026-11-25; needed by 2026-12-04: **PASS**
+
+## BK1 2026-12-02: Hearing: NYC Parks presentation on the McCarren Park asphalt field (N 12th St between Bedford Ave and Berry St), presented by the North Brooklyn Parks administrator
+
+| Day | Score | Level | Signals | Components |
+|---|---|---|---|---|
+| 2026-11-11 | 10 |  | 0 | baseline 10 |
+| 2026-11-12 | 10 |  | 0 | baseline 10 |
+| 2026-11-13 | 10 |  | 0 | baseline 10 |
+| 2026-11-14 | 10 |  | 0 | baseline 10 |
+| 2026-11-15 | 10 |  | 0 | baseline 10 |
+| 2026-11-16 | 10 |  | 0 | baseline 10 |
+| 2026-11-17 | 10 |  | 0 | baseline 10 |
+| 2026-11-18 | 10 |  | 0 | baseline 10 |
+| 2026-11-19 | 10 |  | 0 | baseline 10 |
+| 2026-11-20 | 10 |  | 0 | baseline 10 |
+| 2026-11-21 | 10 |  | 0 | baseline 10 |
+| 2026-11-22 | 10 |  | 0 | baseline 10 |
+| 2026-11-23 | 10 |  | 0 | baseline 10 |
+| 2026-11-24 | 10 |  | 0 | baseline 10 |
+| 2026-11-25 | 10 |  | 0 | baseline 10 |
+| 2026-11-26 | 10 |  | 0 | baseline 10 |
+| 2026-11-27 | 10 |  | 0 | baseline 10 |
+| 2026-11-28 | 10 |  | 0 | baseline 10 |
+| 2026-11-29 | 10 |  | 0 | baseline 10 |
+| 2026-11-30 | 10 |  | 0 | baseline 10 |
+| 2026-12-01 | 10 |  | 0 | baseline 10 |
+| 2026-12-02 | 10 |  | 0 | baseline 10 |
+
+First Hot: never; needed by 2026-11-29: **FAIL**
 
 ## Citywide Hot count
 

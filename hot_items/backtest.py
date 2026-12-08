@@ -32,7 +32,7 @@ def main(argv=None):
         if not c.get("meeting_date"):
             print(f"skip {c['item_id']}: no meeting date")
             continue
-        cases.append(dict(c, cb=cb_of(c["board"]), kw=[], generic=False))
+        cases.append(dict(c, cb=cb_of(c["board"]), kw=c.get("kw", []), generic=False))
     items = list(cases)
     if a.all:
         lo = min(date.fromisoformat(c["meeting_date"]) for c in cases) - timedelta(days=21)
@@ -57,7 +57,7 @@ def main(argv=None):
         health += h
     news, h = rss.collect(f)
     store.merge(pool, news)
-    hist, h = rss.search(f, [it for it in items if it in cases], max_requests=40 * len(cases))
+    hist, h = rss.search(f, [it for it in items if it in cases], max_requests=60)
     store.merge(pool, hist)
     from .collectors import petitions
     store.merge(pool, petitions.collect(f, list(pool.values()))[0])

@@ -319,6 +319,8 @@ feeds:
 - name: Bushwick Daily
   scope: local
   districts:
+  - BK1
+  - BK3
   - BK4
   - QN5
   priority: P1
