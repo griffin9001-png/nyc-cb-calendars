@@ -139,7 +139,7 @@ def unmatched_places(signals, items, min_signals=5, min_authors=2):
                 a["districts"][d] = a["districts"].get(d, 0) + 1
     out = []
     for canon, a in agg.items():
-        if len(a["signals"]) >= min_signals and len(a["authors"]) >= min_authors:
+        if len(a["signals"]) >= min_signals and len(a["authors"]) >= min_authors and a["districts"]:
             ss = sorted(a["signals"].values(), key=lambda x: x["published"] or "")
             guess = max(a["districts"], key=a["districts"].get) if a["districts"] else None
             out.append({"term": canon, "district_guess": guess, "signal_count_7d": len(ss),

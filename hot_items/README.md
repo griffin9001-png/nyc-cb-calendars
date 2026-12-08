@@ -1,8 +1,10 @@
 # Hot items
 
 A daily GitHub Actions job (`.github/workflows/hot-items.yml`, 6:17 AM ET) flags upcoming community board agenda
-items drawing unusual public attention. It writes `data/hot_items.json` and `data/watchlist.json`; `build.js`
-copies both into the site, which falls back to the raw GitHub URLs when served elsewhere.
+items drawing unusual public attention. It writes `data/hot_items.json`, which `build.js` copies into the site (the page falls back to the raw GitHub URL
+when served elsewhere). The site shows only items tied to a specific agenda item at a specific board meeting.
+`data/watchlist.json` (place names rising with no agenda item yet, tied to a district) is for internal review only and
+is not shown on the site.
 
 ```
 python -m hot_items.run            # collect, match, score, publish
@@ -28,7 +30,8 @@ Manual runs: Actions, "Hot items", Run workflow, mode run | check | backtest.
    need a full place name (not just a one-word stem) unless NYC context or co-occurring places make it specific.
 5. **Scoring** (`score.py`, weights in `config/scoring.yaml`): mobilization 25, source diversity 20, volume 20 (normalized
    by the district's 90-day median), velocity 15, petition momentum 10, item-type baseline 10. Hot at 60, Warming at 40.
-   A Hot item stays Hot through its meeting while it holds at Warming or above.
+   A Hot item stays Hot through its meeting while it holds at Warming or above. Nothing is flagged on fewer than
+   3 matched signals from 2 distinct outlets or accounts.
 6. **Neutrality**: no stance is recorded. Labels are "High public interest" / "Rising interest". Reason links come from
    coverage and discussion by distinct authors; call-to-action posts, organizer events and petitions are counted but
    never linked.

@@ -1,6 +1,8 @@
 # Heat score weights and thresholds. Starting values; backtest.py reports how they perform.
 weights: {mobilization: 25, diversity: 20, volume: 20, velocity: 15, petition: 10, baseline: 10}
 levels: {hot: 60, warming: 40}
+min_signals: 3          # an item needs at least this many matched signals to be flagged
+min_authors: 2          # ...from at least this many distinct outlets/accounts
 mobilization:
   full_at: 4            # call-to-action units for full credit
   mobilize_event: 3     # one organizer event counts as this many posts

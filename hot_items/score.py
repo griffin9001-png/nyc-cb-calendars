@@ -121,6 +121,9 @@ def score(item, sigs, at, dist_daily=None, C=None):
     total = round(min(100, sum(comp.values())))
     lv = C["levels"]
     level = "hot" if total >= lv["hot"] else "warming" if total >= lv["warming"] else None
+    # Never flag an item on thin evidence: at least 3 matched signals from 2+ distinct authors/outlets
+    if len(sigs) < C.get("min_signals", 3) or len({x["author"] for x in sigs}) < C.get("min_authors", 2):
+        level = None
     if len(types) >= 3:
         facts.append(("diversity", f"Discussed across {len(types)} kinds of sources ({', '.join(types)})", []))
     order = sorted(facts, key=lambda f: -comp.get(f[0], 0))
