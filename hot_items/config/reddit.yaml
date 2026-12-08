@@ -1,0 +1,14 @@
+# Subreddits searched by reddit_rss.py, and the district each one is local to (null = borough/citywide).
+subreddits:
+  nyc: null
+  Brooklyn: null
+  Queens: null
+  bronx: null
+  statenisland: null
+  Manhattan: null
+  williamsburg: [BK1]
+  greenpoint: [BK1]
+  astoria: [QN1]
+  parkslope: [BK6]
+  bedstuy: [BK3]
+  bushwick: [BK4]

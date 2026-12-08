@@ -1,0 +1,4 @@
+# Board meeting streams. Fill channel IDs as they are confirmed; youtube.py skips boards with none
+# and skips everything when YOUTUBE_API_KEY is unset.
+channels: {}
+#  BK1: UCxxxxxxxxxxxxxxxxxxxxxx

@@ -1,0 +1,33 @@
+# Call-to-action phrases (the "Mobilization" score component). Neutral by design:
+# a phrase counts the same whichever side posts it. Matched case-insensitively.
+phrases:
+  - show up
+  - show out
+  - turn out
+  - turnout
+  - testify
+  - testimony
+  - pack the meeting
+  - pack the room
+  - pack the hearing
+  - sign up to speak
+  - signup to speak
+  - register to speak
+  - public comment
+  - come to cb
+  - come to the cb
+  - come to the community board
+  - attend the community board
+  - attend the meeting
+  - join us at
+  - be there
+  - make your voice heard
+  - speak out
+  - rally
+  - call your council member
+  - email the community board
+  - write to the community board
+  - sign the petition
+  - sign our petition
+  - submit comments
+  - send comments

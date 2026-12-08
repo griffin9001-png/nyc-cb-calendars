@@ -1,0 +1,67 @@
+# Baseline heat by agenda item type (the "Item-type baseline" score component).
+# An item takes the highest level whose any pattern appears in its text (case-insensitive, whole words).
+# These nouns double as "project nouns" for matching.
+high:
+  - bike lane
+  - bike lanes
+  - protected bike lane
+  - busway
+  - bus lane
+  - bus lanes
+  - street redesign
+  - redesign
+  - rezoning
+  - rezone
+  - ulurp
+  - land use application
+  - shelter
+  - homeless shelter
+  - supportive housing
+  - park redesign
+  - reconstruction
+  - capital project
+  - development
+  - tower
+  - open street
+  - open streets
+  - plaza
+  - congestion pricing
+  - casino
+  - jail
+  - landmark
+  - landmarking
+  - historic district
+  - tennis
+  - dog run
+  - parking
+medium:
+  - liquor license
+  - liquor licenses
+  - sla
+  - cannabis
+  - dispensary
+  - street co-naming
+  - co-naming
+  - conaming
+  - sidewalk cafe
+  - outdoor dining
+  - variance
+  - bsa
+  - special permit
+  - citi bike
+  - speed camera
+  - traffic signal
+  - daylighting
+  - loading zone
+  - school
+  - library
+  - playground
+  - budget
+low:
+  - renewal
+  - renewals
+  - alteration
+  - method of operation
+  - minutes
+  - chair's report
+  - district manager's report

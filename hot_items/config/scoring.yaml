@@ -1,0 +1,24 @@
+# Heat score weights and thresholds. Starting values; backtest.py reports how they perform.
+weights: {mobilization: 25, diversity: 20, volume: 20, velocity: 15, petition: 10, baseline: 10}
+levels: {hot: 60, warming: 40}
+mobilization:
+  full_at: 4            # call-to-action units for full credit
+  mobilize_event: 3     # one organizer event counts as this many posts
+diversity:
+  full_at: 4            # distinct source types for full credit (news, bluesky, reddit, mobilize, petition)
+volume:
+  window_days: 7
+  per_source_cap: 3.0   # max weighted volume any one outlet or Bluesky account adds
+  full_at_ratio: 8      # volume / district median at which credit is full (log-scaled)
+  median_days: 90
+velocity:
+  recent_days: 3
+  prior_days: 7
+  min_recent: 2         # need at least this many signals in the recent window
+  full_at_ratio: 4      # recent daily rate / prior daily rate for full credit
+petition:
+  full_at_per_day: 100  # signatures per day for full credit
+  local_badge_bonus: 0.2
+baseline: {high: 1.0, medium: 0.5, low: 0.0}
+lookahead_days: 21      # items with meetings this far out are scored
+history_days: 30

@@ -1,0 +1,18 @@
+# Labeled positives for backtest.py. Item text is written the way a board agenda would list it,
+# because data.js has no item-level record of these meetings (it holds only the current window).
+# hot_by: the item must reach Hot on or before this date.
+positives:
+  - item_id: bk3-2026-12-07-full-board-dekalb
+    board: BK3
+    meeting_date: "2026-12-07"
+    committee: Full Board
+    title: "NYC DOT presentation: DeKalb Ave / Lafayette Ave protected bike lane and bus lane redesign"
+    hot_by: "2026-12-04"
+  - item_id: bk1-mccarren-park-plan
+    board: BK1
+    meeting_date: null          # unconfirmed. Candidate: BK1 Parks Committee, Wed Dec 2, 2026, 6 PM, 86 Kent Ave
+                                # (Bushwick Daily, Nov 30: "the field's design"; not confirmed to be McCarren).
+                                # Fill from the board calendar; backtest.py skips a case with no date.
+    committee: Parks Committee
+    title: "NYC Parks: McCarren Park plan, including the tennis courts"
+    hot_by: null                # 3 days before meeting_date when null

@@ -1,0 +1,403 @@
+# Street name stems from the NYC street centerline (src/st_cscl.json, src/st_all5.json).
+# Used to accept 'DeKalb/Lafayette' style intersections in agenda text.
+1
+10
+108
+11
+14
+154
+164
+18
+2
+21
+23
+26
+29
+3
+30
+31
+34
+35
+37
+38
+39
+4
+44
+48
+5
+60
+61
+65
+65 st transverse
+69
+7
+7 avenue south
+71
+79 st transverse
+8
+86
+86 st transverse
+94
+97 st transverse
+adams
+allen
+allerton
+amboy
+amsterdam
+arden
+arthur kill
+arthur v sheridan
+ashland
+astoria
+atlantic
+avenue c
+avenue d
+avenue n
+avenue of the americas
+avenue p
+avenue u
+bailey
+bay
+bay 8
+bay ridge
+baychester
+bayonne bridge and approaches
+bayside
+beach channel
+beaver
+bedford
+bedford park
+bell
+belt parkway shore parkway
+bement
+bentley
+berry
+bloomingdale
+boerum
+borinquen
+boston
+bowery
+braddock
+brighton beach
+broad
+broadway
+bronx river
+bronxdale
+brooklyn
+brooklyn queens
+broome
+bruckner
+bushwick
+canal
+cannon
+carlton
+castle hill
+cathedral
+caton
+center
+central park west
+centre
+chambers
+chrystie
+church
+city island
+claremont
+clarendon
+clearview
+clove
+coffey
+college point
+columbus
+columbus circle
+coney island
+cooper square
+cornaga
+cortelyou
+crocheron
+cropsey
+cross bay
+cross bronx
+cross island
+cypress
+cypress hills
+delancey
+ditmars
+ditmas
+dr m l king jr
+dr martin luther king jr expressway willowbrook parkway
+draper
+drumgoole
+dyckman
+east
+east 110
+east 116
+east 125
+east 138
+east 14
+east 149
+east 161
+east 163
+east 167
+east 169
+east 222
+east 23
+east 233
+east 34
+east 42
+east 57
+east 61
+east 72
+east 79
+east 88
+east 96
+east broadway
+east burnside
+east fordham
+east gun hill
+east houston
+east kingsbridge
+east new york
+east tremont
+eastchester
+eastern
+ed koch queensboro bridge and approaches
+edward l grant
+eliot
+emmet
+emmons
+empire
+euclid
+father capodanno
+ferry terminal
+flatbush
+flatbush avenue extension
+flatlands
+flushing
+force tube
+forest
+forest hill
+fountain
+francis lewis
+franklin
+franklin d roosevelt fdr
+fresh pond
+ft george
+ft george hill
+ft hamilton
+ft washington
+fulton
+gerritsen
+giffords
+goethals bridge and approaches
+gowanus
+gowanus expressway third avenue
+grand
+grand central
+greeley
+greenpoint
+guy r brewer
+hamilton
+harlem river
+hempstead
+henry hudson
+henry hudson parkway / henry hudson
+highland
+hillside
+hopping
+howard
+hudson
+hugh l carey tunnel
+huguenot
+humboldt
+hunts point
+hutchinson river
+hylan
+jackie robinson interborough
+jackson
+jamaica
+jerome
+jewett
+joe dimaggio highway west side highway
+junction
+kenmare
+kings
+knapp
+lafayette
+lefferts
+leggett
+lenox
+leroy
+liberty
+lily pond
+linden
+little neck
+long island
+louis nine
+macombs
+madison avenue
+main
+major deegan
+malcolm x
+manhattan college
+manor
+marine parkway gil hodges memorial bridge and approaches
+martling
+mc guinness
+meredith
+merrick
+metropolitan
+montgomery
+montrose
+morningstar
+morris
+morris park
+mosholu
+myrtle
+narrows road south
+nassau
+navy
+nelson
+neptune
+nereid
+new dorp
+new england thruway
+new utrecht
+north 12
+northern
+nostrand
+ocean
+orchard beach
+oriental
+outerbridge crossing and approaches
+page
+park
+park avenue south
+park row
+parkside
+parsons
+pelham
+penn
+pennsylvania
+pitt
+plaza st west
+port richmond
+prospect
+prospect park southwest
+prospect park west
+pulaski
+queens
+quintard
+ralph
+randall
+remsen
+richmond
+richmond hill
+richmond pkwy
+richmond terrace
+richmond town
+riverdale
+riverside
+robert f kennedy triborough bridge and approaches
+rockaway
+rockaway beach
+rockaway freeway
+rockland
+roebling
+roosevelt
+rutledge
+sand
+satterlee
+seagirt
+seaview
+seawall
+sedgwick
+sharrotts
+shore
+shore front
+slosson
+smith
+south
+south 5
+south conduit
+southern
+southern parkway belt parkway
+springfield
+st nicholas
+state
+staten island
+steinway
+steuben
+stillwell
+stuyvesant
+sunrise
+surf
+sutphin
+targee
+thomson
+throgs neck
+throgs neck bridge and approaches
+tillary
+todt hill
+tompkins
+transmanhattan
+travis
+trinity
+union
+university heights
+utica
+utopia
+van brunt
+van dam
+van wyck
+vanderbilt
+varick
+vermont
+vernon
+verrazano bridge and approaches
+vesey
+victory
+washington
+water
+webster
+west
+west 116
+west 125
+west 135
+west 14
+west 145
+west 155
+west 17
+west 170
+west 181
+west 207
+west 23
+west 34
+west 37
+west 42
+west 57
+west 59
+west 72
+west 77
+west 79
+west 81
+west 88
+west 96
+west broadway
+west end
+west fordham
+west houston
+west kingsbridge
+west shore
+west tremont
+westchester
+western
+white plains
+whitehall
+whitestone
+whitestone bridge and approaches
+willets point
+williamsbridge
+willis
+willowbrook
+woodhaven
+woodrow

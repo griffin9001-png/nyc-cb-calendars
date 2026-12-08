@@ -1,0 +1,734 @@
+# News feeds, generated from the "NYCivic Hot Items: News Source List" sheet (Dec 8, 2026).
+# scope: citywide outlets need a place name AND a project noun to match an item;
+#        borough/local outlets count as district evidence for the districts listed.
+# enabled:false rows stay here so the reason is on record. run.py --check fills state/feed_health.json.
+feeds:
+- name: THE CITY
+  scope: citywide
+  districts: all
+  priority: P1
+  url: https://www.thecity.nyc/feed/
+  kind: rss
+  sheet_status: 'Fetch blocked: test from server'
+  enabled: true
+- name: Streetsblog NYC
+  scope: citywide
+  districts: all
+  priority: P1
+  url: https://nyc.streetsblog.org/feed
+  kind: rss
+  sheet_status: Verified Dec 8
+  enabled: true
+- name: Gothamist
+  scope: citywide
+  districts: all
+  priority: P1
+  url: https://gothamist.com/feed
+  kind: rss
+  sheet_status: Verified Dec 8
+  enabled: true
+- name: City Limits
+  scope: citywide
+  districts: all
+  priority: P1
+  url: https://citylimits.org/feed/
+  kind: rss
+  sheet_status: Verified Dec 8
+  enabled: true
+- name: Hell Gate
+  scope: citywide
+  districts: all
+  priority: P2
+  url: https://hellgatenyc.com/rss/
+  kind: rss
+  sheet_status: 'Active site: feed unconfirmed'
+  enabled: true
+- name: amNY
+  scope: citywide
+  districts: all
+  priority: P2
+  url: https://www.amny.com/feed/
+  kind: rss
+  sheet_status: Verified Dec 8
+  enabled: true
+- name: New York YIMBY
+  scope: citywide
+  districts: all
+  priority: P2
+  url: https://newyorkyimby.com/feed
+  kind: rss
+  sheet_status: Verified Dec 8
+  enabled: true
+- name: 6sqft
+  scope: citywide
+  districts: all
+  priority: P2
+  url: https://www.6sqft.com/feed/
+  kind: rss
+  sheet_status: Verified Dec 8
+  enabled: true
+- name: Patch (NYC sites)
+  scope: local
+  districts: []
+  priority: P2
+  url: https://patch.com/new-york/<site>
+  kind: scrape
+  sheet_status: 'No feed: scrape'
+  enabled: false
+  why: 'No feed URL (No feed: scrape)'
+- name: New York Amsterdam News
+  scope: citywide
+  districts:
+  - MN9
+  - MN10
+  - MN11
+  priority: P2
+  url: https://www.amsterdamnews.com/feed/
+  kind: rss
+  sheet_status: Verified Dec 8
+  enabled: true
+- name: PoliticsNY
+  scope: citywide
+  districts: all
+  priority: P3
+  url: https://www.politicsny.com/feed/
+  kind: rss
+  sheet_status: Verified Dec 8
+  enabled: true
+- name: City & State NY
+  scope: citywide
+  districts: all
+  priority: P3
+  url: https://www.cityandstateny.com/rss/all/
+  kind: rss
+  sheet_status: Verified Dec 8
+  enabled: true
+- name: Chalkbeat New York
+  scope: citywide
+  districts: all
+  priority: P3
+  url: https://www.chalkbeat.org/arc/outboundfeeds/rss/category/newyork/?outputType=xml
+  kind: rss
+  sheet_status: Verified Dec 8
+  enabled: true
+- name: NY1
+  scope: citywide
+  districts: all
+  priority: P3
+  url: https://www.ny1.com/services/contentfeed.nyc|all-boroughs|news.landing.rss
+  kind: rss
+  sheet_status: Verified Dec 8
+  enabled: true
+- name: El Diario NY
+  scope: citywide
+  districts: all
+  priority: P3
+  url: https://eldiariony.com/feed/
+  kind: rss
+  sheet_status: Verified Dec 8
+  enabled: true
+- name: Documented
+  scope: citywide
+  districts: all
+  priority: P3
+  url: https://documentedny.com/feed/
+  kind: rss
+  sheet_status: 'Active site: feed unconfirmed'
+  enabled: true
+- name: 'New York Times: N.Y. Region'
+  scope: citywide
+  districts: all
+  priority: P3
+  url: https://rss.nytimes.com/services/xml/rss/nyt/NYRegion.xml
+  kind: rss
+  sheet_status: 'Fetch blocked: test from server'
+  enabled: true
+- name: 'New York Post: Metro'
+  scope: citywide
+  districts: all
+  priority: P3
+  url: https://nypost.com/metro/feed/
+  kind: rss
+  sheet_status: 'Fetch blocked: test from server'
+  enabled: true
+- name: NY Daily News
+  scope: citywide
+  districts: all
+  priority: P3
+  url: https://www.nydailynews.com/news/new-york/feed/
+  kind: rss
+  sheet_status: 'Fetch blocked: test from server'
+  enabled: true
+- name: Crain's New York
+  scope: citywide
+  districts: all
+  priority: P3
+  url: https://www.crainsnewyork.com/rss
+  kind: rss
+  sheet_status: 'Active site: feed unconfirmed'
+  enabled: true
+- name: The Real Deal
+  scope: citywide
+  districts: all
+  priority: P3
+  url: https://therealdeal.com/new-york/feed/
+  kind: rss
+  sheet_status: 'Active site: feed unconfirmed'
+  enabled: true
+- name: Brooklyn Paper
+  scope: borough
+  districts:
+  - BK1
+  - BK2
+  - BK3
+  - BK4
+  - BK5
+  - BK6
+  - BK7
+  - BK8
+  - BK9
+  - BK10
+  - BK11
+  - BK12
+  - BK13
+  - BK14
+  - BK15
+  - BK16
+  - BK17
+  - BK18
+  priority: P1
+  url: https://www.brooklynpaper.com/feed/
+  kind: rss
+  sheet_status: 'Fetch blocked: test from server'
+  enabled: true
+- name: Brooklyn Eagle
+  scope: borough
+  districts:
+  - BK1
+  - BK2
+  - BK3
+  - BK4
+  - BK5
+  - BK6
+  - BK7
+  - BK8
+  - BK9
+  - BK10
+  - BK11
+  - BK12
+  - BK13
+  - BK14
+  - BK15
+  - BK16
+  - BK17
+  - BK18
+  priority: P1
+  url: https://brooklyneagle.com/feed/
+  kind: rss
+  sheet_status: 'Active site: feed unconfirmed'
+  enabled: true
+- name: BKReader
+  scope: borough
+  districts:
+  - BK1
+  - BK2
+  - BK3
+  - BK4
+  - BK5
+  - BK8
+  - BK9
+  - BK14
+  - BK16
+  - BK17
+  priority: P1
+  url: https://www.bkreader.com/rss
+  kind: rss
+  sheet_status: Verified Dec 8
+  enabled: true
+- name: Brownstoner
+  scope: borough
+  districts:
+  - BK1
+  - BK2
+  - BK3
+  - BK4
+  - BK5
+  - BK6
+  - BK7
+  - BK8
+  - BK9
+  - BK10
+  - BK11
+  - BK12
+  - BK13
+  - BK14
+  - BK15
+  - BK16
+  - BK17
+  - BK18
+  priority: P2
+  url: https://www.brownstoner.com/feed/
+  kind: rss
+  sheet_status: Verified Dec 8
+  enabled: true
+- name: BKMAG
+  scope: borough
+  districts:
+  - BK1
+  - BK2
+  - BK3
+  - BK4
+  - BK5
+  - BK6
+  - BK7
+  - BK8
+  - BK9
+  - BK10
+  - BK11
+  - BK12
+  - BK13
+  - BK14
+  - BK15
+  - BK16
+  - BK17
+  - BK18
+  priority: P3
+  url: https://www.bkmag.com/feed/
+  kind: rss
+  sheet_status: Verified Dec 8
+  enabled: true
+- name: Greenpointers
+  scope: local
+  districts:
+  - BK1
+  priority: P1
+  url: https://greenpointers.com/feed/
+  kind: rss
+  sheet_status: Verified Dec 8
+  enabled: true
+- name: The Greenline
+  scope: local
+  districts:
+  - BK1
+  - BK4
+  priority: P3
+  url: https://northbrooklynnews.com/feed
+  kind: rss
+  sheet_status: Verified Dec 8
+  enabled: true
+- name: Bushwick Daily
+  scope: local
+  districts:
+  - BK4
+  - QN5
+  priority: P1
+  url: https://bushwickdaily.com/feed/
+  kind: rss
+  sheet_status: Verified Dec 8
+  enabled: true
+- name: Canarsie Courier
+  scope: local
+  districts:
+  - BK18
+  - BK16
+  - BK17
+  - BK5
+  priority: P1
+  url: https://canarsiecourier.com/feed/
+  kind: rss
+  sheet_status: Verified Dec 8
+  enabled: true
+- name: Brooklyn Home Reporter
+  scope: local
+  districts:
+  - BK10
+  - BK11
+  - BK7
+  priority: P2
+  url: https://www.brooklynreporter.com/feed/
+  kind: rss
+  sheet_status: Verified Dec 8
+  enabled: true
+- name: Caribbean Life
+  scope: local
+  districts:
+  - BK9
+  - BK14
+  - BK17
+  priority: P2
+  url: https://www.caribbeanlife.com/feed/
+  kind: rss
+  sheet_status: 'Fetch blocked: test from server'
+  enabled: true
+- name: Boro Park 24
+  scope: local
+  districts:
+  - BK12
+  priority: P2
+  url: https://www.boropark24.com
+  kind: scrape
+  sheet_status: 'No feed: scrape'
+  enabled: false
+  why: 'No feed URL (No feed: scrape)'
+- name: Red Hook Star-Revue
+  scope: local
+  districts:
+  - BK6
+  priority: P3
+  url: https://www.redhookstar.com/feed/
+  kind: rss
+  sheet_status: 'Active site: feed unconfirmed'
+  enabled: true
+- name: Tribeca Citizen
+  scope: local
+  districts:
+  - MN1
+  priority: P1
+  url: https://tribecacitizen.com/feed/
+  kind: rss
+  sheet_status: Verified Dec 8
+  enabled: true
+- name: Our Town Downtown
+  scope: local
+  districts:
+  - MN1
+  - MN2
+  - MN3
+  priority: P2
+  url: https://www.otdowntown.com
+  kind: none
+  sheet_status: 'Active site: feed unconfirmed'
+  enabled: false
+  why: 'No feed URL (Active site: feed unconfirmed)'
+- name: EV Grieve
+  scope: local
+  districts:
+  - MN3
+  - MN2
+  priority: P1
+  url: https://evgrieve.com/feeds/posts/default
+  kind: rss
+  sheet_status: Verified Dec 8
+  enabled: true
+- name: Chelsea News
+  scope: local
+  districts:
+  - MN4
+  priority: P2
+  url: https://www.chelseanewsny.com
+  kind: none
+  sheet_status: 'Active site: feed unconfirmed'
+  enabled: false
+  why: 'No feed URL (Active site: feed unconfirmed)'
+- name: W42ST
+  scope: local
+  districts:
+  - MN4
+  - MN5
+  priority: P2
+  url: https://w42st.com/feed/
+  kind: rss
+  sheet_status: 'Fetch blocked: test from server'
+  enabled: true
+- name: Town & Village
+  scope: local
+  districts:
+  - MN6
+  priority: P3
+  url: https://www.townandvillage.net/feed/
+  kind: rss
+  sheet_status: 'Active site: feed unconfirmed'
+  enabled: true
+- name: West Side Rag
+  scope: local
+  districts:
+  - MN7
+  priority: P1
+  url: https://www.westsiderag.com/feed
+  kind: rss
+  sheet_status: Verified Dec 8
+  enabled: true
+- name: West Side Spirit
+  scope: local
+  districts:
+  - MN7
+  - MN4
+  priority: P2
+  url: https://www.westsidespirit.com
+  kind: none
+  sheet_status: 'Active site: feed unconfirmed'
+  enabled: false
+  why: 'No feed URL (Active site: feed unconfirmed)'
+- name: Our Town
+  scope: local
+  districts:
+  - MN8
+  - MN6
+  priority: P2
+  url: https://www.ourtownny.com
+  kind: none
+  sheet_status: 'Active site: feed unconfirmed'
+  enabled: false
+  why: 'No feed URL (Active site: feed unconfirmed)'
+- name: Upper East Site
+  scope: local
+  districts:
+  - MN8
+  priority: P1
+  url: https://www.uppereastsite.com/feed/
+  kind: rss
+  sheet_status: Verified Dec 8
+  enabled: true
+- name: Harlem World Magazine
+  scope: local
+  districts:
+  - MN9
+  - MN10
+  - MN11
+  priority: P1
+  url: https://www.harlemworldmagazine.com/feed/
+  kind: rss
+  sheet_status: Verified Dec 8
+  enabled: true
+- name: Harlem Community News
+  scope: local
+  districts:
+  - MN10
+  - MN11
+  priority: P2
+  url: https://www.harlemcommunitynews.com/feed/
+  kind: rss
+  sheet_status: Verified Dec 8
+  enabled: true
+- name: Manhattan Times
+  scope: local
+  districts:
+  - MN12
+  - MN9
+  priority: P1
+  url: https://www.manhattantimesnews.com/feed/
+  kind: rss
+  sheet_status: Verified Dec 8
+  enabled: true
+- name: Bronx Times
+  scope: borough
+  districts:
+  - BX1
+  - BX2
+  - BX3
+  - BX4
+  - BX5
+  - BX6
+  - BX7
+  - BX8
+  - BX9
+  - BX10
+  - BX11
+  - BX12
+  priority: P1
+  url: https://www.bxtimes.com/feed/
+  kind: rss
+  sheet_status: Verified Dec 8
+  enabled: true
+- name: The Bronx Free Press
+  scope: borough
+  districts:
+  - BX1
+  - BX2
+  - BX3
+  - BX4
+  - BX5
+  - BX6
+  - BX7
+  priority: P1
+  url: https://www.thebronxfreepress.com/feed/
+  kind: rss
+  sheet_status: Verified Dec 8
+  enabled: true
+- name: The Riverdale Press
+  scope: local
+  districts:
+  - BX8
+  - BX7
+  priority: P1
+  url: https://www.riverdalepress.com
+  kind: none
+  sheet_status: 'Active site: feed unconfirmed'
+  enabled: false
+  why: 'No feed URL (Active site: feed unconfirmed)'
+- name: QNS
+  scope: borough
+  districts:
+  - QN1
+  - QN2
+  - QN3
+  - QN4
+  - QN5
+  - QN6
+  - QN7
+  - QN8
+  - QN9
+  - QN10
+  - QN11
+  - QN12
+  - QN13
+  - QN14
+  priority: P1
+  url: https://qns.com/feed/
+  kind: rss
+  sheet_status: Verified Dec 8
+  enabled: true
+- name: Queens Daily Eagle
+  scope: borough
+  districts:
+  - QN1
+  - QN2
+  - QN3
+  - QN4
+  - QN5
+  - QN6
+  - QN7
+  - QN8
+  - QN9
+  - QN10
+  - QN11
+  - QN12
+  - QN13
+  - QN14
+  priority: P2
+  url: https://queenseagle.com
+  kind: none
+  sheet_status: 'Active site: feed unconfirmed'
+  enabled: false
+  why: 'No feed URL (Active site: feed unconfirmed)'
+- name: Queens Ledger
+  scope: local
+  districts:
+  - QN1
+  - QN2
+  - QN5
+  - QN6
+  - QN9
+  priority: P2
+  url: https://queensledger.com/feed/
+  kind: rss
+  sheet_status: Verified Dec 8
+  enabled: true
+- name: Queens Gazette
+  scope: local
+  districts:
+  - QN1
+  - QN2
+  priority: P3
+  url: https://www.qgazette.com/rss/
+  kind: rss
+  sheet_status: Verified Dec 8
+  enabled: true
+- name: The Wave
+  scope: local
+  districts:
+  - QN14
+  priority: P1
+  url: https://www.rockawave.com/rss/
+  kind: rss
+  sheet_status: Verified Dec 8
+  enabled: true
+- name: The Rockaway Times
+  scope: local
+  districts:
+  - QN14
+  priority: P1
+  url: https://www.rockawaytimes.com/feed/
+  kind: rss
+  sheet_status: Verified Dec 8
+  enabled: true
+- name: SILive / Staten Island Advance
+  scope: borough
+  districts:
+  - SI1
+  - SI2
+  - SI3
+  priority: P1
+  url: https://www.silive.com/arc/outboundfeeds/rss/?outputType=xml
+  kind: rss
+  sheet_status: 'Fetch blocked: test from server'
+  enabled: true
+- name: Staten Islander News
+  scope: borough
+  districts:
+  - SI1
+  - SI2
+  - SI3
+  priority: P3
+  url: https://statenislander.org/feed/
+  kind: rss
+  sheet_status: 'Active site: feed unconfirmed'
+  enabled: true
+- name: Gotham Gazette
+  scope: local
+  districts: []
+  priority: None
+  url: https://www.gothamgazette.com
+  kind: none
+  sheet_status: 'Excluded: inactive'
+  enabled: false
+  why: 'Excluded in source sheet: Excluded: inactive'
+- name: Norwood News
+  scope: local
+  districts:
+  - BX7
+  priority: None
+  url: https://www.norwoodnews.org
+  kind: none
+  sheet_status: 'Excluded: inactive'
+  enabled: false
+  why: 'Excluded in source sheet: Excluded: inactive'
+- name: Bowery Boogie
+  scope: local
+  districts:
+  - MN3
+  priority: None
+  url: https://www.boweryboogie.com
+  kind: none
+  sheet_status: 'Excluded: inactive'
+  enabled: false
+  why: 'Excluded in source sheet: Excluded: inactive'
+- name: The Village Sun
+  scope: local
+  districts:
+  - MN2
+  priority: None
+  url: https://thevillagesun.com/feed
+  kind: rss
+  sheet_status: 'Excluded: inactive'
+  enabled: false
+  why: 'Excluded in source sheet: Excluded: inactive'
+- name: Queens Post sites
+  scope: local
+  districts:
+  - QN1
+  - QN11
+  priority: None
+  url: null
+  kind: none
+  sheet_status: 'Excluded: inactive'
+  enabled: false
+  why: 'Excluded in source sheet: Excluded: inactive'
+- name: Queens Chronicle
+  scope: borough
+  districts: []
+  priority: None
+  url: null
+  kind: none
+  sheet_status: 'Excluded: inactive'
+  enabled: false
+  why: 'Excluded in source sheet: Excluded: inactive'
+- name: 'Bronx Times: Mott Haven'
+  scope: local
+  districts:
+  - BX1
+  priority: P2
+  url: https://www.bxtimes.com/category/news/neighborhoods/mott-haven/feed/
+  kind: rss
+  sheet_status: Verified Dec 8 (per sheet notes)
+  enabled: true

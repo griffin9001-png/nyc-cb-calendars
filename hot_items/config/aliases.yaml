@@ -1,0 +1,17 @@
+# Aliases and common misspellings, expanded into each item's term set.
+# The one config file that may need occasional hand edits. Keys and values are matched case-insensitively.
+McCarren Park: [McCarran Park, McCarren]
+DeKalb Ave: [De Kalb Ave, DeKalb Avenue, De Kalb Avenue, DeKalb Av, DeKalb]
+Lafayette Ave: [Lafayette Avenue, Lafayette Av]
+Bedford-Stuyvesant: [Bed-Stuy, Bed Stuy, BedStuy]
+Atlantic Ave: [Atlantic Avenue]
+Flatbush Ave: [Flatbush Avenue]
+Fourth Ave: [4th Ave, 4th Avenue, Fourth Avenue]
+Broadway Junction: []
+McGuinness Blvd: [McGuinness Boulevard, McGuinness]
+Queens Blvd: [Queens Boulevard]
+Fordham Rd: [Fordham Road]
+Grand Concourse: []
+Central Park: []
+Prospect Park: []
+Hylan Blvd: [Hylan Boulevard]

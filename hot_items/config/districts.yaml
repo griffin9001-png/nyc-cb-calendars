@@ -1,0 +1,877 @@
+# Per-district names used as geographic evidence, and ZIPs for Mobilize queries.
+# Neighborhoods: source sheet District Coverage tab + board descriptions in data.js.
+MN1:
+  cb: 101
+  borough: Manhattan
+  neighborhoods:
+  - Financial District
+  - Tribeca
+  - Battery Park City
+  - Seaport
+  zip: '10004'
+  zips:
+  - '10004'
+  - '10005'
+  - '10006'
+  - '10007'
+  - '10013'
+  - '10038'
+  - '10280'
+  - '10281'
+  - '10282'
+MN2:
+  cb: 102
+  borough: Manhattan
+  neighborhoods:
+  - Greenwich Village
+  - West Village
+  - SoHo
+  - NoHo
+  - Little Italy
+  zip: '10012'
+  zips:
+  - '10003'
+  - '10011'
+  - '10012'
+  - '10013'
+  - '10014'
+MN3:
+  cb: 103
+  borough: Manhattan
+  neighborhoods:
+  - East Village
+  - Lower East Side
+  - Chinatown
+  - Two Bridges
+  - LES
+  zip: '10002'
+  zips:
+  - '10002'
+  - '10003'
+  - '10009'
+  - '10038'
+MN4:
+  cb: 104
+  borough: Manhattan
+  neighborhoods:
+  - Chelsea
+  - Hell's Kitchen
+  zip: '10001'
+  zips:
+  - '10001'
+  - '10011'
+  - '10018'
+  - '10019'
+  - '10036'
+MN5:
+  cb: 105
+  borough: Manhattan
+  neighborhoods:
+  - Midtown
+  - Flatiron
+  - Union Square
+  - Times Square
+  zip: '10018'
+  zips:
+  - '10001'
+  - '10010'
+  - '10016'
+  - '10017'
+  - '10018'
+  - '10019'
+  - '10020'
+  - '10022'
+  - '10036'
+MN6:
+  cb: 106
+  borough: Manhattan
+  neighborhoods:
+  - Murray Hill
+  - Kips Bay
+  - Stuy Town
+  - Gramercy
+  - Turtle Bay
+  - Stuyvesant Town
+  zip: '10010'
+  zips:
+  - '10003'
+  - '10010'
+  - '10016'
+  - '10017'
+  - '10022'
+MN7:
+  cb: 107
+  borough: Manhattan
+  neighborhoods:
+  - Upper West Side
+  - Lincoln Square
+  - Manhattan Valley
+  - UWS
+  zip: '10023'
+  zips:
+  - '10023'
+  - '10024'
+  - '10025'
+  - '10069'
+MN8:
+  cb: 108
+  borough: Manhattan
+  neighborhoods:
+  - Upper East Side
+  - Roosevelt Island
+  - Yorkville
+  - Lenox Hill
+  - UES
+  zip: '10021'
+  zips:
+  - '10021'
+  - '10022'
+  - '10028'
+  - '10044'
+  - '10065'
+  - '10075'
+  - '10128'
+MN9:
+  cb: 109
+  borough: Manhattan
+  neighborhoods:
+  - Morningside Heights
+  - Manhattanville
+  - Hamilton Heights
+  - West Harlem
+  zip: '10027'
+  zips:
+  - '10025'
+  - '10027'
+  - '10031'
+  - '10032'
+MN10:
+  cb: 110
+  borough: Manhattan
+  neighborhoods:
+  - Central Harlem
+  zip: '10026'
+  zips:
+  - '10026'
+  - '10027'
+  - '10030'
+  - '10037'
+  - '10039'
+MN11:
+  cb: 111
+  borough: Manhattan
+  neighborhoods:
+  - East Harlem
+  zip: '10029'
+  zips:
+  - '10029'
+  - '10035'
+  - '10037'
+  - '10128'
+MN12:
+  cb: 112
+  borough: Manhattan
+  neighborhoods:
+  - Washington Heights
+  - Inwood
+  - Wash Heights
+  zip: '10032'
+  zips:
+  - '10032'
+  - '10033'
+  - '10034'
+  - '10040'
+BX1:
+  cb: 201
+  borough: Bronx
+  neighborhoods:
+  - Mott Haven
+  - Melrose
+  - Port Morris
+  zip: '10454'
+  zips:
+  - '10451'
+  - '10454'
+  - '10455'
+BX2:
+  cb: 202
+  borough: Bronx
+  neighborhoods:
+  - Hunts Point
+  - Longwood
+  - Morrisania
+  zip: '10459'
+  zips:
+  - '10455'
+  - '10459'
+  - '10474'
+BX3:
+  cb: 203
+  borough: Bronx
+  neighborhoods:
+  - Morrisania
+  - Crotona Park East
+  - Claremont
+  - Crotona Park
+  - Concourse Village
+  zip: '10456'
+  zips:
+  - '10456'
+  - '10457'
+  - '10459'
+  - '10460'
+BX4:
+  cb: 204
+  borough: Bronx
+  neighborhoods:
+  - Highbridge
+  - Concourse
+  - Mount Eden
+  zip: '10451'
+  zips:
+  - '10451'
+  - '10452'
+  - '10456'
+  - '10457'
+BX5:
+  cb: 205
+  borough: Bronx
+  neighborhoods:
+  - Fordham
+  - University Heights
+  - Morris Heights
+  - Mount Hope
+  zip: '10453'
+  zips:
+  - '10453'
+  - '10457'
+  - '10458'
+  - '10468'
+BX6:
+  cb: 206
+  borough: Bronx
+  neighborhoods:
+  - Belmont
+  - East Tremont
+  - West Farms
+  - Bathgate
+  zip: '10457'
+  zips:
+  - '10457'
+  - '10458'
+  - '10460'
+BX7:
+  cb: 207
+  borough: Bronx
+  neighborhoods:
+  - Bedford Park
+  - Norwood
+  - Kingsbridge Heights
+  - Fordham
+  zip: '10468'
+  zips:
+  - '10458'
+  - '10467'
+  - '10468'
+BX8:
+  cb: 208
+  borough: Bronx
+  neighborhoods:
+  - Riverdale
+  - Kingsbridge
+  - Marble Hill
+  - Spuyten Duyvil
+  zip: '10463'
+  zips:
+  - '10463'
+  - '10468'
+  - '10471'
+BX9:
+  cb: 209
+  borough: Bronx
+  neighborhoods:
+  - Parkchester
+  - Soundview
+  - Castle Hill
+  - Unionport
+  zip: '10472'
+  zips:
+  - '10460'
+  - '10462'
+  - '10472'
+  - '10473'
+  - '10474'
+BX10:
+  cb: 210
+  borough: Bronx
+  neighborhoods:
+  - Throgs Neck
+  - Co-op City
+  - City Island
+  - Throggs Neck
+  - Pelham Bay
+  zip: '10464'
+  zips:
+  - '10461'
+  - '10462'
+  - '10464'
+  - '10465'
+  - '10475'
+BX11:
+  cb: 211
+  borough: Bronx
+  neighborhoods:
+  - Pelham Parkway
+  - Morris Park
+  - Allerton
+  - Van Nest
+  zip: '10461'
+  zips:
+  - '10460'
+  - '10461'
+  - '10462'
+  - '10469'
+  - '10475'
+BX12:
+  cb: 212
+  borough: Bronx
+  neighborhoods:
+  - Williamsbridge
+  - Wakefield
+  - Eastchester
+  - Edenwald
+  - Woodlawn
+  zip: '10466'
+  zips:
+  - '10466'
+  - '10467'
+  - '10469'
+  - '10470'
+  - '10475'
+BK1:
+  cb: 301
+  borough: Brooklyn
+  neighborhoods:
+  - Greenpoint
+  - Williamsburg
+  - North Brooklyn
+  - East Williamsburg
+  zip: '11206'
+  zips:
+  - '11206'
+  - '11211'
+  - '11222'
+  - '11249'
+BK2:
+  cb: 302
+  borough: Brooklyn
+  neighborhoods:
+  - Downtown Brooklyn
+  - Fort Greene
+  - Brooklyn Heights
+  - DUMBO
+  - Clinton Hill
+  - Boerum Hill
+  - Vinegar Hill
+  zip: '11201'
+  zips:
+  - '11201'
+  - '11205'
+  - '11217'
+  - '11238'
+BK3:
+  cb: 303
+  borough: Brooklyn
+  neighborhoods:
+  - Bedford-Stuyvesant
+  - Bed-Stuy
+  - Bed Stuy
+  - Stuyvesant Heights
+  zip: '11216'
+  zips:
+  - '11205'
+  - '11206'
+  - '11216'
+  - '11221'
+  - '11233'
+BK4:
+  cb: 304
+  borough: Brooklyn
+  neighborhoods:
+  - Bushwick
+  zip: '11237'
+  zips:
+  - '11206'
+  - '11207'
+  - '11221'
+  - '11237'
+BK5:
+  cb: 305
+  borough: Brooklyn
+  neighborhoods:
+  - East New York
+  - Cypress Hills
+  - Starrett City
+  zip: '11207'
+  zips:
+  - '11207'
+  - '11208'
+  - '11239'
+BK6:
+  cb: 306
+  borough: Brooklyn
+  neighborhoods:
+  - Park Slope
+  - Carroll Gardens
+  - Red Hook
+  - Gowanus
+  - Cobble Hill
+  zip: '11215'
+  zips:
+  - '11201'
+  - '11215'
+  - '11217'
+  - '11231'
+BK7:
+  cb: 307
+  borough: Brooklyn
+  neighborhoods:
+  - Sunset Park
+  - Windsor Terrace
+  zip: '11220'
+  zips:
+  - '11215'
+  - '11218'
+  - '11220'
+  - '11232'
+BK8:
+  cb: 308
+  borough: Brooklyn
+  neighborhoods:
+  - Crown Heights North
+  - Prospect Heights
+  - Crown Heights (north)
+  - Weeksville
+  - Crown Heights
+  zip: '11213'
+  zips:
+  - '11213'
+  - '11216'
+  - '11233'
+  - '11238'
+BK9:
+  cb: 309
+  borough: Brooklyn
+  neighborhoods:
+  - Prospect Lefferts Gardens
+  - Crown Heights South
+  - Crown Heights (south)
+  - Wingate
+  - Crown Heights
+  - PLG
+  zip: '11225'
+  zips:
+  - '11203'
+  - '11213'
+  - '11225'
+BK10:
+  cb: 310
+  borough: Brooklyn
+  neighborhoods:
+  - Bay Ridge
+  - Dyker Heights
+  - Fort Hamilton
+  zip: '11209'
+  zips:
+  - '11209'
+  - '11219'
+  - '11220'
+  - '11228'
+BK11:
+  cb: 311
+  borough: Brooklyn
+  neighborhoods:
+  - Bensonhurst
+  - Bath Beach
+  - Gravesend
+  - Mapleton
+  zip: '11204'
+  zips:
+  - '11204'
+  - '11214'
+  - '11223'
+BK12:
+  cb: 312
+  borough: Brooklyn
+  neighborhoods:
+  - Borough Park
+  - Kensington
+  - Midwood
+  zip: '11218'
+  zips:
+  - '11204'
+  - '11218'
+  - '11219'
+  - '11230'
+BK13:
+  cb: 313
+  borough: Brooklyn
+  neighborhoods:
+  - Coney Island
+  - Brighton Beach
+  - Gravesend
+  - Sea Gate
+  zip: '11224'
+  zips:
+  - '11223'
+  - '11224'
+  - '11235'
+BK14:
+  cb: 314
+  borough: Brooklyn
+  neighborhoods:
+  - Flatbush
+  - Midwood
+  zip: '11210'
+  zips:
+  - '11210'
+  - '11218'
+  - '11226'
+  - '11230'
+BK15:
+  cb: 315
+  borough: Brooklyn
+  neighborhoods:
+  - Sheepshead Bay
+  - Gravesend
+  - Manhattan Beach
+  - Gerritsen Beach
+  - Homecrest
+  zip: '11223'
+  zips:
+  - '11223'
+  - '11229'
+  - '11230'
+  - '11235'
+BK16:
+  cb: 316
+  borough: Brooklyn
+  neighborhoods:
+  - Brownsville
+  - Ocean Hill
+  zip: '11212'
+  zips:
+  - '11212'
+  - '11233'
+BK17:
+  cb: 317
+  borough: Brooklyn
+  neighborhoods:
+  - East Flatbush
+  - Remsen Village
+  - Farragut
+  zip: '11203'
+  zips:
+  - '11203'
+  - '11210'
+  - '11212'
+  - '11226'
+BK18:
+  cb: 318
+  borough: Brooklyn
+  neighborhoods:
+  - Canarsie
+  - Flatlands
+  - Marine Park
+  - Mill Basin
+  - Bergen Beach
+  zip: '11234'
+  zips:
+  - '11210'
+  - '11234'
+  - '11236'
+QN1:
+  cb: 401
+  borough: Queens
+  neighborhoods:
+  - Astoria
+  - Long Island City
+  - LIC
+  zip: '11102'
+  zips:
+  - '11101'
+  - '11102'
+  - '11103'
+  - '11104'
+  - '11105'
+  - '11106'
+  - '11370'
+QN2:
+  cb: 402
+  borough: Queens
+  neighborhoods:
+  - Sunnyside
+  - Woodside
+  - LIC
+  - Long Island City
+  - Maspeth
+  zip: '11101'
+  zips:
+  - '11101'
+  - '11104'
+  - '11109'
+  - '11377'
+  - '11378'
+QN3:
+  cb: 403
+  borough: Queens
+  neighborhoods:
+  - Jackson Heights
+  - East Elmhurst
+  - North Corona
+  zip: '11369'
+  zips:
+  - '11368'
+  - '11369'
+  - '11370'
+  - '11371'
+  - '11372'
+QN4:
+  cb: 404
+  borough: Queens
+  neighborhoods:
+  - Elmhurst
+  - Corona
+  zip: '11368'
+  zips:
+  - '11368'
+  - '11372'
+  - '11373'
+  - '11374'
+QN5:
+  cb: 405
+  borough: Queens
+  neighborhoods:
+  - Ridgewood
+  - Maspeth
+  - Middle Village
+  - Glendale
+  zip: '11378'
+  zips:
+  - '11374'
+  - '11378'
+  - '11379'
+  - '11385'
+QN6:
+  cb: 406
+  borough: Queens
+  neighborhoods:
+  - Forest Hills
+  - Rego Park
+  zip: '11374'
+  zips:
+  - '11374'
+  - '11375'
+  - '11415'
+  - '11424'
+QN7:
+  cb: 407
+  borough: Queens
+  neighborhoods:
+  - Flushing
+  - Whitestone
+  - College Point
+  - Bay Terrace
+  zip: '11351'
+  zips:
+  - '11351'
+  - '11354'
+  - '11355'
+  - '11356'
+  - '11357'
+  - '11358'
+  - '11359'
+  - '11360'
+  - '11365'
+QN8:
+  cb: 408
+  borough: Queens
+  neighborhoods:
+  - Fresh Meadows
+  - Hillcrest
+  - Briarwood
+  - Jamaica Estates
+  - Kew Gardens Hills
+  zip: '11366'
+  zips:
+  - '11364'
+  - '11365'
+  - '11366'
+  - '11367'
+  - '11415'
+  - '11423'
+  - '11424'
+  - '11432'
+  - '11435'
+QN9:
+  cb: 409
+  borough: Queens
+  neighborhoods:
+  - Kew Gardens
+  - Richmond Hill
+  - Woodhaven
+  - Ozone Park
+  zip: '11415'
+  zips:
+  - '11415'
+  - '11416'
+  - '11417'
+  - '11418'
+  - '11419'
+  - '11421'
+  - '11424'
+  - '11425'
+  - '11435'
+QN10:
+  cb: 410
+  borough: Queens
+  neighborhoods:
+  - Ozone Park
+  - Howard Beach
+  - South Ozone Park
+  zip: '11414'
+  zips:
+  - '11414'
+  - '11416'
+  - '11417'
+  - '11419'
+  - '11420'
+  - '11436'
+QN11:
+  cb: 411
+  borough: Queens
+  neighborhoods:
+  - Bayside
+  - Douglaston
+  - Little Neck
+  - Oakland Gardens
+  zip: '11361'
+  zips:
+  - '11358'
+  - '11359'
+  - '11360'
+  - '11361'
+  - '11362'
+  - '11363'
+  - '11364'
+  - '11365'
+  - '11427'
+QN12:
+  cb: 412
+  borough: Queens
+  neighborhoods:
+  - Jamaica
+  - Hollis
+  - St. Albans
+  - South Jamaica
+  zip: '11412'
+  zips:
+  - '11412'
+  - '11413'
+  - '11423'
+  - '11432'
+  - '11433'
+  - '11435'
+  - '11436'
+  - '11451'
+QN13:
+  cb: 413
+  borough: Queens
+  neighborhoods:
+  - Queens Village
+  - Laurelton
+  - Rosedale
+  - Cambria Heights
+  - Bellerose
+  zip: '11001'
+  zips:
+  - '11001'
+  - '11003'
+  - '11004'
+  - '11005'
+  - '11040'
+  - '11411'
+  - '11413'
+  - '11422'
+  - '11426'
+  - '11427'
+  - '11428'
+  - '11429'
+  - '11430'
+  - '11434'
+QN14:
+  cb: 414
+  borough: Queens
+  neighborhoods:
+  - Rockaways
+  - Broad Channel
+  - Rockaway
+  - Far Rockaway
+  zip: '11691'
+  zips:
+  - '11691'
+  - '11692'
+  - '11693'
+  - '11694'
+  - '11697'
+SI1:
+  cb: 501
+  borough: Staten Island
+  neighborhoods:
+  - North Shore
+  - St. George
+  - Stapleton
+  - Port Richmond
+  - Mariners Harbor
+  - West Brighton
+  zip: '10301'
+  zips:
+  - '10301'
+  - '10302'
+  - '10303'
+  - '10304'
+  - '10310'
+SI2:
+  cb: 502
+  borough: Staten Island
+  neighborhoods:
+  - Mid-Island
+  - New Springville
+  - Todt Hill
+  - New Dorp
+  - Midland Beach
+  - South Beach
+  zip: '10304'
+  zips:
+  - '10304'
+  - '10305'
+  - '10306'
+  - '10311'
+  - '10314'
+SI3:
+  cb: 503
+  borough: Staten Island
+  neighborhoods:
+  - South Shore
+  - Great Kills
+  - Tottenville
+  - Eltingville
+  - Annadale
+  - Huguenot
+  zip: '10306'
+  zips:
+  - '10306'
+  - '10307'
+  - '10308'
+  - '10309'
+  - '10312'

@@ -1,0 +1,5396 @@
+{
+ "bx5-2026-12-04-health-and-human-service-01": {
+  "item_id": "bx5-2026-12-04-health-and-human-service-01",
+  "board": "BX5",
+  "cb": 205,
+  "meeting_date": "2026-12-04",
+  "time": "3:00 PM",
+  "committee": "Health and Human Services Committee",
+  "title": "Listed on CB5's homepage; agenda not posted.",
+  "context": "Health and Human Services Committee Health and social services: agenda not posted yet",
+  "kw": [
+   "social services",
+   "seniors"
+  ],
+  "src": "https://www.nyc.gov/site/bronxcb5/index.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn1-2026-12-07-environmental-protection-01": {
+  "item_id": "mn1-2026-12-07-environmental-protection-01",
+  "board": "MN1",
+  "cb": 101,
+  "meeting_date": "2026-12-07",
+  "time": "6:00 PM",
+  "committee": "Environmental Protection & Climate Resiliency Committee",
+  "title": "Agenda on the board's calendar",
+  "context": "Environmental Protection & Climate Resiliency Committee Environment and flood protection: agenda not posted yet",
+  "kw": [
+   "flooding",
+   "waterfront"
+  ],
+  "src": "https://manhattancb1.cityofnewyork.us/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bx5-2026-12-07-land-use-planning-housin-01": {
+  "item_id": "bx5-2026-12-07-land-use-planning-housin-01",
+  "board": "BX5",
+  "cb": 205,
+  "meeting_date": "2026-12-07",
+  "time": "6:00 PM",
+  "committee": "Land Use, Planning & Housing Committee",
+  "title": "Listed on CB5's homepage; agenda not posted.",
+  "context": "Land Use, Planning & Housing Committee New buildings and housing: agenda not posted yet",
+  "kw": [
+   "new buildings",
+   "housing"
+  ],
+  "src": "https://www.nyc.gov/site/bronxcb5/index.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn3-2026-12-07-sla-licensing-outdoor-di-01": {
+  "item_id": "mn3-2026-12-07-sla-licensing-outdoor-di-01",
+  "board": "MN3",
+  "cb": 103,
+  "meeting_date": "2026-12-07",
+  "time": "6:30 PM",
+  "committee": "SLA Licensing & Outdoor Dining Committee",
+  "title": "Alterations: B Side, 131 Ave C (closing at 4am 7 days a week); Two Doors Down, 159 E Houston St (add DJs)",
+  "context": "SLA Licensing & Outdoor Dining Committee Liquor licenses, later bar hours and DJs",
+  "kw": [
+   "bars & restaurants"
+  ],
+  "src": "https://www.nyc.gov/site/manhattancb3/calendar/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn3-2026-12-07-sla-licensing-outdoor-di-02": {
+  "item_id": "mn3-2026-12-07-sla-licensing-outdoor-di-02",
+  "board": "MN3",
+  "cb": 103,
+  "meeting_date": "2026-12-07",
+  "time": "6:30 PM",
+  "committee": "SLA Licensing & Outdoor Dining Committee",
+  "title": "New liquor license applications: Bagel Cafe & Ray's Pizza, 2 St Marks Pl; Izakaya Nua, 5 St Marks Pl; Wine Art Laboratory, 40 Ave B (upgrade); The Partisan, 40 Ave C; Don Bernado, 47 Monroe St; Funny Valentine, 75 E 4th St; Afterglow NYC, 110 Ludlow St; Pizza Studio Tamaki, 121 St Marks Pl (upgrade); Macario, 167 Ave B; 10th Street Park Court, 337 E 10th St",
+  "context": "SLA Licensing & Outdoor Dining Committee Liquor licenses, later bar hours and DJs",
+  "kw": [
+   "bars & restaurants"
+  ],
+  "src": "https://www.nyc.gov/site/manhattancb3/calendar/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn3-2026-12-07-sla-licensing-outdoor-di-03": {
+  "item_id": "mn3-2026-12-07-sla-licensing-outdoor-di-03",
+  "board": "MN3",
+  "cb": 103,
+  "meeting_date": "2026-12-07",
+  "time": "6:30 PM",
+  "committee": "SLA Licensing & Outdoor Dining Committee",
+  "title": "Funny Bar, 133 Essex St: extend 2am closing on some nights",
+  "context": "SLA Licensing & Outdoor Dining Committee Liquor licenses, later bar hours and DJs",
+  "kw": [
+   "bars & restaurants"
+  ],
+  "src": "https://www.nyc.gov/site/manhattancb3/calendar/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn3-2026-12-07-sla-licensing-outdoor-di-04": {
+  "item_id": "mn3-2026-12-07-sla-licensing-outdoor-di-04",
+  "board": "MN3",
+  "cb": 103,
+  "meeting_date": "2026-12-07",
+  "time": "6:30 PM",
+  "committee": "SLA Licensing & Outdoor Dining Committee",
+  "title": "Lucky Kebab, 83 Canal St: withdrawn",
+  "context": "SLA Licensing & Outdoor Dining Committee Liquor licenses, later bar hours and DJs",
+  "kw": [
+   "bars & restaurants"
+  ],
+  "src": "https://www.nyc.gov/site/manhattancb3/calendar/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn3-2026-12-07-sla-licensing-outdoor-di-05": {
+  "item_id": "mn3-2026-12-07-sla-licensing-outdoor-di-05",
+  "board": "MN3",
+  "cb": 103,
+  "meeting_date": "2026-12-07",
+  "time": "6:30 PM",
+  "committee": "SLA Licensing & Outdoor Dining Committee",
+  "title": "Items not heard at committee: 10 wine, beer & cider applications; 2 sidewalk cafe applications",
+  "context": "SLA Licensing & Outdoor Dining Committee Liquor licenses, later bar hours and DJs",
+  "kw": [
+   "bars & restaurants"
+  ],
+  "src": "https://www.nyc.gov/site/manhattancb3/calendar/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn7-2026-12-07-public-safety-task-force-01": {
+  "item_id": "mn7-2026-12-07-public-safety-task-force-01",
+  "board": "MN7",
+  "cb": 107,
+  "meeting_date": "2026-12-07",
+  "time": "6:30 PM",
+  "committee": "Public Safety Task Force",
+  "title": "No agenda posted yet",
+  "context": "Public Safety Task Force Public safety: agenda not posted yet",
+  "kw": [
+   "safety",
+   "police"
+  ],
+  "src": "https://www.mcb7.org/#/meetings",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn9-2026-12-07-health-environment-commi-01": {
+  "item_id": "mn9-2026-12-07-health-environment-commi-01",
+  "board": "MN9",
+  "cb": 109,
+  "meeting_date": "2026-12-07",
+  "time": "6:30 PM",
+  "committee": "Health & Environment Committee",
+  "title": "No agenda posted yet",
+  "context": "Health & Environment Committee Health and environment: agenda not posted yet",
+  "kw": [
+   "social services",
+   "pollution"
+  ],
+  "src": "https://www.cb9m.org/cal_events",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn9-2026-12-07-arts-culture-committee-01": {
+  "item_id": "mn9-2026-12-07-arts-culture-committee-01",
+  "board": "MN9",
+  "cb": 109,
+  "meeting_date": "2026-12-07",
+  "time": "6:30 PM",
+  "committee": "Arts & Culture Committee",
+  "title": "No agenda posted yet",
+  "context": "Arts & Culture Committee Arts and culture: agenda not posted yet",
+  "kw": [
+   "public space"
+  ],
+  "src": "https://www.cb9m.org/cal_events",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk8-2026-12-07-sla-sidewalk-cafe-review-01": {
+  "item_id": "bk8-2026-12-07-sla-sidewalk-cafe-review-01",
+  "board": "BK8",
+  "cb": 308,
+  "meeting_date": "2026-12-07",
+  "time": "6:30 PM",
+  "committee": "SLA & Sidewalk Cafe Review Committee",
+  "title": "Full license: 32 North 11 Corporation, 781 Franklin Ave",
+  "context": "SLA & Sidewalk Cafe Review Committee Liquor licenses on Franklin and Vanderbilt Aves; later hours at Wallace",
+  "kw": [
+   "bars & restaurants",
+   "business licenses"
+  ],
+  "src": "https://www.brooklyncb8.org/meetings/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk8-2026-12-07-sla-sidewalk-cafe-review-02": {
+  "item_id": "bk8-2026-12-07-sla-sidewalk-cafe-review-02",
+  "board": "BK8",
+  "cb": 308,
+  "meeting_date": "2026-12-07",
+  "time": "6:30 PM",
+  "committee": "SLA & Sidewalk Cafe Review Committee",
+  "title": "Transfer (full license, sidewalk café): 554 WB LLC, 554 Vanderbilt Ave",
+  "context": "SLA & Sidewalk Cafe Review Committee Liquor licenses on Franklin and Vanderbilt Aves; later hours at Wallace",
+  "kw": [
+   "bars & restaurants",
+   "business licenses"
+  ],
+  "src": "https://www.brooklyncb8.org/meetings/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk8-2026-12-07-sla-sidewalk-cafe-review-03": {
+  "item_id": "bk8-2026-12-07-sla-sidewalk-cafe-review-03",
+  "board": "BK8",
+  "cb": 308,
+  "meeting_date": "2026-12-07",
+  "time": "6:30 PM",
+  "committee": "SLA & Sidewalk Cafe Review Committee",
+  "title": "Corporate change: Regine Restaurants LLC, 798A Franklin Ave",
+  "context": "SLA & Sidewalk Cafe Review Committee Liquor licenses on Franklin and Vanderbilt Aves; later hours at Wallace",
+  "kw": [
+   "bars & restaurants",
+   "business licenses"
+  ],
+  "src": "https://www.brooklyncb8.org/meetings/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk8-2026-12-07-sla-sidewalk-cafe-review-04": {
+  "item_id": "bk8-2026-12-07-sla-sidewalk-cafe-review-04",
+  "board": "BK8",
+  "cb": 308,
+  "meeting_date": "2026-12-07",
+  "time": "6:30 PM",
+  "committee": "SLA & Sidewalk Cafe Review Committee",
+  "title": "Method of operation change: SecondDate Hospitality d/b/a Wallace, 663 Vanderbilt Ave, to close at 2 AM and open at noon (tabled from November over noise complaints)",
+  "context": "SLA & Sidewalk Cafe Review Committee Liquor licenses on Franklin and Vanderbilt Aves; later hours at Wallace",
+  "kw": [
+   "bars & restaurants",
+   "business licenses"
+  ],
+  "src": "https://www.brooklyncb8.org/meetings/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk16-2026-12-07-fiscal-policy-work-group-01": {
+  "item_id": "bk16-2026-12-07-fiscal-policy-work-group-01",
+  "board": "BK16",
+  "cb": 316,
+  "meeting_date": "2026-12-07",
+  "time": "6:30 PM",
+  "committee": "Fiscal & Policy Work Group",
+  "title": "Virtual meeting; join link on the board calendar",
+  "context": "Fiscal & Policy Work Group Budget and policy: agenda not posted yet",
+  "kw": [
+   "budget"
+  ],
+  "src": "https://www.nyc.gov/site/brooklyncb16/about/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "qn1-2026-12-07-parks-recreation-cultura-01": {
+  "item_id": "qn1-2026-12-07-parks-recreation-cultura-01",
+  "board": "QN1",
+  "cb": 401,
+  "meeting_date": "2026-12-07",
+  "time": "6:30 PM",
+  "committee": "Parks/Recreation/Cultural Committee",
+  "title": "NYC Parks presentation: Queensbridge Park Natural Turf Ballfields Reconstruction – reconstruct the natural turf ballfields at Queensbridge Park",
+  "context": "Parks/Recreation/Cultural Committee Rebuilding the Queensbridge Park ballfields",
+  "kw": [
+   "parks"
+  ],
+  "src": "https://www.nyc.gov/assets/queenscb1/downloads/pdf/committee-meeting-agendas/2026/2026_ZOOM_YouTube_Parks_12_07.pdf",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "qn1-2026-12-07-parks-recreation-cultura-02": {
+  "item_id": "qn1-2026-12-07-parks-recreation-cultura-02",
+  "board": "QN1",
+  "cb": 401,
+  "meeting_date": "2026-12-07",
+  "time": "6:30 PM",
+  "committee": "Parks/Recreation/Cultural Committee",
+  "title": "Old Business/New Business",
+  "context": "Parks/Recreation/Cultural Committee Rebuilding the Queensbridge Park ballfields",
+  "kw": [
+   "parks"
+  ],
+  "src": "https://www.nyc.gov/assets/queenscb1/downloads/pdf/committee-meeting-agendas/2026/2026_ZOOM_YouTube_Parks_12_07.pdf",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn6-2026-12-07-transportation-committee-01": {
+  "item_id": "mn6-2026-12-07-transportation-committee-01",
+  "board": "MN6",
+  "cb": 106,
+  "meeting_date": "2026-12-07",
+  "time": "7:00 PM",
+  "committee": "Transportation Committee",
+  "title": "Report from the NYC Department of Transportation",
+  "context": "Transportation Committee Citi Bike age limits, traffic cameras and a service road",
+  "kw": [
+   "streets",
+   "transit",
+   "safety"
+  ],
+  "src": "https://cbsix.org/meetings-calendar/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn6-2026-12-07-transportation-committee-02": {
+  "item_id": "mn6-2026-12-07-transportation-committee-02",
+  "board": "MN6",
+  "cb": 106,
+  "meeting_date": "2026-12-07",
+  "time": "7:00 PM",
+  "committee": "Transportation Committee",
+  "title": "Discussion of enforcement of age limits for Citi Bike users",
+  "context": "Transportation Committee Citi Bike age limits, traffic cameras and a service road",
+  "kw": [
+   "streets",
+   "transit",
+   "safety"
+  ],
+  "src": "https://cbsix.org/meetings-calendar/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn6-2026-12-07-transportation-committee-03": {
+  "item_id": "mn6-2026-12-07-transportation-committee-03",
+  "board": "MN6",
+  "cb": 106,
+  "meeting_date": "2026-12-07",
+  "time": "7:00 PM",
+  "committee": "Transportation Committee",
+  "title": "Discussion on expanded automated traffic enforcement in the area of the Queens Midtown Tunnel",
+  "context": "Transportation Committee Citi Bike age limits, traffic cameras and a service road",
+  "kw": [
+   "streets",
+   "transit",
+   "safety"
+  ],
+  "src": "https://cbsix.org/meetings-calendar/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn6-2026-12-07-transportation-committee-04": {
+  "item_id": "mn6-2026-12-07-transportation-committee-04",
+  "board": "MN6",
+  "cb": 106,
+  "meeting_date": "2026-12-07",
+  "time": "7:00 PM",
+  "committee": "Transportation Committee",
+  "title": "Discussion of removal of service road connection to the intersection of East 20th Street & Avenue C",
+  "context": "Transportation Committee Citi Bike age limits, traffic cameras and a service road",
+  "kw": [
+   "streets",
+   "transit",
+   "safety"
+  ],
+  "src": "https://cbsix.org/meetings-calendar/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn12-2026-12-07-traffic-transportation-c-01": {
+  "item_id": "mn12-2026-12-07-traffic-transportation-c-01",
+  "board": "MN12",
+  "cb": 112,
+  "meeting_date": "2026-12-07",
+  "time": "7:00 PM",
+  "committee": "Traffic & Transportation Committee",
+  "title": "Agenda on the board's calendar",
+  "context": "Traffic & Transportation Committee Traffic and transit: agenda not posted yet",
+  "kw": [
+   "streets",
+   "transit"
+  ],
+  "src": "https://cb12m.org/en/calendar/2026-12-07-traffic",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bx8-2026-12-07-land-use-committee-01": {
+  "item_id": "bx8-2026-12-07-land-use-committee-01",
+  "board": "BX8",
+  "cb": 208,
+  "meeting_date": "2026-12-07",
+  "time": "7:00 PM",
+  "committee": "Land Use Committee",
+  "title": "Listed on CB8's December calendar; also on Zoom.",
+  "context": "Land Use Committee New buildings and planning: agenda not posted yet",
+  "kw": [
+   "new buildings",
+   "neighborhood plans"
+  ],
+  "src": "https://cbbronx.cityofnewyork.us/cb8/wp-content/uploads/sites/3/2026/11/December-2026.pdf",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk3-2026-12-07-regular-monthly-meeting-01": {
+  "item_id": "bk3-2026-12-07-regular-monthly-meeting-01",
+  "board": "BK3",
+  "cb": 303,
+  "meeting_date": "2026-12-07",
+  "time": "7:00 PM",
+  "committee": "Regular Monthly Meeting & Public Hearing",
+  "title": "Regular monthly board meeting and public hearing",
+  "context": "Regular Monthly Meeting & Public Hearing Monthly board vote; public can speak",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://www.nyc.gov/site/brooklyncb3/calendar/calendar.page",
+  "generic": true,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk11-2026-12-07-planning-zoning-committe-01": {
+  "item_id": "bk11-2026-12-07-planning-zoning-committe-01",
+  "board": "BK11",
+  "cb": 311,
+  "meeting_date": "2026-12-07",
+  "time": "7:00 PM",
+  "committee": "Planning & Zoning Committee",
+  "title": "1900 Shore Pkwy rezoning (ULURP C260245 ZMK): extend the M1-1 manufacturing district about 25 feet to the southern property line",
+  "context": "Planning & Zoning Committee 12-story building on 86th St, battery site and Shore Pkwy",
+  "kw": [
+   "affordable housing",
+   "new buildings",
+   "housing"
+  ],
+  "src": "https://www.brooklyncb11.org/event/planning-and-zoning-committee-7/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk11-2026-12-07-planning-zoning-committe-02": {
+  "item_id": "bk11-2026-12-07-planning-zoning-committe-02",
+  "board": "BK11",
+  "cb": 311,
+  "meeting_date": "2026-12-07",
+  "time": "7:00 PM",
+  "committee": "Planning & Zoning Committee",
+  "title": "Battery energy storage project at 225 Bay 37th St (Orencia)",
+  "context": "Planning & Zoning Committee 12-story building on 86th St, battery site and Shore Pkwy",
+  "kw": [
+   "affordable housing",
+   "new buildings",
+   "housing"
+  ],
+  "src": "https://www.brooklyncb11.org/event/planning-and-zoning-committee-7/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk11-2026-12-07-planning-zoning-committe-03": {
+  "item_id": "bk11-2026-12-07-planning-zoning-committe-03",
+  "board": "BK11",
+  "cb": 311,
+  "meeting_date": "2026-12-07",
+  "time": "7:00 PM",
+  "committee": "Planning & Zoning Committee",
+  "title": "2601 86th St rezoning: zoning map and text amendments for a 12-story mixed-use building with about 165 homes, 50 affordable",
+  "context": "Planning & Zoning Committee 12-story building on 86th St, battery site and Shore Pkwy",
+  "kw": [
+   "affordable housing",
+   "new buildings",
+   "housing"
+  ],
+  "src": "https://www.brooklyncb11.org/event/planning-and-zoning-committee-7/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "qn3-2026-12-07-housing-committee-01": {
+  "item_id": "qn3-2026-12-07-housing-committee-01",
+  "board": "QN3",
+  "cb": 403,
+  "meeting_date": "2026-12-07",
+  "time": "7:00 PM",
+  "committee": "Housing Committee",
+  "title": "Virtual meeting listed on CB3's site; agenda to be posted.",
+  "context": "Housing Committee Housing: agenda not posted yet",
+  "kw": [
+   "housing",
+   "tenants"
+  ],
+  "src": "https://queenscb3.cityofnewyork.us/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "qn6-2026-12-07-aging-health-recovery-se-01": {
+  "item_id": "qn6-2026-12-07-aging-health-recovery-se-01",
+  "board": "QN6",
+  "cb": 406,
+  "meeting_date": "2026-12-07",
+  "time": "7:00 PM",
+  "committee": "Aging, Health & Recovery Services Committee Briefing",
+  "title": "Debrief on the affordability resource fair",
+  "context": "Aging, Health & Recovery Services Committee Briefing Follow-up on the affordability resource fair",
+  "kw": [
+   "seniors",
+   "social services"
+  ],
+  "src": "https://www.nyc.gov/site/queenscb6/calendar/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "qn6-2026-12-07-aging-health-recovery-se-02": {
+  "item_id": "qn6-2026-12-07-aging-health-recovery-se-02",
+  "board": "QN6",
+  "cb": 406,
+  "meeting_date": "2026-12-07",
+  "time": "7:00 PM",
+  "committee": "Aging, Health & Recovery Services Committee Briefing",
+  "title": "Future planning",
+  "context": "Aging, Health & Recovery Services Committee Briefing Follow-up on the affordability resource fair",
+  "kw": [
+   "seniors",
+   "social services"
+  ],
+  "src": "https://www.nyc.gov/site/queenscb6/calendar/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "qn6-2026-12-07-aging-health-recovery-se-03": {
+  "item_id": "qn6-2026-12-07-aging-health-recovery-se-03",
+  "board": "QN6",
+  "cb": 406,
+  "meeting_date": "2026-12-07",
+  "time": "7:00 PM",
+  "committee": "Aging, Health & Recovery Services Committee Briefing",
+  "title": "Scheduling the next meeting",
+  "context": "Aging, Health & Recovery Services Committee Briefing Follow-up on the affordability resource fair",
+  "kw": [
+   "seniors",
+   "social services"
+  ],
+  "src": "https://www.nyc.gov/site/queenscb6/calendar/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "qn13-2026-12-07-land-use-committee-01": {
+  "item_id": "qn13-2026-12-07-land-use-committee-01",
+  "board": "QN13",
+  "cb": 413,
+  "meeting_date": "2026-12-07",
+  "time": "7:00 PM",
+  "committee": "Land Use Committee",
+  "title": "No agenda posted yet",
+  "context": "Land Use Committee New buildings: agenda not posted yet",
+  "kw": [
+   "new buildings"
+  ],
+  "src": "https://www.nyc.gov/site/queenscb13/calendar/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn2-2026-12-08-outdoor-dining-working-g-01": {
+  "item_id": "mn2-2026-12-08-outdoor-dining-working-g-01",
+  "board": "MN2",
+  "cb": 102,
+  "meeting_date": "2026-12-08",
+  "time": "5:30 PM",
+  "committee": "Outdoor Dining Working Group",
+  "title": "Agenda on the board's calendar",
+  "context": "Outdoor Dining Working Group Outdoor dining: agenda not posted yet",
+  "kw": [
+   "streets"
+  ],
+  "src": "https://cbmanhattan.cityofnewyork.us/cb2/event/outdoor-dining-working-group-valerie-de-la-rosa-chair-stella-fitzgerald-vice-chair-32/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn1-2026-12-08-education-culture-commit-01": {
+  "item_id": "mn1-2026-12-08-education-culture-commit-01",
+  "board": "MN1",
+  "cb": 101,
+  "meeting_date": "2026-12-08",
+  "time": "6:00 PM",
+  "committee": "Education & Culture Committee",
+  "title": "Presentation by Debbie Sheintoch, Deputy Director, School Street, DOT on Open Streets – Discussion and possible resolution (Transportation & Street Activity Permits Committee invited)",
+  "context": "Education & Culture Committee Open Streets near schools, school expansion and arts updates",
+  "kw": [
+   "schools",
+   "youth",
+   "streets"
+  ],
+  "src": "https://manhattancb1.cityofnewyork.us/meetings/committee-meetings-and-agendas/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn1-2026-12-08-education-culture-commit-02": {
+  "item_id": "mn1-2026-12-08-education-culture-commit-02",
+  "board": "MN1",
+  "cb": 101,
+  "meeting_date": "2026-12-08",
+  "time": "6:00 PM",
+  "committee": "Education & Culture Committee",
+  "title": "Lower Manhattan Community Middle School 6-12 expansion – Report",
+  "context": "Education & Culture Committee Open Streets near schools, school expansion and arts updates",
+  "kw": [
+   "schools",
+   "youth",
+   "streets"
+  ],
+  "src": "https://manhattancb1.cityofnewyork.us/meetings/committee-meetings-and-agendas/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn1-2026-12-08-education-culture-commit-03": {
+  "item_id": "mn1-2026-12-08-education-culture-commit-03",
+  "board": "MN1",
+  "cb": 101,
+  "meeting_date": "2026-12-08",
+  "time": "6:00 PM",
+  "committee": "Education & Culture Committee",
+  "title": "Moyo Afolabi, Director of Elementary Afterschool Programs at Manhattan Youth – Updates",
+  "context": "Education & Culture Committee Open Streets near schools, school expansion and arts updates",
+  "kw": [
+   "schools",
+   "youth",
+   "streets"
+  ],
+  "src": "https://manhattancb1.cityofnewyork.us/meetings/committee-meetings-and-agendas/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn1-2026-12-08-education-culture-commit-04": {
+  "item_id": "mn1-2026-12-08-education-culture-commit-04",
+  "board": "MN1",
+  "cb": 101,
+  "meeting_date": "2026-12-08",
+  "time": "6:00 PM",
+  "committee": "Education & Culture Committee",
+  "title": "Jocelyn de Freitas, Perelman Performing Arts Center (PAC NYC) – Updates",
+  "context": "Education & Culture Committee Open Streets near schools, school expansion and arts updates",
+  "kw": [
+   "schools",
+   "youth",
+   "streets"
+  ],
+  "src": "https://manhattancb1.cityofnewyork.us/meetings/committee-meetings-and-agendas/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn1-2026-12-08-education-culture-commit-05": {
+  "item_id": "mn1-2026-12-08-education-culture-commit-05",
+  "board": "MN1",
+  "cb": 101,
+  "meeting_date": "2026-12-08",
+  "time": "6:00 PM",
+  "committee": "Education & Culture Committee",
+  "title": "PTA meeting reports by Tricia Joyce",
+  "context": "Education & Culture Committee Open Streets near schools, school expansion and arts updates",
+  "kw": [
+   "schools",
+   "youth",
+   "streets"
+  ],
+  "src": "https://manhattancb1.cityofnewyork.us/meetings/committee-meetings-and-agendas/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn8-2026-12-08-east-side-veterans-night-01": {
+  "item_id": "mn8-2026-12-08-east-side-veterans-night-01",
+  "board": "MN8",
+  "cb": 108,
+  "meeting_date": "2026-12-08",
+  "time": "6:00 PM",
+  "committee": "East Side Veterans Night (Veterans Committee)",
+  "title": "Service at home: Ralph Brooks III",
+  "context": "East Side Veterans Night (Veterans Committee) Veterans night: health care, housing and city jobs",
+  "kw": [
+   "social services",
+   "jobs",
+   "housing"
+  ],
+  "src": "https://cb8m.com/meetings/E332",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn8-2026-12-08-east-side-veterans-night-02": {
+  "item_id": "mn8-2026-12-08-east-side-veterans-night-02",
+  "board": "MN8",
+  "cb": 108,
+  "meeting_date": "2026-12-08",
+  "time": "6:00 PM",
+  "committee": "East Side Veterans Night (Veterans Committee)",
+  "title": "Panel: VA health care and the PACT Act; city housing and benefits navigation; city jobs through the Jobs NYC Center and 55-a",
+  "context": "East Side Veterans Night (Veterans Committee) Veterans night: health care, housing and city jobs",
+  "kw": [
+   "social services",
+   "jobs",
+   "housing"
+  ],
+  "src": "https://cb8m.com/meetings/E332",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn8-2026-12-08-east-side-veterans-night-03": {
+  "item_id": "mn8-2026-12-08-east-side-veterans-night-03",
+  "board": "MN8",
+  "cb": 108,
+  "meeting_date": "2026-12-08",
+  "time": "6:00 PM",
+  "committee": "East Side Veterans Night (Veterans Committee)",
+  "title": "Open floor for veterans' suggestions",
+  "context": "East Side Veterans Night (Veterans Committee) Veterans night: health care, housing and city jobs",
+  "kw": [
+   "social services",
+   "jobs",
+   "housing"
+  ],
+  "src": "https://cb8m.com/meetings/E332",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn8-2026-12-08-east-side-veterans-night-04": {
+  "item_id": "mn8-2026-12-08-east-side-veterans-night-04",
+  "board": "MN8",
+  "cb": 108,
+  "meeting_date": "2026-12-08",
+  "time": "6:00 PM",
+  "committee": "East Side Veterans Night (Veterans Committee)",
+  "title": "Priority vote results and sign-up for 2027 meetings",
+  "context": "East Side Veterans Night (Veterans Committee) Veterans night: health care, housing and city jobs",
+  "kw": [
+   "social services",
+   "jobs",
+   "housing"
+  ],
+  "src": "https://cb8m.com/meetings/E332",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bx3-2026-12-08-general-board-meeting-01": {
+  "item_id": "bx3-2026-12-08-general-board-meeting-01",
+  "board": "BX3",
+  "cb": 203,
+  "meeting_date": "2026-12-08",
+  "time": "6:00 PM",
+  "committee": "General Board Meeting",
+  "title": "The city's Bronx board directory lists CB3's board meeting on the 2nd Tuesday at 6:00 PM. Recent meetings were held at 1332 Fulton Avenue; confirm at 718-378-8054.",
+  "context": "General Board Meeting Monthly board meeting",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://www.nyc.gov/site/communityboards/about/bronx-boards.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bx5-2026-12-08-veterans-services-commit-01": {
+  "item_id": "bx5-2026-12-08-veterans-services-commit-01",
+  "board": "BX5",
+  "cb": 205,
+  "meeting_date": "2026-12-08",
+  "time": "6:00 PM",
+  "committee": "Veterans Services Committee",
+  "title": "Listed on CB5's homepage; agenda not posted.",
+  "context": "Veterans Services Committee Veterans services: agenda not posted yet",
+  "kw": [
+   "social services"
+  ],
+  "src": "https://www.nyc.gov/site/bronxcb5/index.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk2-2026-12-08-economic-development-emp-01": {
+  "item_id": "bk2-2026-12-08-economic-development-emp-01",
+  "board": "BK2",
+  "cb": 302,
+  "meeting_date": "2026-12-08",
+  "time": "6:00 PM",
+  "committee": "Economic Development & Employment Committee",
+  "title": "No agenda posted yet",
+  "context": "Economic Development & Employment Committee Local business and jobs: agenda not posted yet",
+  "kw": [
+   "jobs"
+  ],
+  "src": "https://cbbrooklyn.cityofnewyork.us/cb2/calendar/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk8-2026-12-08-economic-development-env-01": {
+  "item_id": "bk8-2026-12-08-economic-development-env-01",
+  "board": "BK8",
+  "cb": 308,
+  "meeting_date": "2026-12-08",
+  "time": "6:00 PM",
+  "committee": "Economic Development + Environment, Sanitation & Transportation (joint)",
+  "title": "Department of Sanitation update on commercial carting changes and commercial waste disposal",
+  "context": "Economic Development + Environment, Sanitation & Transportation (joint) Business trash pickup changes and a merchant survey",
+  "kw": [
+   "sanitation",
+   "jobs"
+  ],
+  "src": "https://www.brooklyncb8.org/meetings/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk8-2026-12-08-economic-development-env-02": {
+  "item_id": "bk8-2026-12-08-economic-development-env-02",
+  "board": "BK8",
+  "cb": 308,
+  "meeting_date": "2026-12-08",
+  "time": "6:00 PM",
+  "committee": "Economic Development + Environment, Sanitation & Transportation (joint)",
+  "title": "Update on commercial corridor walkabouts and the merchant needs survey",
+  "context": "Economic Development + Environment, Sanitation & Transportation (joint) Business trash pickup changes and a merchant survey",
+  "kw": [
+   "sanitation",
+   "jobs"
+  ],
+  "src": "https://www.brooklyncb8.org/meetings/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn2-2026-12-08-education-human-services-01": {
+  "item_id": "mn2-2026-12-08-education-human-services-01",
+  "board": "MN2",
+  "cb": 102,
+  "meeting_date": "2026-12-08",
+  "time": "6:30 PM",
+  "committee": "Education & Human Services Working Group",
+  "title": "Listed topic: Compass House, employed women's programs",
+  "context": "Education & Human Services Working Group Human services and other items",
+  "kw": [
+   "schools",
+   "social services"
+  ],
+  "src": "https://cbmanhattan.cityofnewyork.us/cb2/event/education-human-services-antony-wong-chair-2/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn2-2026-12-08-education-human-services-02": {
+  "item_id": "mn2-2026-12-08-education-human-services-02",
+  "board": "MN2",
+  "cb": 102,
+  "meeting_date": "2026-12-08",
+  "time": "6:30 PM",
+  "committee": "Education & Human Services Working Group",
+  "title": "agenda partly unreadable; confirm",
+  "context": "Education & Human Services Working Group Human services and other items",
+  "kw": [
+   "schools",
+   "social services"
+  ],
+  "src": "https://cbmanhattan.cityofnewyork.us/cb2/event/education-human-services-antony-wong-chair-2/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn3-2026-12-08-transportation-public-sa-01": {
+  "item_id": "mn3-2026-12-08-transportation-public-sa-01",
+  "board": "MN3",
+  "cb": 103,
+  "meeting_date": "2026-12-08",
+  "time": "6:30 PM",
+  "committee": "Transportation, Public Safety, Sanitation & Environment Committee",
+  "title": "Approval of previous month's minutes",
+  "context": "Transportation, Public Safety, Sanitation & Environment Committee Lower East Side street safety, Open Streets and deliveries",
+  "kw": [
+   "streets",
+   "safety"
+  ],
+  "src": "https://www.nyc.gov/site/manhattancb3/calendar/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn3-2026-12-08-transportation-public-sa-02": {
+  "item_id": "mn3-2026-12-08-transportation-public-sa-02",
+  "board": "MN3",
+  "cb": 103,
+  "meeting_date": "2026-12-08",
+  "time": "6:30 PM",
+  "committee": "Transportation, Public Safety, Sanitation & Environment Committee",
+  "title": "DOT: Announcement of LES Open Street Survey",
+  "context": "Transportation, Public Safety, Sanitation & Environment Committee Lower East Side street safety, Open Streets and deliveries",
+  "kw": [
+   "streets",
+   "safety"
+  ],
+  "src": "https://www.nyc.gov/site/manhattancb3/calendar/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn3-2026-12-08-transportation-public-sa-03": {
+  "item_id": "mn3-2026-12-08-transportation-public-sa-03",
+  "board": "MN3",
+  "cb": 103,
+  "meeting_date": "2026-12-08",
+  "time": "6:30 PM",
+  "committee": "Transportation, Public Safety, Sanitation & Environment Committee",
+  "title": "DOT: Informational presentation on Carshare program",
+  "context": "Transportation, Public Safety, Sanitation & Environment Committee Lower East Side street safety, Open Streets and deliveries",
+  "kw": [
+   "streets",
+   "safety"
+  ],
+  "src": "https://www.nyc.gov/site/manhattancb3/calendar/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn3-2026-12-08-transportation-public-sa-04": {
+  "item_id": "mn3-2026-12-08-transportation-public-sa-04",
+  "board": "MN3",
+  "cb": 103,
+  "meeting_date": "2026-12-08",
+  "time": "6:30 PM",
+  "committee": "Transportation, Public Safety, Sanitation & Environment Committee",
+  "title": "DOT: Informational presentation on new regulations for Open Streets, concession seating and plaza concessions",
+  "context": "Transportation, Public Safety, Sanitation & Environment Committee Lower East Side street safety, Open Streets and deliveries",
+  "kw": [
+   "streets",
+   "safety"
+  ],
+  "src": "https://www.nyc.gov/site/manhattancb3/calendar/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn3-2026-12-08-transportation-public-sa-05": {
+  "item_id": "mn3-2026-12-08-transportation-public-sa-05",
+  "board": "MN3",
+  "cb": 103,
+  "meeting_date": "2026-12-08",
+  "time": "6:30 PM",
+  "committee": "Transportation, Public Safety, Sanitation & Environment Committee",
+  "title": "Support for DOT Off-Hour Deliveries (OHD) Incentive Program",
+  "context": "Transportation, Public Safety, Sanitation & Environment Committee Lower East Side street safety, Open Streets and deliveries",
+  "kw": [
+   "streets",
+   "safety"
+  ],
+  "src": "https://www.nyc.gov/site/manhattancb3/calendar/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn3-2026-12-08-transportation-public-sa-06": {
+  "item_id": "mn3-2026-12-08-transportation-public-sa-06",
+  "board": "MN3",
+  "cb": 103,
+  "meeting_date": "2026-12-08",
+  "time": "6:30 PM",
+  "committee": "Transportation, Public Safety, Sanitation & Environment Committee",
+  "title": "Senior Advocacy Leadership Team (SALT): Continued Request for Support on Traffic Safety Recommendations",
+  "context": "Transportation, Public Safety, Sanitation & Environment Committee Lower East Side street safety, Open Streets and deliveries",
+  "kw": [
+   "streets",
+   "safety"
+  ],
+  "src": "https://www.nyc.gov/site/manhattancb3/calendar/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn3-2026-12-08-transportation-public-sa-07": {
+  "item_id": "mn3-2026-12-08-transportation-public-sa-07",
+  "board": "MN3",
+  "cb": 103,
+  "meeting_date": "2026-12-08",
+  "time": "6:30 PM",
+  "committee": "Transportation, Public Safety, Sanitation & Environment Committee",
+  "title": "Community Planning Fellow: Presentation on work plan for Williamsburg Bridge Approach Street Network and Pedestrian Safety Study",
+  "context": "Transportation, Public Safety, Sanitation & Environment Committee Lower East Side street safety, Open Streets and deliveries",
+  "kw": [
+   "streets",
+   "safety"
+  ],
+  "src": "https://www.nyc.gov/site/manhattancb3/calendar/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn4-2026-12-08-business-license-permits-01": {
+  "item_id": "mn4-2026-12-08-business-license-permits-01",
+  "board": "MN4",
+  "cb": 104,
+  "meeting_date": "2026-12-08",
+  "time": "6:30 PM",
+  "committee": "Business License & Permits Committee",
+  "title": "Agenda on the board's calendar",
+  "context": "Business License & Permits Committee Business and liquor licenses: agenda not posted yet",
+  "kw": [
+   "bars & restaurants"
+  ],
+  "src": "https://cbmanhattan.cityofnewyork.us/cb4/events/2026-12-08/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn7-2026-12-08-transportation-committee-01": {
+  "item_id": "mn7-2026-12-08-transportation-committee-01",
+  "board": "MN7",
+  "cb": 107,
+  "meeting_date": "2026-12-08",
+  "time": "6:30 PM",
+  "committee": "Transportation Committee",
+  "title": "Presentation by the Gateway Development Commission on Hudson Tunnel Project impacts, specifically truck access to Amtrak's Empire Line in Riverside Park at 72nd St",
+  "context": "Transportation Committee Hudson Tunnel trucks in Riverside Park; Central Park West bike lane",
+  "kw": [
+   "streets",
+   "parks",
+   "transit"
+  ],
+  "src": "https://docs.google.com/document/d/1etoS315bK_W3UKgGoW5-aS3GSkbC34ywK6NFDNld6-U/edit",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn7-2026-12-08-transportation-committee-02": {
+  "item_id": "mn7-2026-12-08-transportation-committee-02",
+  "board": "MN7",
+  "cb": 107,
+  "meeting_date": "2026-12-08",
+  "time": "6:30 PM",
+  "committee": "Transportation Committee",
+  "title": "Discussion and potential resolution: reducing delivery e-bikes and e-mobility devices in Central Park by making the Central Park West bike lane two-way",
+  "context": "Transportation Committee Hudson Tunnel trucks in Riverside Park; Central Park West bike lane",
+  "kw": [
+   "streets",
+   "parks",
+   "transit"
+  ],
+  "src": "https://docs.google.com/document/d/1etoS315bK_W3UKgGoW5-aS3GSkbC34ywK6NFDNld6-U/edit",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn7-2026-12-08-transportation-committee-03": {
+  "item_id": "mn7-2026-12-08-transportation-committee-03",
+  "board": "MN7",
+  "cb": 107,
+  "meeting_date": "2026-12-08",
+  "time": "6:30 PM",
+  "committee": "Transportation Committee",
+  "title": "Discussion: improving bicycle parking on West 63rd St near the Westside YMCA",
+  "context": "Transportation Committee Hudson Tunnel trucks in Riverside Park; Central Park West bike lane",
+  "kw": [
+   "streets",
+   "parks",
+   "transit"
+  ],
+  "src": "https://docs.google.com/document/d/1etoS315bK_W3UKgGoW5-aS3GSkbC34ywK6NFDNld6-U/edit",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn9-2026-12-08-housing-land-use-zoning-01": {
+  "item_id": "mn9-2026-12-08-housing-land-use-zoning-01",
+  "board": "MN9",
+  "cb": 109,
+  "meeting_date": "2026-12-08",
+  "time": "6:30 PM",
+  "committee": "Housing, Land Use & Zoning Committee",
+  "title": "No agenda posted yet",
+  "context": "Housing, Land Use & Zoning Committee Housing and new buildings: agenda not posted yet",
+  "kw": [
+   "housing",
+   "new buildings"
+  ],
+  "src": "https://www.cb9m.org/cal_events",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn9-2026-12-08-youth-education-librarie-01": {
+  "item_id": "mn9-2026-12-08-youth-education-librarie-01",
+  "board": "MN9",
+  "cb": 109,
+  "meeting_date": "2026-12-08",
+  "time": "6:30 PM",
+  "committee": "Youth, Education & Libraries Committee",
+  "title": "No agenda posted yet",
+  "context": "Youth, Education & Libraries Committee Schools, youth and libraries: agenda not posted yet",
+  "kw": [
+   "schools",
+   "youth",
+   "libraries"
+  ],
+  "src": "https://www.cb9m.org/cal_events",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn10-2026-12-08-transportation-landmarks-01": {
+  "item_id": "mn10-2026-12-08-transportation-landmarks-01",
+  "board": "MN10",
+  "cb": 110,
+  "meeting_date": "2026-12-08",
+  "time": "6:30 PM",
+  "committee": "Transportation, Landmarks and Historic Preservation Committee",
+  "title": "Location from the board's event listing",
+  "context": "Transportation, Landmarks and Historic Preservation Committee Streets and historic buildings: agenda not posted yet",
+  "kw": [
+   "streets",
+   "historic buildings"
+  ],
+  "src": "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-transportation-landmarks-and-historic-preservation-15-5-2-2-2-3-2-2-2/2026-12-08/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn10-2026-12-08-transportation-landmarks-02": {
+  "item_id": "mn10-2026-12-08-transportation-landmarks-02",
+  "board": "MN10",
+  "cb": 110,
+  "meeting_date": "2026-12-08",
+  "time": "6:30 PM",
+  "committee": "Transportation, Landmarks and Historic Preservation Committee",
+  "title": "Agenda not posted yet",
+  "context": "Transportation, Landmarks and Historic Preservation Committee Streets and historic buildings: agenda not posted yet",
+  "kw": [
+   "streets",
+   "historic buildings"
+  ],
+  "src": "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-transportation-landmarks-and-historic-preservation-15-5-2-2-2-3-2-2-2/2026-12-08/",
+  "generic": true,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn12-2026-12-08-parks-cultural-affairs-c-01": {
+  "item_id": "mn12-2026-12-08-parks-cultural-affairs-c-01",
+  "board": "MN12",
+  "cb": 112,
+  "meeting_date": "2026-12-08",
+  "time": "6:30 PM",
+  "committee": "Parks & Cultural Affairs Committee",
+  "title": "Agenda on the board's calendar",
+  "context": "Parks & Cultural Affairs Committee Parks and arts: agenda not posted yet",
+  "kw": [
+   "parks"
+  ],
+  "src": "https://cb12m.org/en/calendar/2026-12-08-parks",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bx6-2026-12-08-housing-land-use-youth-e-01": {
+  "item_id": "bx6-2026-12-08-housing-land-use-youth-e-01",
+  "board": "BX6",
+  "cb": 206,
+  "meeting_date": "2026-12-08",
+  "time": "6:30 PM",
+  "committee": "Housing & Land Use, Youth & Education Committees",
+  "title": "Listed on CB6's calendar.",
+  "context": "Housing & Land Use, Youth & Education Committees New buildings, housing, schools and youth: agenda not posted yet",
+  "kw": [
+   "housing",
+   "new buildings",
+   "schools"
+  ],
+  "src": "https://cbbronx.cityofnewyork.us/cb6/events/list/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bx7-2026-12-08-housing-land-use-economi-01": {
+  "item_id": "bx7-2026-12-08-housing-land-use-economi-01",
+  "board": "BX7",
+  "cb": 207,
+  "meeting_date": "2026-12-08",
+  "time": "6:30 PM",
+  "committee": "Housing, Land Use & Economic Development Committee",
+  "title": "Listed on CB7's December calendar.",
+  "context": "Housing, Land Use & Economic Development Committee Housing, new buildings and local business: agenda not posted yet",
+  "kw": [
+   "housing",
+   "new buildings",
+   "jobs"
+  ],
+  "src": "https://nyc.gov/assets/bronxcb7/downloads/pdf/calendar/December-2026.pdf",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk3-2026-12-08-transportation-sanitatio-01": {
+  "item_id": "bk3-2026-12-08-transportation-sanitatio-01",
+  "board": "BK3",
+  "cb": 303,
+  "meeting_date": "2026-12-08",
+  "time": "6:30 PM",
+  "committee": "Transportation, Sanitation & Environment Committee",
+  "title": "No agenda posted yet",
+  "context": "Transportation, Sanitation & Environment Committee Streets, trash and environment: agenda not posted yet",
+  "kw": [
+   "streets",
+   "sanitation"
+  ],
+  "src": "https://www.nyc.gov/site/brooklyncb3/calendar/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk7-2026-12-08-ad-hoc-member-handbook-c-01": {
+  "item_id": "bk7-2026-12-08-ad-hoc-member-handbook-c-01",
+  "board": "BK7",
+  "cb": 307,
+  "meeting_date": "2026-12-08",
+  "time": "6:30 PM",
+  "committee": "Ad Hoc Member Handbook Committee",
+  "title": "Discussion of updates",
+  "context": "Ad Hoc Member Handbook Committee Updating the board's member handbook",
+  "kw": [
+   "budget"
+  ],
+  "src": "https://cbbrooklyn.cityofnewyork.us/cb7/event/cb7-ad-hoc-member-handbook-committee-meeting-december-8/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk16-2026-12-08-equity-planning-work-gro-01": {
+  "item_id": "bk16-2026-12-08-equity-planning-work-gro-01",
+  "board": "BK16",
+  "cb": 316,
+  "meeting_date": "2026-12-08",
+  "time": "6:30 PM",
+  "committee": "Equity Planning Work Group",
+  "title": "Virtual meeting; join link on the board calendar",
+  "context": "Equity Planning Work Group Neighborhood planning: agenda not posted yet",
+  "kw": [
+   "neighborhood plans"
+  ],
+  "src": "https://www.nyc.gov/site/brooklyncb16/about/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "qn1-2026-12-08-environmental-sanitation-01": {
+  "item_id": "qn1-2026-12-08-environmental-sanitation-01",
+  "board": "QN1",
+  "cb": 401,
+  "meeting_date": "2026-12-08",
+  "time": "6:30 PM",
+  "committee": "Environmental/Sanitation Committee",
+  "title": "Listed on CB1's calendar; agenda to be posted.",
+  "context": "Environmental/Sanitation Committee Environment and trash: agenda not posted yet",
+  "kw": [
+   "sanitation",
+   "pollution"
+  ],
+  "src": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "si1-2026-12-08-full-board-meeting-01": {
+  "item_id": "si1-2026-12-08-full-board-meeting-01",
+  "board": "SI1",
+  "cb": 501,
+  "meeting_date": "2026-12-08",
+  "time": "6:30 PM",
+  "committee": "Full Board Meeting",
+  "title": "Review and vote on items from the December 1 Land Use meeting, including a proposed project at 332 St. Paul's Avenue in a historic district",
+  "context": "Full Board Meeting Vote on a project in a historic district on St. Paul's Avenue",
+  "kw": [
+   "full board meeting",
+   "historic buildings",
+   "public comment"
+  ],
+  "src": "https://www.nyc.gov/assets/statenislandcb1/downloads/calendar/December_2026_Calendar_and_Agendas.pdf",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "si1-2026-12-08-full-board-meeting-02": {
+  "item_id": "si1-2026-12-08-full-board-meeting-02",
+  "board": "SI1",
+  "cb": 501,
+  "meeting_date": "2026-12-08",
+  "time": "6:30 PM",
+  "committee": "Full Board Meeting",
+  "title": "Public session: call or email the board office in advance to speak",
+  "context": "Full Board Meeting Vote on a project in a historic district on St. Paul's Avenue",
+  "kw": [
+   "full board meeting",
+   "historic buildings",
+   "public comment"
+  ],
+  "src": "https://www.nyc.gov/assets/statenislandcb1/downloads/calendar/December_2026_Calendar_and_Agendas.pdf",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bx8-2026-12-08-regular-board-meeting-01": {
+  "item_id": "bx8-2026-12-08-regular-board-meeting-01",
+  "board": "BX8",
+  "cb": 208,
+  "meeting_date": "2026-12-08",
+  "time": "7:00 PM",
+  "committee": "Regular Board Meeting",
+  "title": "Regular Board Meeting per CB8's December calendar; also on Zoom.",
+  "context": "Regular Board Meeting Monthly board vote; public can speak",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://cbbronx.cityofnewyork.us/cb8/wp-content/uploads/sites/3/2026/11/December-2026.pdf",
+  "generic": true,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk10-2026-12-08-police-and-public-safety-01": {
+  "item_id": "bk10-2026-12-08-police-and-public-safety-01",
+  "board": "BK10",
+  "cb": 310,
+  "meeting_date": "2026-12-08",
+  "time": "7:00 PM",
+  "committee": "Police and Public Safety Committee",
+  "title": "Review of a new SLA wine, beer and cider license application: BK Seafood Market, 842 64th Street",
+  "context": "Police and Public Safety Committee Wine and beer license for a 64th St seafood market",
+  "kw": [
+   "bars & restaurants",
+   "business licenses"
+  ],
+  "src": "https://cbbrooklyn.cityofnewyork.us/cb10/event/police-and-public-safety-committee-26/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "qn4-2026-12-08-full-board-meeting-01": {
+  "item_id": "qn4-2026-12-08-full-board-meeting-01",
+  "board": "QN4",
+  "cb": 404,
+  "meeting_date": "2026-12-08",
+  "time": "7:00 PM",
+  "committee": "Full Board Meeting",
+  "title": "Regular second-Tuesday meeting, 7:00 PM (public hearings 6:30 PM), per CB4's meetings page. Location varies; call 718-760-3141 to confirm.",
+  "context": "Full Board Meeting Monthly board meeting",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://www.nyc.gov/site/queenscb4/meetings/meetings.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "qn14-2026-12-08-full-board-public-hearin-01": {
+  "item_id": "qn14-2026-12-08-full-board-public-hearin-01",
+  "board": "QN14",
+  "cb": 414,
+  "meeting_date": "2026-12-08",
+  "time": "7:00 PM",
+  "committee": "Full Board / Public Hearing Meeting",
+  "title": "Listed on CB14's calendar, starting promptly at 7:00 PM. CB14 meets at either the Knights of Columbus, 3-33 Beach 90th St, or the Bayswater Jewish Center, 23-55 Healy Ave; check the agenda for the location.",
+  "context": "Full Board / Public Hearing Meeting Monthly board meeting and public hearing",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://www.nyc.gov/site/queenscb14/calendar/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "si3-2026-12-08-general-board-meeting-01": {
+  "item_id": "si3-2026-12-08-general-board-meeting-01",
+  "board": "SI3",
+  "cb": 503,
+  "meeting_date": "2026-12-08",
+  "time": "7:00 PM",
+  "committee": "General Board Meeting",
+  "title": "CB3 met on the second Tuesday of December last year (December 9, 2025); its December 2026 calendar is not posted yet, so confirm with the board office",
+  "context": "General Board Meeting Monthly board vote: agenda not posted yet",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://www.nyc.gov/site/statenislandcb3/meetings/meetings.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "qn9-2026-12-08-public-hearing-regular-m-01": {
+  "item_id": "qn9-2026-12-08-public-hearing-regular-m-01",
+  "board": "QN9",
+  "cb": 409,
+  "meeting_date": "2026-12-08",
+  "time": "7:15 PM",
+  "committee": "Public Hearing & Regular Meeting",
+  "title": "102nd Precinct greetings",
+  "context": "Public Hearing & Regular Meeting Accessible Forest Park entrances; liquor licenses",
+  "kw": [
+   "parks",
+   "bars & restaurants",
+   "full board meeting"
+  ],
+  "src": "https://www.nyc.gov/assets/queenscb9/downloads/pdf/agendas/2026/December-2026-Agenda-.pdf",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "qn9-2026-12-08-public-hearing-regular-m-02": {
+  "item_id": "qn9-2026-12-08-public-hearing-regular-m-02",
+  "board": "QN9",
+  "cb": 409,
+  "meeting_date": "2026-12-08",
+  "time": "7:15 PM",
+  "committee": "Public Hearing & Regular Meeting",
+  "title": "Bylaw Committee: Article VI, nominations and elections of officers (vote)",
+  "context": "Public Hearing & Regular Meeting Accessible Forest Park entrances; liquor licenses",
+  "kw": [
+   "parks",
+   "bars & restaurants",
+   "full board meeting"
+  ],
+  "src": "https://www.nyc.gov/assets/queenscb9/downloads/pdf/agendas/2026/December-2026-Agenda-.pdf",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "qn9-2026-12-08-public-hearing-regular-m-03": {
+  "item_id": "qn9-2026-12-08-public-hearing-regular-m-03",
+  "board": "QN9",
+  "cb": 409,
+  "meeting_date": "2026-12-08",
+  "time": "7:15 PM",
+  "committee": "Public Hearing & Regular Meeting",
+  "title": "Parks, Recreation & Environment Committee: support for the Forest Park ADA Accessible Entrances Reconstruction Project, Q015-126M (vote)",
+  "context": "Public Hearing & Regular Meeting Accessible Forest Park entrances; liquor licenses",
+  "kw": [
+   "parks",
+   "bars & restaurants",
+   "full board meeting"
+  ],
+  "src": "https://www.nyc.gov/assets/queenscb9/downloads/pdf/agendas/2026/December-2026-Agenda-.pdf",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "qn9-2026-12-08-public-hearing-regular-m-04": {
+  "item_id": "qn9-2026-12-08-public-hearing-regular-m-04",
+  "board": "QN9",
+  "cb": 409,
+  "meeting_date": "2026-12-08",
+  "time": "7:15 PM",
+  "committee": "Public Hearing & Regular Meeting",
+  "title": "Public Safety & Consumer Affairs public hearing: wine, beer & cider license renewal for Paul Michael's Brick Oven Pizza Cafe, 85-19 126th St; class change for Richi Rich Palace, 110-17/19 Atlantic Ave",
+  "context": "Public Hearing & Regular Meeting Accessible Forest Park entrances; liquor licenses",
+  "kw": [
+   "parks",
+   "bars & restaurants",
+   "full board meeting"
+  ],
+  "src": "https://www.nyc.gov/assets/queenscb9/downloads/pdf/agendas/2026/December-2026-Agenda-.pdf",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "qn9-2026-12-08-public-hearing-regular-m-05": {
+  "item_id": "qn9-2026-12-08-public-hearing-regular-m-05",
+  "board": "QN9",
+  "cb": 409,
+  "meeting_date": "2026-12-08",
+  "time": "7:15 PM",
+  "committee": "Public Hearing & Regular Meeting",
+  "title": "Public forum",
+  "context": "Public Hearing & Regular Meeting Accessible Forest Park entrances; liquor licenses",
+  "kw": [
+   "parks",
+   "bars & restaurants",
+   "full board meeting"
+  ],
+  "src": "https://www.nyc.gov/assets/queenscb9/downloads/pdf/agendas/2026/December-2026-Agenda-.pdf",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn11-2026-12-08-second-avenue-subway-tas-01": {
+  "item_id": "mn11-2026-12-08-second-avenue-subway-tas-01",
+  "board": "MN11",
+  "cb": 111,
+  "meeting_date": "2026-12-08",
+  "time": "Time TBC",
+  "committee": "Second Avenue Subway Task Force",
+  "title": "Agenda PDF posted on the board's calendar",
+  "context": "Second Avenue Subway Task Force Second Avenue Subway extension update",
+  "kw": [
+   "transit"
+  ],
+  "src": "https://www.cb11m.org/calendar/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn11-2026-12-08-youth-education-committe-01": {
+  "item_id": "mn11-2026-12-08-youth-education-committe-01",
+  "board": "MN11",
+  "cb": 111,
+  "meeting_date": "2026-12-08",
+  "time": "Time TBC",
+  "committee": "Youth & Education Committee",
+  "title": "Agenda PDF posted on the board's calendar",
+  "context": "Youth & Education Committee Schools and youth programs",
+  "kw": [
+   "schools",
+   "youth"
+  ],
+  "src": "https://www.cb11m.org/calendar/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn1-2026-12-09-licensing-permits-commit-01": {
+  "item_id": "mn1-2026-12-09-licensing-permits-commit-01",
+  "board": "MN1",
+  "cb": 101,
+  "meeting_date": "2026-12-09",
+  "time": "6:00 PM",
+  "committee": "Licensing & Permits Committee",
+  "title": "City Vineyard noise mitigation update at 233 West Street Pier 26 – Update",
+  "context": "Licensing & Permits Committee Liquor licenses, a cannabis shop and Pier 26 noise",
+  "kw": [
+   "bars & restaurants",
+   "business licenses"
+  ],
+  "src": "https://manhattancb1.cityofnewyork.us/meetings/committee-meetings-and-agendas/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn1-2026-12-09-licensing-permits-commit-02": {
+  "item_id": "mn1-2026-12-09-licensing-permits-commit-02",
+  "board": "MN1",
+  "cb": 101,
+  "meeting_date": "2026-12-09",
+  "time": "6:00 PM",
+  "committee": "Licensing & Permits Committee",
+  "title": "Cannabis: 2 South End Avenue, application for adult-use retail dispensary for NY Green 21 LLC – Resolution",
+  "context": "Licensing & Permits Committee Liquor licenses, a cannabis shop and Pier 26 noise",
+  "kw": [
+   "bars & restaurants",
+   "business licenses"
+  ],
+  "src": "https://manhattancb1.cityofnewyork.us/meetings/committee-meetings-and-agendas/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn1-2026-12-09-licensing-permits-commit-03": {
+  "item_id": "mn1-2026-12-09-licensing-permits-commit-03",
+  "board": "MN1",
+  "cb": 101,
+  "meeting_date": "2026-12-09",
+  "time": "6:00 PM",
+  "committee": "Licensing & Permits Committee",
+  "title": "Tribeca: 375 Greenwich Street, new full liquor license – Resolution; 100 West Street, Mighty Quinn's Barbeque corporate change for beer & cider – Report",
+  "context": "Licensing & Permits Committee Liquor licenses, a cannabis shop and Pier 26 noise",
+  "kw": [
+   "bars & restaurants",
+   "business licenses"
+  ],
+  "src": "https://manhattancb1.cityofnewyork.us/meetings/committee-meetings-and-agendas/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn1-2026-12-09-licensing-permits-commit-04": {
+  "item_id": "mn1-2026-12-09-licensing-permits-commit-04",
+  "board": "MN1",
+  "cb": 101,
+  "meeting_date": "2026-12-09",
+  "time": "6:00 PM",
+  "committee": "Licensing & Permits Committee",
+  "title": "Financial District: 128 Pearl Street (Wall Street Bordeaux), 44 Water Street (Parlour) new full liquor licenses – Resolution; 54 Pearl Street (Fraunces Tavern) corporate change – Resolution",
+  "context": "Licensing & Permits Committee Liquor licenses, a cannabis shop and Pier 26 noise",
+  "kw": [
+   "bars & restaurants",
+   "business licenses"
+  ],
+  "src": "https://manhattancb1.cityofnewyork.us/meetings/committee-meetings-and-agendas/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn1-2026-12-09-licensing-permits-commit-05": {
+  "item_id": "mn1-2026-12-09-licensing-permits-commit-05",
+  "board": "MN1",
+  "cb": 101,
+  "meeting_date": "2026-12-09",
+  "time": "6:00 PM",
+  "committee": "Licensing & Permits Committee",
+  "title": "Renewal notices received in Tribeca, the Financial District, Battery Park City and the Seaport",
+  "context": "Licensing & Permits Committee Liquor licenses, a cannabis shop and Pier 26 noise",
+  "kw": [
+   "bars & restaurants",
+   "business licenses"
+  ],
+  "src": "https://manhattancb1.cityofnewyork.us/meetings/committee-meetings-and-agendas/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn1-2026-12-09-licensing-permits-commit-06": {
+  "item_id": "mn1-2026-12-09-licensing-permits-commit-06",
+  "board": "MN1",
+  "cb": 101,
+  "meeting_date": "2026-12-09",
+  "time": "6:00 PM",
+  "committee": "Licensing & Permits Committee",
+  "title": "Dining Out NYC outdoor seating: agenda to be determined",
+  "context": "Licensing & Permits Committee Liquor licenses, a cannabis shop and Pier 26 noise",
+  "kw": [
+   "bars & restaurants",
+   "business licenses"
+  ],
+  "src": "https://manhattancb1.cityofnewyork.us/meetings/committee-meetings-and-agendas/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk2-2026-12-09-executive-committee-01": {
+  "item_id": "bk2-2026-12-09-executive-committee-01",
+  "board": "BK2",
+  "cb": 302,
+  "meeting_date": "2026-12-09",
+  "time": "6:00 PM",
+  "committee": "Executive Committee",
+  "title": "Chair's report",
+  "context": "Executive Committee Board leadership updates",
+  "kw": [
+   "budget"
+  ],
+  "src": "https://drive.google.com/file/d/1NX2XZP23_10mXa9PJsZtFgR5zBml4i8n/view",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk2-2026-12-09-executive-committee-02": {
+  "item_id": "bk2-2026-12-09-executive-committee-02",
+  "board": "BK2",
+  "cb": 302,
+  "meeting_date": "2026-12-09",
+  "time": "6:00 PM",
+  "committee": "Executive Committee",
+  "title": "District office report",
+  "context": "Executive Committee Board leadership updates",
+  "kw": [
+   "budget"
+  ],
+  "src": "https://drive.google.com/file/d/1NX2XZP23_10mXa9PJsZtFgR5zBml4i8n/view",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk2-2026-12-09-executive-committee-03": {
+  "item_id": "bk2-2026-12-09-executive-committee-03",
+  "board": "BK2",
+  "cb": 302,
+  "meeting_date": "2026-12-09",
+  "time": "6:00 PM",
+  "committee": "Executive Committee",
+  "title": "Committee updates",
+  "context": "Executive Committee Board leadership updates",
+  "kw": [
+   "budget"
+  ],
+  "src": "https://drive.google.com/file/d/1NX2XZP23_10mXa9PJsZtFgR5zBml4i8n/view",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn2-2026-12-09-land-use-housing-committ-01": {
+  "item_id": "mn2-2026-12-09-land-use-housing-committ-01",
+  "board": "MN2",
+  "cb": 102,
+  "meeting_date": "2026-12-09",
+  "time": "6:30 PM",
+  "committee": "Land Use & Housing Committee",
+  "title": "156-166 Bowery – ULURP Hearing on proposed land use actions relating to the proposed development of three mixed-use buildings collectively including 322 residential units (of which 124 units will be senior affordable housing) with some lower-floor commercial units",
+  "context": "Land Use & Housing Committee Hearing on 322 homes at 156-166 Bowery",
+  "kw": [
+   "housing",
+   "new buildings",
+   "affordable housing"
+  ],
+  "src": "https://cbmanhattan.cityofnewyork.us/cb2/event/land-use-katy-bordonaro-vice-chair-11/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn2-2026-12-09-land-use-housing-committ-02": {
+  "item_id": "mn2-2026-12-09-land-use-housing-committ-02",
+  "board": "MN2",
+  "cb": 102,
+  "meeting_date": "2026-12-09",
+  "time": "6:30 PM",
+  "committee": "Land Use & Housing Committee",
+  "title": "New Business",
+  "context": "Land Use & Housing Committee Hearing on 322 homes at 156-166 Bowery",
+  "kw": [
+   "housing",
+   "new buildings",
+   "affordable housing"
+  ],
+  "src": "https://cbmanhattan.cityofnewyork.us/cb2/event/land-use-katy-bordonaro-vice-chair-11/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn3-2026-12-09-land-use-zoning-public-p-01": {
+  "item_id": "mn3-2026-12-09-land-use-zoning-public-p-01",
+  "board": "MN3",
+  "cb": 103,
+  "meeting_date": "2026-12-09",
+  "time": "6:30 PM",
+  "committee": "Land Use, Zoning, Public & Private Housing Committee",
+  "title": "62-64 Third Avenue: Certification pursuant to ZR 75-422 to transfer development rights from St Mark's Church (a landmark), with a related bulk modification for a mixed-use project of two buildings at 50-64 Third Avenue",
+  "context": "Land Use, Zoning, Public & Private Housing Committee Request to build bigger at 62-64 Third Ave",
+  "kw": [
+   "new buildings",
+   "housing"
+  ],
+  "src": "https://www.nyc.gov/site/manhattancb3/calendar/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn4-2026-12-09-clinton-hell-s-kitchen-l-01": {
+  "item_id": "mn4-2026-12-09-clinton-hell-s-kitchen-l-01",
+  "board": "MN4",
+  "cb": 104,
+  "meeting_date": "2026-12-09",
+  "time": "6:30 PM",
+  "committee": "Clinton/Hell's Kitchen Land Use Committee",
+  "title": "Hybrid meeting; agenda not posted yet",
+  "context": "Clinton/Hell's Kitchen Land Use Committee Hell's Kitchen buildings and housing: agenda not posted yet",
+  "kw": [
+   "new buildings",
+   "housing"
+  ],
+  "src": "https://cbmanhattan.cityofnewyork.us/cb4/events/2026-12-09/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn7-2026-12-09-business-consumer-issues-01": {
+  "item_id": "mn7-2026-12-09-business-consumer-issues-01",
+  "board": "MN7",
+  "cb": 107,
+  "meeting_date": "2026-12-09",
+  "time": "6:30 PM",
+  "committee": "Business & Consumer Issues Committee",
+  "title": "No agenda posted yet",
+  "context": "Business & Consumer Issues Committee Local businesses: agenda not posted yet",
+  "kw": [
+   "bars & restaurants",
+   "business licenses"
+  ],
+  "src": "https://www.mcb7.org/#/meetings",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn10-2026-12-09-parks-recreation-committ-01": {
+  "item_id": "mn10-2026-12-09-parks-recreation-committ-01",
+  "board": "MN10",
+  "cb": 110,
+  "meeting_date": "2026-12-09",
+  "time": "6:30 PM",
+  "committee": "Parks & Recreation Committee",
+  "title": "No room listed; check with the board office (212-749-3105)",
+  "context": "Parks & Recreation Committee Parks and recreation: agenda not posted yet",
+  "kw": [
+   "parks"
+  ],
+  "src": "https://cbmanhattan.cityofnewyork.us/cb10/event/parks-recreation-committee-3-3-3-2/2026-12-09/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn10-2026-12-09-parks-recreation-committ-02": {
+  "item_id": "mn10-2026-12-09-parks-recreation-committ-02",
+  "board": "MN10",
+  "cb": 110,
+  "meeting_date": "2026-12-09",
+  "time": "6:30 PM",
+  "committee": "Parks & Recreation Committee",
+  "title": "Agenda not posted yet",
+  "context": "Parks & Recreation Committee Parks and recreation: agenda not posted yet",
+  "kw": [
+   "parks"
+  ],
+  "src": "https://cbmanhattan.cityofnewyork.us/cb10/event/parks-recreation-committee-3-3-3-2/2026-12-09/",
+  "generic": true,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn12-2026-12-09-licensing-committee-01": {
+  "item_id": "mn12-2026-12-09-licensing-committee-01",
+  "board": "MN12",
+  "cb": 112,
+  "meeting_date": "2026-12-09",
+  "time": "6:30 PM",
+  "committee": "Licensing Committee",
+  "title": "Agenda on the board's calendar",
+  "context": "Licensing Committee Liquor licenses: agenda not posted yet",
+  "kw": [
+   "bars & restaurants"
+  ],
+  "src": "https://cb12m.org/en/calendar/2026-12-09-licensing",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bx6-2026-12-09-economic-development-env-01": {
+  "item_id": "bx6-2026-12-09-economic-development-env-01",
+  "board": "BX6",
+  "cb": 206,
+  "meeting_date": "2026-12-09",
+  "time": "6:30 PM",
+  "committee": "Economic Development, Environment & Parks, Sanitation, Public Safety Committees",
+  "title": "Listed on CB6's calendar.",
+  "context": "Economic Development, Environment & Parks, Sanitation, Public Safety Committees Local business, parks, trash and safety: agenda not posted yet",
+  "kw": [
+   "parks",
+   "sanitation",
+   "police"
+  ],
+  "src": "https://cbbronx.cityofnewyork.us/cb6/events/list/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk3-2026-12-09-housing-land-use-committ-01": {
+  "item_id": "bk3-2026-12-09-housing-land-use-committ-01",
+  "board": "BK3",
+  "cb": 303,
+  "meeting_date": "2026-12-09",
+  "time": "6:30 PM",
+  "committee": "Housing & Land Use Committee",
+  "title": "No agenda posted yet",
+  "context": "Housing & Land Use Committee Housing and new buildings: agenda not posted yet",
+  "kw": [
+   "housing",
+   "new buildings"
+  ],
+  "src": "https://www.nyc.gov/site/brooklyncb3/calendar/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk6-2026-12-09-full-board-meeting-01": {
+  "item_id": "bk6-2026-12-09-full-board-meeting-01",
+  "board": "BK6",
+  "cb": 306,
+  "meeting_date": "2026-12-09",
+  "time": "6:30 PM",
+  "committee": "Full Board Meeting",
+  "title": "Minutes, chair and district manager reports, committee reports and votes",
+  "context": "Full Board Meeting Committee reports and board votes",
+  "kw": [
+   "full board meeting"
+  ],
+  "src": "https://brooklyncb6.cityofnewyork.us/event/cb6-full-board-meeting-3-14/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk8-2026-12-09-cannabis-committee-01": {
+  "item_id": "bk8-2026-12-09-cannabis-committee-01",
+  "board": "BK8",
+  "cb": 308,
+  "meeting_date": "2026-12-09",
+  "time": "6:30 PM",
+  "committee": "Cannabis Committee",
+  "title": "Renewal application: OC Dispensary, 769 Franklin Ave",
+  "context": "Cannabis Committee License renewal for a Franklin Ave dispensary",
+  "kw": [
+   "business licenses"
+  ],
+  "src": "https://www.brooklyncb8.org/meetings/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk16-2026-12-09-community-resident-plann-01": {
+  "item_id": "bk16-2026-12-09-community-resident-plann-01",
+  "board": "BK16",
+  "cb": 316,
+  "meeting_date": "2026-12-09",
+  "time": "6:30 PM",
+  "committee": "Community Resident Planning Work Group",
+  "title": "Online via Webex",
+  "context": "Community Resident Planning Work Group Resident planning: agenda not posted yet",
+  "kw": [
+   "neighborhood plans"
+  ],
+  "src": "https://www.nyc.gov/site/brooklyncb16/about/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn6-2026-12-09-full-board-meeting-01": {
+  "item_id": "mn6-2026-12-09-full-board-meeting-01",
+  "board": "MN6",
+  "cb": 106,
+  "meeting_date": "2026-12-09",
+  "time": "7:00 PM",
+  "committee": "Full Board Meeting",
+  "title": "Monthly full board meeting",
+  "context": "Full Board Meeting Monthly board vote; public can speak",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://cbsix.org/meetings-calendar/",
+  "generic": true,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bx11-2026-12-09-parks-sanitation-the-env-01": {
+  "item_id": "bx11-2026-12-09-parks-sanitation-the-env-01",
+  "board": "BX11",
+  "cb": 211,
+  "meeting_date": "2026-12-09",
+  "time": "7:00 PM",
+  "committee": "Parks, Sanitation & the Environment Committee",
+  "title": "Listed on CB11's December calendar.",
+  "context": "Parks, Sanitation & the Environment Committee Parks, trash and environment: agenda not posted yet",
+  "kw": [
+   "parks",
+   "sanitation"
+  ],
+  "src": "https://www.nyc.gov/assets/bronxcb11/downloads/pdf/calendar/2026-12.pdf",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "qn12-2026-12-09-general-board-meeting-01": {
+  "item_id": "qn12-2026-12-09-general-board-meeting-01",
+  "board": "QN12",
+  "cb": 412,
+  "meeting_date": "2026-12-09",
+  "time": "7:00 PM",
+  "committee": "General Board Meeting",
+  "title": "CB12 meets the third Wednesday of each month, except December, when it meets the second Wednesday, at 7:00 PM here, per the board's homepage.",
+  "context": "General Board Meeting Monthly board meeting",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://www.nyc.gov/site/queenscb12/index.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk17-2026-12-09-youth-education-committe-01": {
+  "item_id": "bk17-2026-12-09-youth-education-committe-01",
+  "board": "BK17",
+  "cb": 317,
+  "meeting_date": "2026-12-09",
+  "time": "7:30 PM",
+  "committee": "Youth & Education Committee",
+  "title": "Agenda on the event page",
+  "context": "Youth & Education Committee Schools and youth programs",
+  "kw": [
+   "schools",
+   "youth"
+  ],
+  "src": "https://cbbrooklyn.cityofnewyork.us/cb17/event/youth-education-committee-meeting-6-2/2026-12-09/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "qn3-2026-12-09-business-economic-develo-01": {
+  "item_id": "qn3-2026-12-09-business-economic-develo-01",
+  "board": "QN3",
+  "cb": 403,
+  "meeting_date": "2026-12-09",
+  "time": "7:30 PM",
+  "committee": "Business & Economic Development Committee",
+  "title": "Virtual meeting listed on CB3's site; agenda to be posted.",
+  "context": "Business & Economic Development Committee Local business: agenda not posted yet",
+  "kw": [
+   "jobs",
+   "business licenses"
+  ],
+  "src": "https://queenscb3.cityofnewyork.us/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "qn5-2026-12-09-board-meeting-01": {
+  "item_id": "qn5-2026-12-09-board-meeting-01",
+  "board": "QN5",
+  "cb": 405,
+  "meeting_date": "2026-12-09",
+  "time": "7:30 PM",
+  "committee": "Board Meeting",
+  "title": "Board meeting on Wednesday, December 9, 7:30 PM, per CB5's homepage, with a YouTube livestream. The notice did not list a venue; CB5 usually meets at Christ the King High School.",
+  "context": "Board Meeting Monthly board vote; public can speak",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://www1.nyc.gov/assets/queenscb5/downloads/pdf/agendas/BoardMeetingNoticeDec9-2026REV.pdf",
+  "generic": true,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "qn8-2026-12-09-public-hearing-board-mee-01": {
+  "item_id": "qn8-2026-12-09-public-hearing-board-mee-01",
+  "board": "QN8",
+  "cb": 408,
+  "meeting_date": "2026-12-09",
+  "time": "7:30 PM",
+  "committee": "Public Hearing & Board Meeting",
+  "title": "Regular second-Wednesday meeting, 7:30 PM, per the city's Queens board directory (may shift for holidays). November's meeting was held here.",
+  "context": "Public Hearing & Board Meeting Monthly board meeting",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://www.nyc.gov/site/communityboards/about/queens-boards.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn11-2026-12-09-housing-land-use-committ-01": {
+  "item_id": "mn11-2026-12-09-housing-land-use-committ-01",
+  "board": "MN11",
+  "cb": 111,
+  "meeting_date": "2026-12-09",
+  "time": "Time TBC",
+  "committee": "Housing & Land Use Committee",
+  "title": "Agenda PDF posted on the board's calendar",
+  "context": "Housing & Land Use Committee Housing and new buildings",
+  "kw": [
+   "housing",
+   "new buildings"
+  ],
+  "src": "https://www.cb11m.org/calendar/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn7-2026-12-10-senior-task-force-01": {
+  "item_id": "mn7-2026-12-10-senior-task-force-01",
+  "board": "MN7",
+  "cb": 107,
+  "meeting_date": "2026-12-10",
+  "time": "10:00 AM",
+  "committee": "Senior Task Force",
+  "title": "No agenda posted yet",
+  "context": "Senior Task Force Seniors: agenda not posted yet",
+  "kw": [
+   "seniors"
+  ],
+  "src": "https://www.mcb7.org/#/meetings",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn1-2026-12-10-landmarks-preservation-c-01": {
+  "item_id": "mn1-2026-12-10-landmarks-preservation-c-01",
+  "board": "MN1",
+  "cb": 101,
+  "meeting_date": "2026-12-10",
+  "time": "6:00 PM",
+  "committee": "Landmarks & Preservation Committee",
+  "title": "Docket number TBD – 1 Barry Road, Governors Island – Admiral's House adaptive reuse, including building accessibility and mechanical improvements – Resolution",
+  "context": "Landmarks & Preservation Committee Reuse of Admiral's House on Governors Island",
+  "kw": [
+   "historic buildings"
+  ],
+  "src": "https://manhattancb1.cityofnewyork.us/meetings/committee-meetings-and-agendas/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn5-2026-12-10-monthly-board-meeting-01": {
+  "item_id": "mn5-2026-12-10-monthly-board-meeting-01",
+  "board": "MN5",
+  "cb": 105,
+  "meeting_date": "2026-12-10",
+  "time": "6:00 PM",
+  "committee": "Monthly Board Meeting",
+  "title": "Second-Thursday slot per the city's community board directory",
+  "context": "Monthly Board Meeting Monthly board meeting",
+  "kw": [
+   "full board meeting"
+  ],
+  "src": "https://www.nyc.gov/site/communityboards/about/manhattan-boards.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk2-2026-12-10-parks-recreation-committ-01": {
+  "item_id": "bk2-2026-12-10-parks-recreation-committ-01",
+  "board": "BK2",
+  "cb": 302,
+  "meeting_date": "2026-12-10",
+  "time": "6:00 PM",
+  "committee": "Parks & Recreation Committee",
+  "title": "Fort Greene Park Conservancy presentation (Rosamond Fletcher): long-term plans to sustain Fort Greene Park and support other open space planning, for the Conservancy's 25th anniversary (informational, no board action)",
+  "context": "Parks & Recreation Committee Fort Greene Park's long-term plans",
+  "kw": [
+   "parks",
+   "public space"
+  ],
+  "src": "https://drive.google.com/file/d/1KF6-SMFHIrLUHnH1MBAaxCTcYEv6Nlit/view",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk8-2026-12-10-general-board-meeting-01": {
+  "item_id": "bk8-2026-12-10-general-board-meeting-01",
+  "board": "BK8",
+  "cb": 308,
+  "meeting_date": "2026-12-10",
+  "time": "6:00 PM",
+  "committee": "General Board Meeting",
+  "title": "Monthly general board meeting",
+  "context": "General Board Meeting Monthly board vote; public can speak",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://www.brooklyncb8.org/meetings/",
+  "generic": true,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn3-2026-12-10-parks-recreation-waterfr-01": {
+  "item_id": "mn3-2026-12-10-parks-recreation-waterfr-01",
+  "board": "MN3",
+  "cb": 103,
+  "meeting_date": "2026-12-10",
+  "time": "6:30 PM",
+  "committee": "Parks, Recreation, Waterfront & Resiliency Committee",
+  "title": "Joint with CB6: Parks: East Side Greenway 14th Street Connector Update",
+  "context": "Parks, Recreation, Waterfront & Resiliency Committee Parks, greenway and flood protection updates",
+  "kw": [
+   "parks",
+   "waterfront"
+  ],
+  "src": "https://www.nyc.gov/site/manhattancb3/calendar/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn3-2026-12-10-parks-recreation-waterfr-02": {
+  "item_id": "mn3-2026-12-10-parks-recreation-waterfr-02",
+  "board": "MN3",
+  "cb": 103,
+  "meeting_date": "2026-12-10",
+  "time": "6:30 PM",
+  "committee": "Parks, Recreation, Waterfront & Resiliency Committee",
+  "title": "Joint with CB6: ESCR Greening Task Force: Green Infrastructure Updates",
+  "context": "Parks, Recreation, Waterfront & Resiliency Committee Parks, greenway and flood protection updates",
+  "kw": [
+   "parks",
+   "waterfront"
+  ],
+  "src": "https://www.nyc.gov/site/manhattancb3/calendar/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn3-2026-12-10-parks-recreation-waterfr-03": {
+  "item_id": "mn3-2026-12-10-parks-recreation-waterfr-03",
+  "board": "MN3",
+  "cb": 103,
+  "meeting_date": "2026-12-10",
+  "time": "6:30 PM",
+  "committee": "Parks, Recreation, Waterfront & Resiliency Committee",
+  "title": "Parks Manager Update",
+  "context": "Parks, Recreation, Waterfront & Resiliency Committee Parks, greenway and flood protection updates",
+  "kw": [
+   "parks",
+   "waterfront"
+  ],
+  "src": "https://www.nyc.gov/site/manhattancb3/calendar/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn3-2026-12-10-parks-recreation-waterfr-04": {
+  "item_id": "mn3-2026-12-10-parks-recreation-waterfr-04",
+  "board": "MN3",
+  "cb": 103,
+  "meeting_date": "2026-12-10",
+  "time": "6:30 PM",
+  "committee": "Parks, Recreation, Waterfront & Resiliency Committee",
+  "title": "More Gardens! Children's Magical Garden: Updates and announcements on neighborhood programs",
+  "context": "Parks, Recreation, Waterfront & Resiliency Committee Parks, greenway and flood protection updates",
+  "kw": [
+   "parks",
+   "waterfront"
+  ],
+  "src": "https://www.nyc.gov/site/manhattancb3/calendar/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn3-2026-12-10-parks-recreation-waterfr-05": {
+  "item_id": "mn3-2026-12-10-parks-recreation-waterfr-05",
+  "board": "MN3",
+  "cb": 103,
+  "meeting_date": "2026-12-10",
+  "time": "6:30 PM",
+  "committee": "Parks, Recreation, Waterfront & Resiliency Committee",
+  "title": "DDC: ESCR / BMCR Updates",
+  "context": "Parks, Recreation, Waterfront & Resiliency Committee Parks, greenway and flood protection updates",
+  "kw": [
+   "parks",
+   "waterfront"
+  ],
+  "src": "https://www.nyc.gov/site/manhattancb3/calendar/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn4-2026-12-10-waterfront-parks-environ-01": {
+  "item_id": "mn4-2026-12-10-waterfront-parks-environ-01",
+  "board": "MN4",
+  "cb": 104,
+  "meeting_date": "2026-12-10",
+  "time": "6:30 PM",
+  "committee": "Waterfront, Parks & Environment Committee",
+  "title": "Hybrid meeting; agenda not posted yet",
+  "context": "Waterfront, Parks & Environment Committee Waterfront, parks and environment: agenda not posted yet",
+  "kw": [
+   "parks",
+   "waterfront"
+  ],
+  "src": "https://cbmanhattan.cityofnewyork.us/cb4/events/2026-12-10/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn6-2026-12-10-health-education-environ-01": {
+  "item_id": "mn6-2026-12-10-health-education-environ-01",
+  "board": "MN6",
+  "cb": 106,
+  "meeting_date": "2026-12-10",
+  "time": "6:30 PM",
+  "committee": "Health, Education & Environment Committee",
+  "title": "Presentation on the planned opening of Mountainside Treatment Center at 32 East 39th Street",
+  "context": "Health, Education & Environment Committee Treatment center opening and Kips Bay theater closing",
+  "kw": [
+   "social services"
+  ],
+  "src": "https://cbsix.org/meetings-calendar/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn6-2026-12-10-health-education-environ-02": {
+  "item_id": "mn6-2026-12-10-health-education-environ-02",
+  "board": "MN6",
+  "cb": 106,
+  "meeting_date": "2026-12-10",
+  "time": "6:30 PM",
+  "committee": "Health, Education & Environment Committee",
+  "title": "Continued discussion of the upcoming closure of AMC Kips Bay 15 at 570 Second Avenue",
+  "context": "Health, Education & Environment Committee Treatment center opening and Kips Bay theater closing",
+  "kw": [
+   "social services"
+  ],
+  "src": "https://cbsix.org/meetings-calendar/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn6-2026-12-10-health-education-environ-03": {
+  "item_id": "mn6-2026-12-10-health-education-environ-03",
+  "board": "MN6",
+  "cb": 106,
+  "meeting_date": "2026-12-10",
+  "time": "6:30 PM",
+  "committee": "Health, Education & Environment Committee",
+  "title": "Committee to-do list and 2027 agenda topics",
+  "context": "Health, Education & Environment Committee Treatment center opening and Kips Bay theater closing",
+  "kw": [
+   "social services"
+  ],
+  "src": "https://cbsix.org/meetings-calendar/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn7-2026-12-10-preservation-committee-01": {
+  "item_id": "mn7-2026-12-10-preservation-committee-01",
+  "board": "MN7",
+  "cb": 107,
+  "meeting_date": "2026-12-10",
+  "time": "6:30 PM",
+  "committee": "Preservation Committee",
+  "title": "2626 Broadway",
+  "context": "Preservation Committee Changes to historic buildings on Broadway, W 78th and W 71st",
+  "kw": [
+   "historic buildings"
+  ],
+  "src": "https://docs.google.com/document/d/1etoS315bK_W3UKgGoW5-aS3GSkbC34ywK6NFDNld6-U/edit",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn7-2026-12-10-preservation-committee-02": {
+  "item_id": "mn7-2026-12-10-preservation-committee-02",
+  "board": "MN7",
+  "cb": 107,
+  "meeting_date": "2026-12-10",
+  "time": "6:30 PM",
+  "committee": "Preservation Committee",
+  "title": "321 West 78th Street",
+  "context": "Preservation Committee Changes to historic buildings on Broadway, W 78th and W 71st",
+  "kw": [
+   "historic buildings"
+  ],
+  "src": "https://docs.google.com/document/d/1etoS315bK_W3UKgGoW5-aS3GSkbC34ywK6NFDNld6-U/edit",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn7-2026-12-10-preservation-committee-03": {
+  "item_id": "mn7-2026-12-10-preservation-committee-03",
+  "board": "MN7",
+  "cb": 107,
+  "meeting_date": "2026-12-10",
+  "time": "6:30 PM",
+  "committee": "Preservation Committee",
+  "title": "160 West 71 Street",
+  "context": "Preservation Committee Changes to historic buildings on Broadway, W 78th and W 71st",
+  "kw": [
+   "historic buildings"
+  ],
+  "src": "https://docs.google.com/document/d/1etoS315bK_W3UKgGoW5-aS3GSkbC34ywK6NFDNld6-U/edit",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn7-2026-12-10-preservation-committee-04": {
+  "item_id": "mn7-2026-12-10-preservation-committee-04",
+  "board": "MN7",
+  "cb": 107,
+  "meeting_date": "2026-12-10",
+  "time": "6:30 PM",
+  "committee": "Preservation Committee",
+  "title": "Discussion of CB7 items at the 12/1 LPC meeting",
+  "context": "Preservation Committee Changes to historic buildings on Broadway, W 78th and W 71st",
+  "kw": [
+   "historic buildings"
+  ],
+  "src": "https://docs.google.com/document/d/1etoS315bK_W3UKgGoW5-aS3GSkbC34ywK6NFDNld6-U/edit",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn9-2026-12-10-executive-committee-01": {
+  "item_id": "mn9-2026-12-10-executive-committee-01",
+  "board": "MN9",
+  "cb": 109,
+  "meeting_date": "2026-12-10",
+  "time": "6:30 PM",
+  "committee": "Executive Committee",
+  "title": "No agenda posted yet",
+  "context": "Executive Committee Board leadership planning: agenda not posted yet",
+  "kw": [
+   "budget"
+  ],
+  "src": "https://www.cb9m.org/cal_events",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn10-2026-12-10-economic-development-tec-01": {
+  "item_id": "mn10-2026-12-10-economic-development-tec-01",
+  "board": "MN10",
+  "cb": 110,
+  "meeting_date": "2026-12-10",
+  "time": "6:30 PM",
+  "committee": "Economic Development, Technologies and Communications Committee",
+  "title": "Location from the board's event listing",
+  "context": "Economic Development, Technologies and Communications Committee Local business and jobs: agenda not posted yet",
+  "kw": [
+   "jobs"
+  ],
+  "src": "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-economic-development-technologies-and-communications-14-9/2026-12-10/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn10-2026-12-10-economic-development-tec-02": {
+  "item_id": "mn10-2026-12-10-economic-development-tec-02",
+  "board": "MN10",
+  "cb": 110,
+  "meeting_date": "2026-12-10",
+  "time": "6:30 PM",
+  "committee": "Economic Development, Technologies and Communications Committee",
+  "title": "Agenda not posted yet",
+  "context": "Economic Development, Technologies and Communications Committee Local business and jobs: agenda not posted yet",
+  "kw": [
+   "jobs"
+  ],
+  "src": "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-economic-development-technologies-and-communications-14-9/2026-12-10/",
+  "generic": true,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn12-2026-12-10-youth-education-committe-01": {
+  "item_id": "mn12-2026-12-10-youth-education-committe-01",
+  "board": "MN12",
+  "cb": 112,
+  "meeting_date": "2026-12-10",
+  "time": "6:30 PM",
+  "committee": "Youth & Education Committee",
+  "title": "Elected Officials' Updates",
+  "context": "Youth & Education Committee Teen advisory board, school construction and a new school",
+  "kw": [
+   "schools",
+   "youth"
+  ],
+  "src": "https://cb12m.org/en/calendar/2026-12-10-youth",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn12-2026-12-10-youth-education-committe-02": {
+  "item_id": "mn12-2026-12-10-youth-education-committe-02",
+  "board": "MN12",
+  "cb": 112,
+  "meeting_date": "2026-12-10",
+  "time": "6:30 PM",
+  "committee": "Youth & Education Committee",
+  "title": "Uptown Youth Collective Teen Advisory Board presentation",
+  "context": "Youth & Education Committee Teen advisory board, school construction and a new school",
+  "kw": [
+   "schools",
+   "youth"
+  ],
+  "src": "https://cb12m.org/en/calendar/2026-12-10-youth",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn12-2026-12-10-youth-education-committe-03": {
+  "item_id": "mn12-2026-12-10-youth-education-committe-03",
+  "board": "MN12",
+  "cb": 112,
+  "meeting_date": "2026-12-10",
+  "time": "6:30 PM",
+  "committee": "Youth & Education Committee",
+  "title": "Manhattan Superintendent; High School Superintendent Gary Biedleman",
+  "context": "Youth & Education Committee Teen advisory board, school construction and a new school",
+  "kw": [
+   "schools",
+   "youth"
+  ],
+  "src": "https://cb12m.org/en/calendar/2026-12-10-youth",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn12-2026-12-10-youth-education-committe-04": {
+  "item_id": "mn12-2026-12-10-youth-education-committe-04",
+  "board": "MN12",
+  "cb": 112,
+  "meeting_date": "2026-12-10",
+  "time": "6:30 PM",
+  "committee": "Youth & Education Committee",
+  "title": "Old Business: Construction at PS/IS 187: public meeting",
+  "context": "Youth & Education Committee Teen advisory board, school construction and a new school",
+  "kw": [
+   "schools",
+   "youth"
+  ],
+  "src": "https://cb12m.org/en/calendar/2026-12-10-youth",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn12-2026-12-10-youth-education-committe-05": {
+  "item_id": "mn12-2026-12-10-youth-education-committe-05",
+  "board": "MN12",
+  "cb": 112,
+  "meeting_date": "2026-12-10",
+  "time": "6:30 PM",
+  "committee": "Youth & Education Committee",
+  "title": "Old Business: Resolution in support of a stand-alone school in D6",
+  "context": "Youth & Education Committee Teen advisory board, school construction and a new school",
+  "kw": [
+   "schools",
+   "youth"
+  ],
+  "src": "https://cb12m.org/en/calendar/2026-12-10-youth",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bx5-2026-12-10-budget-and-capital-plann-01": {
+  "item_id": "bx5-2026-12-10-budget-and-capital-plann-01",
+  "board": "BX5",
+  "cb": 205,
+  "meeting_date": "2026-12-10",
+  "time": "6:30 PM",
+  "committee": "Budget and Capital Planning Committee",
+  "title": "Listed on CB5's homepage; agenda not posted.",
+  "context": "Budget and Capital Planning Committee District budget priorities: agenda not posted yet",
+  "kw": [
+   "budget"
+  ],
+  "src": "https://www.nyc.gov/site/bronxcb5/index.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bx6-2026-12-10-transportation-health-co-01": {
+  "item_id": "bx6-2026-12-10-transportation-health-co-01",
+  "board": "BX6",
+  "cb": 206,
+  "meeting_date": "2026-12-10",
+  "time": "6:30 PM",
+  "committee": "Transportation & Health Committees",
+  "title": "Listed on CB6's calendar.",
+  "context": "Transportation & Health Committees Streets, transit and health: agenda not posted yet",
+  "kw": [
+   "streets",
+   "transit"
+  ],
+  "src": "https://cbbronx.cityofnewyork.us/cb6/events/list/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk3-2026-12-10-education-youth-services-01": {
+  "item_id": "bk3-2026-12-10-education-youth-services-01",
+  "board": "BK3",
+  "cb": 303,
+  "meeting_date": "2026-12-10",
+  "time": "6:30 PM",
+  "committee": "Education & Youth Services Committee",
+  "title": "No agenda posted yet",
+  "context": "Education & Youth Services Committee Schools and youth: agenda not posted yet",
+  "kw": [
+   "schools",
+   "youth"
+  ],
+  "src": "https://www.nyc.gov/site/brooklyncb3/calendar/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk7-2026-12-10-education-youth-committe-01": {
+  "item_id": "bk7-2026-12-10-education-youth-committe-01",
+  "board": "BK7",
+  "cb": 307,
+  "meeting_date": "2026-12-10",
+  "time": "6:30 PM",
+  "committee": "Education & Youth Committee",
+  "title": "No agenda posted yet",
+  "context": "Education & Youth Committee Schools and youth: agenda not posted yet",
+  "kw": [
+   "schools",
+   "youth"
+  ],
+  "src": "https://cbbrooklyn.cityofnewyork.us/cb7/event/cb7-education-and-youth-committee-meeting-december-10/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk16-2026-12-10-city-services-planning-w-01": {
+  "item_id": "bk16-2026-12-10-city-services-planning-w-01",
+  "board": "BK16",
+  "cb": 316,
+  "meeting_date": "2026-12-10",
+  "time": "6:30 PM",
+  "committee": "City Services Planning Work Group",
+  "title": "Online via Webex",
+  "context": "City Services Planning Work Group City services planning: agenda not posted yet",
+  "kw": [
+   "neighborhood plans"
+  ],
+  "src": "https://www.nyc.gov/site/brooklyncb16/about/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "qn1-2026-12-10-consumer-affairs-committ-01": {
+  "item_id": "qn1-2026-12-10-consumer-affairs-committ-01",
+  "board": "QN1",
+  "cb": 401,
+  "meeting_date": "2026-12-10",
+  "time": "6:30 PM",
+  "committee": "Consumer Affairs Committee",
+  "title": "Listed on CB1's calendar; agenda to be posted.",
+  "context": "Consumer Affairs Committee Liquor licenses and local business: agenda not posted yet",
+  "kw": [
+   "bars & restaurants",
+   "business licenses"
+  ],
+  "src": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bx8-2026-12-10-parks-recreation-committ-01": {
+  "item_id": "bx8-2026-12-10-parks-recreation-committ-01",
+  "board": "BX8",
+  "cb": 208,
+  "meeting_date": "2026-12-10",
+  "time": "7:00 PM",
+  "committee": "Parks & Recreation Committee",
+  "title": "Listed on CB8's December calendar.",
+  "context": "Parks & Recreation Committee Parks and recreation: agenda not posted yet",
+  "kw": [
+   "parks",
+   "public space"
+  ],
+  "src": "https://cbbronx.cityofnewyork.us/cb8/wp-content/uploads/sites/3/2026/11/December-2026.pdf",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bx11-2026-12-10-housing-land-use-committ-01": {
+  "item_id": "bx11-2026-12-10-housing-land-use-committ-01",
+  "board": "BX11",
+  "cb": 211,
+  "meeting_date": "2026-12-10",
+  "time": "7:00 PM",
+  "committee": "Housing & Land Use Committee",
+  "title": "Listed on CB11's December calendar.",
+  "context": "Housing & Land Use Committee Housing and new buildings: agenda not posted yet",
+  "kw": [
+   "housing",
+   "new buildings"
+  ],
+  "src": "https://www.nyc.gov/assets/bronxcb11/downloads/pdf/calendar/2026-12.pdf",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk10-2026-12-10-older-adult-issues-housi-01": {
+  "item_id": "bk10-2026-12-10-older-adult-issues-housi-01",
+  "board": "BK10",
+  "cb": 310,
+  "meeting_date": "2026-12-10",
+  "time": "7:00 PM",
+  "committee": "Older Adult Issues, Housing, Health and Welfare Committee",
+  "title": "Department of Health presentation of the CD10 Community Health Profiles, focused on hearing health and older adults",
+  "context": "Older Adult Issues, Housing, Health and Welfare Committee Health of older residents in Bay Ridge and Dyker Heights",
+  "kw": [
+   "seniors"
+  ],
+  "src": "https://cbbrooklyn.cityofnewyork.us/cb10/event/older-adult-issues-housing-health-and-welfare-committee-9/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk11-2026-12-10-general-meeting-public-h-01": {
+  "item_id": "bk11-2026-12-10-general-meeting-public-h-01",
+  "board": "BK11",
+  "cb": 311,
+  "meeting_date": "2026-12-10",
+  "time": "7:00 PM",
+  "committee": "General Meeting & Public Hearing",
+  "title": "Public hearing: 1900 Acquisition LLC zoning map amendment at 1900 Shore Pkwy (Block 6943, part of lots 163, 242, 427), extending the M1-1 district about 26 feet into land now zoned R4 and C3",
+  "context": "General Meeting & Public Hearing Public hearing on industrial use at 1900 Shore Pkwy",
+  "kw": [
+   "new buildings",
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://www.brooklyncb11.org/event/general-meeting-and-public-hearing-2/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk11-2026-12-10-general-meeting-public-h-02": {
+  "item_id": "bk11-2026-12-10-general-meeting-public-h-02",
+  "board": "BK11",
+  "cb": 311,
+  "meeting_date": "2026-12-10",
+  "time": "7:00 PM",
+  "committee": "General Meeting & Public Hearing",
+  "title": "Livestream on YouTube",
+  "context": "General Meeting & Public Hearing Public hearing on industrial use at 1900 Shore Pkwy",
+  "kw": [
+   "new buildings",
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://www.brooklyncb11.org/event/general-meeting-and-public-hearing-2/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn11-2026-12-10-economic-development-cul-01": {
+  "item_id": "mn11-2026-12-10-economic-development-cul-01",
+  "board": "MN11",
+  "cb": 111,
+  "meeting_date": "2026-12-10",
+  "time": "Time TBC",
+  "committee": "Economic Development & Culture Committee",
+  "title": "No agenda posted yet",
+  "context": "Economic Development & Culture Committee Local business and culture: agenda not posted yet",
+  "kw": [
+   "jobs"
+  ],
+  "src": "https://www.cb11m.org/calendar/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk16-2026-12-11-senior-citizen-affairs-c-01": {
+  "item_id": "bk16-2026-12-11-senior-citizen-affairs-c-01",
+  "board": "BK16",
+  "cb": 316,
+  "meeting_date": "2026-12-11",
+  "time": "11:00 AM",
+  "committee": "Senior Citizen Affairs Committee",
+  "title": "Topic: sexually transmitted diseases",
+  "context": "Senior Citizen Affairs Committee Health talk for older residents",
+  "kw": [
+   "seniors"
+  ],
+  "src": "https://www.nyc.gov/site/brooklyncb16/about/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn1-2026-12-14-land-use-zoning-economic-01": {
+  "item_id": "mn1-2026-12-14-land-use-zoning-economic-01",
+  "board": "MN1",
+  "cb": 101,
+  "meeting_date": "2026-12-14",
+  "time": "6:00 PM",
+  "committee": "Land Use, Zoning & Economic Development Committee",
+  "title": "250 Water Street Updated Design – Presentation and Discussion",
+  "context": "Land Use, Zoning & Economic Development Committee 250 Water St design and 77 Water St",
+  "kw": [
+   "new buildings"
+  ],
+  "src": "https://manhattancb1.cityofnewyork.us/meetings/committee-meetings-and-agendas/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn1-2026-12-14-land-use-zoning-economic-02": {
+  "item_id": "mn1-2026-12-14-land-use-zoning-economic-02",
+  "board": "MN1",
+  "cb": 101,
+  "meeting_date": "2026-12-14",
+  "time": "6:00 PM",
+  "committee": "Land Use, Zoning & Economic Development Committee",
+  "title": "77 Water Street a.k.a. 1 Gouverneur Lane – Resolution",
+  "context": "Land Use, Zoning & Economic Development Committee 250 Water St design and 77 Water St",
+  "kw": [
+   "new buildings"
+  ],
+  "src": "https://manhattancb1.cityofnewyork.us/meetings/committee-meetings-and-agendas/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk5-2026-12-14-public-safety-quality-of-01": {
+  "item_id": "bk5-2026-12-14-public-safety-quality-of-01",
+  "board": "BK5",
+  "cb": 305,
+  "meeting_date": "2026-12-14",
+  "time": "6:00 PM",
+  "committee": "Public Safety & Quality of Life Committee",
+  "title": "Regular second-Monday meeting per CB5's committee schedule",
+  "context": "Public Safety & Quality of Life Committee Police and safety: agenda not posted yet",
+  "kw": [
+   "safety",
+   "bars & restaurants"
+  ],
+  "src": "https://www.nyc.gov/site/brooklyncb5/meetings/meetings.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn3-2026-12-14-executive-committee-01": {
+  "item_id": "mn3-2026-12-14-executive-committee-01",
+  "board": "MN3",
+  "cb": 103,
+  "meeting_date": "2026-12-14",
+  "time": "6:30 PM",
+  "committee": "Executive Committee",
+  "title": "No items listed",
+  "context": "Executive Committee Board leadership business",
+  "kw": [
+   "budget"
+  ],
+  "src": "https://www.nyc.gov/site/manhattancb3/calendar/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn4-2026-12-14-arts-culture-education-s-01": {
+  "item_id": "mn4-2026-12-14-arts-culture-education-s-01",
+  "board": "MN4",
+  "cb": 104,
+  "meeting_date": "2026-12-14",
+  "time": "6:30 PM",
+  "committee": "Arts, Culture, Education & Schools Committee",
+  "title": "Hybrid meeting; agenda not posted yet",
+  "context": "Arts, Culture, Education & Schools Committee Arts, culture and schools: agenda not posted yet",
+  "kw": [
+   "schools"
+  ],
+  "src": "https://cbmanhattan.cityofnewyork.us/cb4/events/2026-12-14/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn6-2026-12-14-budget-governmental-affa-01": {
+  "item_id": "mn6-2026-12-14-budget-governmental-affa-01",
+  "board": "MN6",
+  "cb": 106,
+  "meeting_date": "2026-12-14",
+  "time": "6:30 PM",
+  "committee": "Budget & Governmental Affairs Committee",
+  "title": "Agenda TBD",
+  "context": "Budget & Governmental Affairs Committee Budget and government: agenda not posted yet",
+  "kw": [
+   "budget"
+  ],
+  "src": "https://cbsix.org/meetings-calendar/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn8-2026-12-14-landmarks-committee-01": {
+  "item_id": "mn8-2026-12-14-landmarks-committee-01",
+  "board": "MN8",
+  "cb": 108,
+  "meeting_date": "2026-12-14",
+  "time": "6:30 PM",
+  "committee": "Landmarks Committee",
+  "title": "No agenda posted yet",
+  "context": "Landmarks Committee Historic buildings: agenda not posted yet",
+  "kw": [
+   "historic buildings"
+  ],
+  "src": "https://cb8m.com/meetings/E150",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn9-2026-12-14-uniformed-services-trans-01": {
+  "item_id": "mn9-2026-12-14-uniformed-services-trans-01",
+  "board": "MN9",
+  "cb": 109,
+  "meeting_date": "2026-12-14",
+  "time": "6:30 PM",
+  "committee": "Uniformed Services & Transportation Committee",
+  "title": "No agenda posted yet",
+  "context": "Uniformed Services & Transportation Committee Police, fire and streets: agenda not posted yet",
+  "kw": [
+   "police",
+   "safety",
+   "streets"
+  ],
+  "src": "https://www.cb9m.org/cal_events",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn10-2026-12-14-arts-and-culture-committ-01": {
+  "item_id": "mn10-2026-12-14-arts-and-culture-committ-01",
+  "board": "MN10",
+  "cb": 110,
+  "meeting_date": "2026-12-14",
+  "time": "6:30 PM",
+  "committee": "Arts and Culture Committee",
+  "title": "No room listed; check with the board office (212-749-3105)",
+  "context": "Arts and Culture Committee Arts and culture: agenda not posted yet",
+  "kw": [
+   "public space"
+  ],
+  "src": "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-arts-and-culture-14-2-6-2-3/2026-12-14/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn10-2026-12-14-arts-and-culture-committ-02": {
+  "item_id": "mn10-2026-12-14-arts-and-culture-committ-02",
+  "board": "MN10",
+  "cb": 110,
+  "meeting_date": "2026-12-14",
+  "time": "6:30 PM",
+  "committee": "Arts and Culture Committee",
+  "title": "Agenda not posted yet",
+  "context": "Arts and Culture Committee Arts and culture: agenda not posted yet",
+  "kw": [
+   "public space"
+  ],
+  "src": "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-arts-and-culture-14-2-6-2-3/2026-12-14/",
+  "generic": true,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk3-2026-12-14-landmarks-preservation-c-01": {
+  "item_id": "bk3-2026-12-14-landmarks-preservation-c-01",
+  "board": "BK3",
+  "cb": 303,
+  "meeting_date": "2026-12-14",
+  "time": "6:30 PM",
+  "committee": "Landmarks & Preservation Committee",
+  "title": "No agenda posted yet",
+  "context": "Landmarks & Preservation Committee Historic buildings: agenda not posted yet",
+  "kw": [
+   "historic buildings"
+  ],
+  "src": "https://www.nyc.gov/site/brooklyncb3/calendar/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk7-2026-12-14-public-safety-committee-01": {
+  "item_id": "bk7-2026-12-14-public-safety-committee-01",
+  "board": "BK7",
+  "cb": 307,
+  "meeting_date": "2026-12-14",
+  "time": "6:30 PM",
+  "committee": "Public Safety Committee",
+  "title": "No agenda posted yet",
+  "context": "Public Safety Committee Public safety: agenda not posted yet",
+  "kw": [
+   "safety",
+   "police"
+  ],
+  "src": "https://cbbrooklyn.cityofnewyork.us/cb7/event/cb7-public-safety-committee-meeting-december-14/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk16-2026-12-14-executive-board-01": {
+  "item_id": "bk16-2026-12-14-executive-board-01",
+  "board": "BK16",
+  "cb": 316,
+  "meeting_date": "2026-12-14",
+  "time": "6:30 PM",
+  "committee": "Executive Board",
+  "title": "Online via Webex",
+  "context": "Executive Board Board leadership meeting",
+  "kw": [
+   "full board meeting"
+  ],
+  "src": "https://www.nyc.gov/site/brooklyncb16/about/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "qn1-2026-12-14-public-safety-committee-01": {
+  "item_id": "qn1-2026-12-14-public-safety-committee-01",
+  "board": "QN1",
+  "cb": 401,
+  "meeting_date": "2026-12-14",
+  "time": "6:30 PM",
+  "committee": "Public Safety Committee",
+  "title": "Listed on CB1's calendar; agenda to be posted.",
+  "context": "Public Safety Committee Police and safety: agenda not posted yet",
+  "kw": [
+   "police",
+   "safety"
+  ],
+  "src": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bx11-2026-12-14-transportation-committee-01": {
+  "item_id": "bx11-2026-12-14-transportation-committee-01",
+  "board": "BX11",
+  "cb": 211,
+  "meeting_date": "2026-12-14",
+  "time": "7:00 PM",
+  "committee": "Transportation Committee",
+  "title": "Listed on CB11's December calendar.",
+  "context": "Transportation Committee Streets and transit: agenda not posted yet",
+  "kw": [
+   "streets",
+   "transit"
+  ],
+  "src": "https://www.nyc.gov/assets/bronxcb11/downloads/pdf/calendar/2026-12.pdf",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk9-2026-12-14-economic-development-com-01": {
+  "item_id": "bk9-2026-12-14-economic-development-com-01",
+  "board": "BK9",
+  "cb": 309,
+  "meeting_date": "2026-12-14",
+  "time": "7:00 PM",
+  "committee": "Economic Development Committee",
+  "title": "Review of the Business Owner Breakfast: strengths and weaknesses, what we learned, follow-up email",
+  "context": "Economic Development Committee Follow-up on the business owner breakfast",
+  "kw": [
+   "jobs",
+   "bars & restaurants"
+  ],
+  "src": "https://www.nyc.gov/assets/brooklyncb9/downloads/pdf/2026/Economic-Development-Committee-Agenda-December2026.pdf",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk9-2026-12-14-economic-development-com-02": {
+  "item_id": "bk9-2026-12-14-economic-development-com-02",
+  "board": "BK9",
+  "cb": 309,
+  "meeting_date": "2026-12-14",
+  "time": "7:00 PM",
+  "committee": "Economic Development Committee",
+  "title": "New business: bar crawl?",
+  "context": "Economic Development Committee Follow-up on the business owner breakfast",
+  "kw": [
+   "jobs",
+   "bars & restaurants"
+  ],
+  "src": "https://www.nyc.gov/assets/brooklyncb9/downloads/pdf/2026/Economic-Development-Committee-Agenda-December2026.pdf",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk14-2026-12-14-december-board-meeting-01": {
+  "item_id": "bk14-2026-12-14-december-board-meeting-01",
+  "board": "BK14",
+  "cb": 314,
+  "meeting_date": "2026-12-14",
+  "time": "7:00 PM",
+  "committee": "December Board Meeting",
+  "title": "Monthly full board meeting",
+  "context": "December Board Meeting Monthly board meeting",
+  "kw": [
+   "full board meeting"
+  ],
+  "src": "https://cb14brooklyn.com/meeting/december-2026-board-meeting/",
+  "generic": true,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "qn7-2026-12-14-regular-public-hearing-m-01": {
+  "item_id": "qn7-2026-12-14-regular-public-hearing-m-01",
+  "board": "QN7",
+  "cb": 407,
+  "meeting_date": "2026-12-14",
+  "time": "7:00 PM",
+  "committee": "Regular & Public Hearing Meeting",
+  "title": "CB7 meets on the 2nd Monday of each month at 7:00 PM (moved to the 4th Monday if a holiday falls then). Date and venue not yet posted for December; November's meeting was held here.",
+  "context": "Regular & Public Hearing Meeting Monthly board meeting and public hearing",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://www.nyc.gov/site/queenscb7/meetings/meetings.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "qn11-2026-12-14-monthly-public-meeting-01": {
+  "item_id": "qn11-2026-12-14-monthly-public-meeting-01",
+  "board": "QN11",
+  "cb": 411,
+  "meeting_date": "2026-12-14",
+  "time": "7:30 PM",
+  "committee": "Monthly Public Meeting",
+  "title": "Monthly public meeting listed on CB11's homepage; agenda on the meetings page.",
+  "context": "Monthly Public Meeting Monthly board meeting; public can speak",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://www.nyc.gov/site/queenscb11/index.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn11-2026-12-14-human-services-committee-01": {
+  "item_id": "mn11-2026-12-14-human-services-committee-01",
+  "board": "MN11",
+  "cb": 111,
+  "meeting_date": "2026-12-14",
+  "time": "Time TBC",
+  "committee": "Human Services Committee",
+  "title": "No agenda posted yet",
+  "context": "Human Services Committee Social services: agenda not posted yet",
+  "kw": [
+   "social services"
+  ],
+  "src": "https://www.cb11m.org/calendar/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn1-2026-12-15-parks-plazas-open-space-01": {
+  "item_id": "mn1-2026-12-15-parks-plazas-open-space-01",
+  "board": "MN1",
+  "cb": 101,
+  "meeting_date": "2026-12-15",
+  "time": "6:00 PM",
+  "committee": "Parks, Plazas & Open Space Committee",
+  "title": "Seaport Entertainment Group, Pier 17 public space update – George Giaquinto, SEG",
+  "context": "Parks, Plazas & Open Space Committee Pier 17, East River Esplanade and winter art",
+  "kw": [
+   "parks",
+   "waterfront",
+   "public space"
+  ],
+  "src": "https://manhattancb1.cityofnewyork.us/meetings/committee-meetings-and-agendas/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn1-2026-12-15-parks-plazas-open-space-02": {
+  "item_id": "mn1-2026-12-15-parks-plazas-open-space-02",
+  "board": "MN1",
+  "cb": 101,
+  "meeting_date": "2026-12-15",
+  "time": "6:00 PM",
+  "committee": "Parks, Plazas & Open Space Committee",
+  "title": "East River Esplanade – Update by Diana Switaj, Economic Development Corporation",
+  "context": "Parks, Plazas & Open Space Committee Pier 17, East River Esplanade and winter art",
+  "kw": [
+   "parks",
+   "waterfront",
+   "public space"
+  ],
+  "src": "https://manhattancb1.cityofnewyork.us/meetings/committee-meetings-and-agendas/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn1-2026-12-15-parks-plazas-open-space-03": {
+  "item_id": "mn1-2026-12-15-parks-plazas-open-space-03",
+  "board": "MN1",
+  "cb": 101,
+  "meeting_date": "2026-12-15",
+  "time": "6:00 PM",
+  "committee": "Parks, Plazas & Open Space Committee",
+  "title": "Downtown Alliance Winter Art Temporary Installation – Presentation",
+  "context": "Parks, Plazas & Open Space Committee Pier 17, East River Esplanade and winter art",
+  "kw": [
+   "parks",
+   "waterfront",
+   "public space"
+  ],
+  "src": "https://manhattancb1.cityofnewyork.us/meetings/committee-meetings-and-agendas/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk1-2026-12-15-combined-public-hearing-01": {
+  "item_id": "bk1-2026-12-15-combined-public-hearing-01",
+  "board": "BK1",
+  "cb": 301,
+  "meeting_date": "2026-12-15",
+  "time": "6:00 PM",
+  "committee": "Combined Public Hearing & Board Meeting",
+  "title": "Monthly public hearing and full board vote",
+  "context": "Combined Public Hearing & Board Meeting Monthly board vote and public hearing",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk1-2026-12-15-combined-public-hearing-02": {
+  "item_id": "bk1-2026-12-15-combined-public-hearing-02",
+  "board": "BK1",
+  "cb": 301,
+  "meeting_date": "2026-12-15",
+  "time": "6:00 PM",
+  "committee": "Combined Public Hearing & Board Meeting",
+  "title": "Public session open to residents",
+  "context": "Combined Public Hearing & Board Meeting Monthly board vote and public hearing",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://www.nyc.gov/site/brooklyncb1/calendar/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk2-2026-12-15-youth-education-cultural-01": {
+  "item_id": "bk2-2026-12-15-youth-education-cultural-01",
+  "board": "BK2",
+  "cb": 302,
+  "meeting_date": "2026-12-15",
+  "time": "6:00 PM",
+  "committee": "Youth, Education & Cultural Affairs Committee",
+  "title": "No agenda posted yet",
+  "context": "Youth, Education & Cultural Affairs Committee Schools, youth and culture: agenda not posted yet",
+  "kw": [
+   "schools",
+   "youth"
+  ],
+  "src": "https://cbbrooklyn.cityofnewyork.us/cb2/calendar/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn2-2026-12-15-executive-committee-01": {
+  "item_id": "mn2-2026-12-15-executive-committee-01",
+  "board": "MN2",
+  "cb": 102,
+  "meeting_date": "2026-12-15",
+  "time": "6:30 PM",
+  "committee": "Executive Committee",
+  "title": "Approval of the prior month's minutes and other board business; registration required",
+  "context": "Executive Committee Board leadership business",
+  "kw": [
+   "budget"
+  ],
+  "src": "https://cbmanhattan.cityofnewyork.us/cb2/event/executive-valerie-de-la-rosa-chair-18/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn4-2026-12-15-chelsea-land-use-committ-01": {
+  "item_id": "mn4-2026-12-15-chelsea-land-use-committ-01",
+  "board": "MN4",
+  "cb": 104,
+  "meeting_date": "2026-12-15",
+  "time": "6:30 PM",
+  "committee": "Chelsea Land Use Committee",
+  "title": "Hybrid meeting; agenda not posted yet",
+  "context": "Chelsea Land Use Committee Chelsea buildings and housing: agenda not posted yet",
+  "kw": [
+   "new buildings",
+   "housing"
+  ],
+  "src": "https://cbmanhattan.cityofnewyork.us/cb4/events/2026-12-15/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn6-2026-12-15-business-affairs-licensi-01": {
+  "item_id": "mn6-2026-12-15-business-affairs-licensi-01",
+  "board": "MN6",
+  "cb": 106,
+  "meeting_date": "2026-12-15",
+  "time": "6:30 PM",
+  "committee": "Business Affairs & Licensing Committee",
+  "title": "Continued discussion of Business Affairs & Licensing Committee handbook",
+  "context": "Business Affairs & Licensing Committee Storefront leases and grocery-store wine bills",
+  "kw": [
+   "bars & restaurants",
+   "business licenses"
+  ],
+  "src": "https://cbsix.org/meetings-calendar/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn6-2026-12-15-business-affairs-licensi-02": {
+  "item_id": "mn6-2026-12-15-business-affairs-licensi-02",
+  "board": "MN6",
+  "cb": 106,
+  "meeting_date": "2026-12-15",
+  "time": "6:30 PM",
+  "committee": "Business Affairs & Licensing Committee",
+  "title": "Discussion of City Council bill Int 0090-2026 on storefront lease agreements",
+  "context": "Business Affairs & Licensing Committee Storefront leases and grocery-store wine bills",
+  "kw": [
+   "bars & restaurants",
+   "business licenses"
+  ],
+  "src": "https://cbsix.org/meetings-calendar/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn6-2026-12-15-business-affairs-licensi-03": {
+  "item_id": "mn6-2026-12-15-business-affairs-licensi-03",
+  "board": "MN6",
+  "cb": 106,
+  "meeting_date": "2026-12-15",
+  "time": "6:30 PM",
+  "committee": "Business Affairs & Licensing Committee",
+  "title": "Discussion of NY State Senate Bill S9032 and Assembly Bill A9284 on liquor and wine sales at grocery stores",
+  "context": "Business Affairs & Licensing Committee Storefront leases and grocery-store wine bills",
+  "kw": [
+   "bars & restaurants",
+   "business licenses"
+  ],
+  "src": "https://cbsix.org/meetings-calendar/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn8-2026-12-15-zoning-development-housi-01": {
+  "item_id": "mn8-2026-12-15-zoning-development-housi-01",
+  "board": "MN8",
+  "cb": 108,
+  "meeting_date": "2026-12-15",
+  "time": "6:30 PM",
+  "committee": "Zoning, Development & Housing Committee",
+  "title": "No agenda posted yet",
+  "context": "Zoning, Development & Housing Committee New buildings and housing: agenda not posted yet",
+  "kw": [
+   "new buildings",
+   "housing"
+  ],
+  "src": "https://cb8m.com/meetings/E151",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn10-2026-12-15-education-youth-and-libr-01": {
+  "item_id": "mn10-2026-12-15-education-youth-and-libr-01",
+  "board": "MN10",
+  "cb": 110,
+  "meeting_date": "2026-12-15",
+  "time": "6:30 PM",
+  "committee": "Education, Youth and Libraries Committee",
+  "title": "No room listed; check with the board office (212-749-3105)",
+  "context": "Education, Youth and Libraries Committee Schools, youth and libraries: agenda not posted yet",
+  "kw": [
+   "schools",
+   "youth",
+   "libraries"
+  ],
+  "src": "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-education-youth-libraries-03-21-23-5-6/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn10-2026-12-15-education-youth-and-libr-02": {
+  "item_id": "mn10-2026-12-15-education-youth-and-libr-02",
+  "board": "MN10",
+  "cb": 110,
+  "meeting_date": "2026-12-15",
+  "time": "6:30 PM",
+  "committee": "Education, Youth and Libraries Committee",
+  "title": "Agenda not posted yet",
+  "context": "Education, Youth and Libraries Committee Schools, youth and libraries: agenda not posted yet",
+  "kw": [
+   "schools",
+   "youth",
+   "libraries"
+  ],
+  "src": "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-education-youth-libraries-03-21-23-5-6/",
+  "generic": true,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn11-2026-12-15-full-board-meeting-01": {
+  "item_id": "mn11-2026-12-15-full-board-meeting-01",
+  "board": "MN11",
+  "cb": 111,
+  "meeting_date": "2026-12-15",
+  "time": "6:30 PM",
+  "committee": "Full Board Meeting",
+  "title": "Monthly full board meeting",
+  "context": "Full Board Meeting Monthly board vote; public can speak",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://www.cb11m.org/calendar/",
+  "generic": true,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bx7-2026-12-15-general-board-meeting-01": {
+  "item_id": "bx7-2026-12-15-general-board-meeting-01",
+  "board": "BX7",
+  "cb": 207,
+  "meeting_date": "2026-12-15",
+  "time": "6:30 PM",
+  "committee": "General Board Meeting",
+  "title": "General Board Meeting per CB7's December calendar.",
+  "context": "General Board Meeting Monthly board vote; public can speak",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://nyc.gov/assets/bronxcb7/downloads/pdf/calendar/December-2026.pdf",
+  "generic": true,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk3-2026-12-15-health-social-services-c-01": {
+  "item_id": "bk3-2026-12-15-health-social-services-c-01",
+  "board": "BK3",
+  "cb": 303,
+  "meeting_date": "2026-12-15",
+  "time": "6:30 PM",
+  "committee": "Health & Social Services Committee",
+  "title": "No agenda posted yet",
+  "context": "Health & Social Services Committee Health and social services: agenda not posted yet",
+  "kw": [
+   "social services"
+  ],
+  "src": "https://www.nyc.gov/site/brooklyncb3/calendar/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk5-2026-12-15-land-use-housing-committ-01": {
+  "item_id": "bk5-2026-12-15-land-use-housing-committ-01",
+  "board": "BK5",
+  "cb": 305,
+  "meeting_date": "2026-12-15",
+  "time": "6:30 PM",
+  "committee": "Land Use & Housing Committee",
+  "title": "Regular third-Tuesday meeting per CB5's committee schedule",
+  "context": "Land Use & Housing Committee New buildings and housing: agenda not posted yet",
+  "kw": [
+   "housing",
+   "new buildings"
+  ],
+  "src": "https://www.nyc.gov/site/brooklyncb5/meetings/meetings.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "qn1-2026-12-15-full-board-public-hearin-01": {
+  "item_id": "qn1-2026-12-15-full-board-public-hearin-01",
+  "board": "QN1",
+  "cb": 401,
+  "meeting_date": "2026-12-15",
+  "time": "6:30 PM",
+  "committee": "Full Board / Public Hearing Meeting",
+  "title": "Full Board and public hearing per CB1's calendar; agenda to be posted.",
+  "context": "Full Board / Public Hearing Meeting Monthly board vote and public hearing",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://www.nyc.gov/assets/queenscb1/downloads/pdf/2026/2026-Full-Board-Memo-12-15F.pdf",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bx8-2026-12-15-public-safety-committee-01": {
+  "item_id": "bx8-2026-12-15-public-safety-committee-01",
+  "board": "BX8",
+  "cb": 208,
+  "meeting_date": "2026-12-15",
+  "time": "7:00 PM",
+  "committee": "Public Safety Committee",
+  "title": "Listed on CB8's December calendar; held at the precinct, not on Zoom.",
+  "context": "Public Safety Committee Police and safety: agenda not posted yet",
+  "kw": [
+   "police",
+   "safety"
+  ],
+  "src": "https://cbbronx.cityofnewyork.us/cb8/wp-content/uploads/sites/3/2026/11/December-2026.pdf",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk15-2026-12-15-general-board-meeting-in-01": {
+  "item_id": "bk15-2026-12-15-general-board-meeting-in-01",
+  "board": "BK15",
+  "cb": 315,
+  "meeting_date": "2026-12-15",
+  "time": "7:00 PM",
+  "committee": "General Board Meeting (in person only)",
+  "title": "Monthly full board meeting",
+  "context": "General Board Meeting (in person only) Monthly board meeting (in person only)",
+  "kw": [
+   "full board meeting"
+  ],
+  "src": "https://www.nyc.gov/site/brooklyncb15/meetings/board-meetings.page",
+  "generic": true,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk16-2026-12-15-cb16-public-meeting-01": {
+  "item_id": "bk16-2026-12-15-cb16-public-meeting-01",
+  "board": "BK16",
+  "cb": 316,
+  "meeting_date": "2026-12-15",
+  "time": "7:00 PM",
+  "committee": "CB16 Public Meeting",
+  "title": "Monthly full board meeting; public can speak",
+  "context": "CB16 Public Meeting Monthly board vote; public can speak",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://www.nyc.gov/site/brooklyncb16/about/calendar.page",
+  "generic": true,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk17-2026-12-15-commerce-committee-01": {
+  "item_id": "bk17-2026-12-15-commerce-committee-01",
+  "board": "BK17",
+  "cb": 317,
+  "meeting_date": "2026-12-15",
+  "time": "7:00 PM",
+  "committee": "Commerce Committee",
+  "title": "Virtual meeting on Webex; link on the event page",
+  "context": "Commerce Committee Local business: agenda not posted yet",
+  "kw": [
+   "jobs"
+  ],
+  "src": "https://cbbrooklyn.cityofnewyork.us/cb17/event/commerce-committee-meeting-9/2026-12-15/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "si1-2026-12-15-mariner-s-harbor-port-ri-01": {
+  "item_id": "si1-2026-12-15-mariner-s-harbor-port-ri-01",
+  "board": "SI1",
+  "cb": 501,
+  "meeting_date": "2026-12-15",
+  "time": "7:00 PM",
+  "committee": "Mariner's Harbor / Port Richmond / Elm Park / Arlington Committee",
+  "title": "New liquor license: Golden Creperie LLC, 1686 Forest Ave, Staten Island, NY 10302",
+  "context": "Mariner's Harbor / Port Richmond / Elm Park / Arlington Committee New liquor license for a Forest Avenue creperie",
+  "kw": [
+   "bars & restaurants",
+   "business licenses"
+  ],
+  "src": "https://www.nyc.gov/assets/statenislandcb1/downloads/calendar/December_2026_Calendar_and_Agendas.pdf",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "si1-2026-12-15-mariner-s-harbor-port-ri-02": {
+  "item_id": "si1-2026-12-15-mariner-s-harbor-port-ri-02",
+  "board": "SI1",
+  "cb": 501,
+  "meeting_date": "2026-12-15",
+  "time": "7:00 PM",
+  "committee": "Mariner's Harbor / Port Richmond / Elm Park / Arlington Committee",
+  "title": "Join on Microsoft Teams; link and meeting ID are in the board's December calendar",
+  "context": "Mariner's Harbor / Port Richmond / Elm Park / Arlington Committee New liquor license for a Forest Avenue creperie",
+  "kw": [
+   "bars & restaurants",
+   "business licenses"
+  ],
+  "src": "https://www.nyc.gov/assets/statenislandcb1/downloads/calendar/December_2026_Calendar_and_Agendas.pdf",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "si2-2026-12-15-full-board-meeting-01": {
+  "item_id": "si2-2026-12-15-full-board-meeting-01",
+  "board": "SI2",
+  "cb": 502,
+  "meeting_date": "2026-12-15",
+  "time": "7:00 PM",
+  "committee": "Full Board Meeting",
+  "title": "Monthly full board meeting; agenda usually posted about a week ahead",
+  "context": "Full Board Meeting Monthly board vote: agenda not posted yet",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://www.nyc.gov/assets/statenislandcb2/downloads/pdf/2026/Staten-Island-Community-Board-2-Calendar-December-2026.pdf",
+  "generic": true,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "si2-2026-12-15-full-board-meeting-02": {
+  "item_id": "si2-2026-12-15-full-board-meeting-02",
+  "board": "SI2",
+  "cb": 502,
+  "meeting_date": "2026-12-15",
+  "time": "7:00 PM",
+  "committee": "Full Board Meeting",
+  "title": "The public can also join on Zoom; meetings stream on YouTube and Community Media Television",
+  "context": "Full Board Meeting Monthly board vote: agenda not posted yet",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://www.nyc.gov/assets/statenislandcb2/downloads/pdf/2026/Staten-Island-Community-Board-2-Calendar-December-2026.pdf",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk3-2026-12-16-senior-services-committe-01": {
+  "item_id": "bk3-2026-12-16-senior-services-committe-01",
+  "board": "BK3",
+  "cb": 303,
+  "meeting_date": "2026-12-16",
+  "time": "2:00 PM",
+  "committee": "Senior Services Committee (tentative)",
+  "title": "Tentative date on the board's calendar; confirm with the board",
+  "context": "Senior Services Committee (tentative) Seniors: agenda not posted yet",
+  "kw": [
+   "seniors"
+  ],
+  "src": "https://www.nyc.gov/site/brooklyncb3/calendar/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn1-2026-12-16-quality-of-life-health-h-01": {
+  "item_id": "mn1-2026-12-16-quality-of-life-health-h-01",
+  "board": "MN1",
+  "cb": 101,
+  "meeting_date": "2026-12-16",
+  "time": "5:30 PM",
+  "committee": "Quality of Life, Health & Human Services Committee",
+  "title": "Agenda to be determined",
+  "context": "Quality of Life, Health & Human Services Committee Health and neighborhood issues: agenda not posted yet",
+  "kw": [
+   "social services"
+  ],
+  "src": "https://manhattancb1.cityofnewyork.us/meetings/committee-meetings-and-agendas/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk2-2026-12-16-full-board-meeting-01": {
+  "item_id": "bk2-2026-12-16-full-board-meeting-01",
+  "board": "BK2",
+  "cb": 302,
+  "meeting_date": "2026-12-16",
+  "time": "6:00 PM",
+  "committee": "Full Board Meeting",
+  "title": "Monthly full board meeting",
+  "context": "Full Board Meeting Monthly board vote; public can speak",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://cbbrooklyn.cityofnewyork.us/cb2/calendar/",
+  "generic": true,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk4-2026-12-16-full-board-public-hearin-01": {
+  "item_id": "bk4-2026-12-16-full-board-public-hearin-01",
+  "board": "BK4",
+  "cb": 304,
+  "meeting_date": "2026-12-16",
+  "time": "6:00 PM",
+  "committee": "Full Board: Public Hearing & Regular Meeting",
+  "title": "Monthly public hearing and full board meeting; hybrid, Zoom registration required for remote attendance",
+  "context": "Full Board: Public Hearing & Regular Meeting Monthly board vote and public hearing",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://www.nyc.gov/site/brooklyncb4/calendar/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn1-2026-12-16-executive-committee-01": {
+  "item_id": "mn1-2026-12-16-executive-committee-01",
+  "board": "MN1",
+  "cb": 101,
+  "meeting_date": "2026-12-16",
+  "time": "6:30 PM",
+  "committee": "Executive Committee",
+  "title": "Review by laws and proposed changes – Resolution (TENTATIVE)",
+  "context": "Executive Committee Board rules and committee reports",
+  "kw": [
+   "budget"
+  ],
+  "src": "https://manhattancb1.cityofnewyork.us/meetings/committee-meetings-and-agendas/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn1-2026-12-16-executive-committee-02": {
+  "item_id": "mn1-2026-12-16-executive-committee-02",
+  "board": "MN1",
+  "cb": 101,
+  "meeting_date": "2026-12-16",
+  "time": "6:30 PM",
+  "committee": "Executive Committee",
+  "title": "Committee reports and MBP Borough Board updates",
+  "context": "Executive Committee Board rules and committee reports",
+  "kw": [
+   "budget"
+  ],
+  "src": "https://manhattancb1.cityofnewyork.us/meetings/committee-meetings-and-agendas/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn4-2026-12-16-transportation-planning-01": {
+  "item_id": "mn4-2026-12-16-transportation-planning-01",
+  "board": "MN4",
+  "cb": 104,
+  "meeting_date": "2026-12-16",
+  "time": "6:30 PM",
+  "committee": "Transportation Planning Committee",
+  "title": "Hybrid meeting; agenda not posted yet",
+  "context": "Transportation Planning Committee Streets and transit: agenda not posted yet",
+  "kw": [
+   "streets",
+   "transit"
+  ],
+  "src": "https://cbmanhattan.cityofnewyork.us/cb4/events/2026-12-16/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn6-2026-12-16-executive-committee-01": {
+  "item_id": "mn6-2026-12-16-executive-committee-01",
+  "board": "MN6",
+  "cb": 106,
+  "meeting_date": "2026-12-16",
+  "time": "6:30 PM",
+  "committee": "Executive Committee",
+  "title": "Review of January 2027 committee agendas",
+  "context": "Executive Committee Planning January committee agendas",
+  "kw": [
+   "budget"
+  ],
+  "src": "https://cbsix.org/meetings-calendar/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn7-2026-12-16-housing-land-use-committ-01": {
+  "item_id": "mn7-2026-12-16-housing-land-use-committ-01",
+  "board": "MN7",
+  "cb": 107,
+  "meeting_date": "2026-12-16",
+  "time": "6:30 PM",
+  "committee": "Housing & Land Use Committee",
+  "title": "No agenda posted yet",
+  "context": "Housing & Land Use Committee Housing and new buildings: agenda not posted yet",
+  "kw": [
+   "housing",
+   "new buildings"
+  ],
+  "src": "https://www.mcb7.org/#/meetings",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn8-2026-12-16-full-board-meeting-01": {
+  "item_id": "mn8-2026-12-16-full-board-meeting-01",
+  "board": "MN8",
+  "cb": 108,
+  "meeting_date": "2026-12-16",
+  "time": "6:30 PM",
+  "committee": "Full Board Meeting",
+  "title": "Public session (register by 6:45 PM)",
+  "context": "Full Board Meeting Monthly board vote; public can speak",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://cb8m.com/meetings/E152",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn8-2026-12-16-full-board-meeting-02": {
+  "item_id": "mn8-2026-12-16-full-board-meeting-02",
+  "board": "MN8",
+  "cb": 108,
+  "meeting_date": "2026-12-16",
+  "time": "6:30 PM",
+  "committee": "Full Board Meeting",
+  "title": "Borough President's report; elected officials' reports",
+  "context": "Full Board Meeting Monthly board vote; public can speak",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://cb8m.com/meetings/E152",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn8-2026-12-16-full-board-meeting-03": {
+  "item_id": "mn8-2026-12-16-full-board-meeting-03",
+  "board": "MN8",
+  "cb": 108,
+  "meeting_date": "2026-12-16",
+  "time": "6:30 PM",
+  "committee": "Full Board Meeting",
+  "title": "Chair's and district manager's reports",
+  "context": "Full Board Meeting Monthly board vote; public can speak",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://cb8m.com/meetings/E152",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn8-2026-12-16-full-board-meeting-04": {
+  "item_id": "mn8-2026-12-16-full-board-meeting-04",
+  "board": "MN8",
+  "cb": 108,
+  "meeting_date": "2026-12-16",
+  "time": "6:30 PM",
+  "committee": "Full Board Meeting",
+  "title": "Committee reports and action items",
+  "context": "Full Board Meeting Monthly board vote; public can speak",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://cb8m.com/meetings/E152",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn10-2026-12-16-public-safety-committee-01": {
+  "item_id": "mn10-2026-12-16-public-safety-committee-01",
+  "board": "MN10",
+  "cb": 110,
+  "meeting_date": "2026-12-16",
+  "time": "6:30 PM",
+  "committee": "Public Safety Committee",
+  "title": "Location from the board's event listing",
+  "context": "Public Safety Committee Police and safety: agenda not posted yet",
+  "kw": [
+   "police",
+   "safety"
+  ],
+  "src": "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-public-safety-18-2-5/2026-12-16/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn10-2026-12-16-public-safety-committee-02": {
+  "item_id": "mn10-2026-12-16-public-safety-committee-02",
+  "board": "MN10",
+  "cb": 110,
+  "meeting_date": "2026-12-16",
+  "time": "6:30 PM",
+  "committee": "Public Safety Committee",
+  "title": "Agenda not posted yet",
+  "context": "Public Safety Committee Police and safety: agenda not posted yet",
+  "kw": [
+   "police",
+   "safety"
+  ],
+  "src": "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-public-safety-18-2-5/2026-12-16/",
+  "generic": true,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bx6-2026-12-16-general-board-01": {
+  "item_id": "bx6-2026-12-16-general-board-01",
+  "board": "BX6",
+  "cb": 206,
+  "meeting_date": "2026-12-16",
+  "time": "6:30 PM",
+  "committee": "General Board",
+  "title": "General Board (holiday schedule) per CB6's calendar.",
+  "context": "General Board Monthly board vote; public can speak",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://cbbronx.cityofnewyork.us/cb6/events/list/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk7-2026-12-16-monthly-board-meeting-01": {
+  "item_id": "bk7-2026-12-16-monthly-board-meeting-01",
+  "board": "BK7",
+  "cb": 307,
+  "meeting_date": "2026-12-16",
+  "time": "6:30 PM",
+  "committee": "Monthly Board Meeting",
+  "title": "Monthly full board meeting",
+  "context": "Monthly Board Meeting Monthly board meeting: agenda not posted yet",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://cbbrooklyn.cityofnewyork.us/cb7/event/cb7-monthly-board-meeting-december-16/",
+  "generic": true,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk8-2026-12-16-veterans-committee-joint-01": {
+  "item_id": "bk8-2026-12-16-veterans-committee-joint-01",
+  "board": "BK8",
+  "cb": 308,
+  "meeting_date": "2026-12-16",
+  "time": "6:30 PM",
+  "committee": "Veterans Committee (joint with CB3 and CB16)",
+  "title": "No agenda posted yet",
+  "context": "Veterans Committee (joint with CB3 and CB16) Veterans: agenda not posted yet",
+  "kw": [
+   "social services"
+  ],
+  "src": "https://www.brooklyncb8.org/meetings/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk16-2026-12-16-veterans-affairs-committ-01": {
+  "item_id": "bk16-2026-12-16-veterans-affairs-committ-01",
+  "board": "BK16",
+  "cb": 316,
+  "meeting_date": "2026-12-16",
+  "time": "6:30 PM",
+  "committee": "Veterans Affairs Committee",
+  "title": "Online via Zoom",
+  "context": "Veterans Affairs Committee Veterans issues: agenda not posted yet",
+  "kw": [
+   "social services"
+  ],
+  "src": "https://www.nyc.gov/site/brooklyncb16/about/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bx8-2026-12-16-environment-sanitation-c-01": {
+  "item_id": "bx8-2026-12-16-environment-sanitation-c-01",
+  "board": "BX8",
+  "cb": 208,
+  "meeting_date": "2026-12-16",
+  "time": "7:00 PM",
+  "committee": "Environment & Sanitation Committee",
+  "title": "Listed on CB8's December calendar.",
+  "context": "Environment & Sanitation Committee Environment and trash: agenda not posted yet",
+  "kw": [
+   "sanitation",
+   "pollution"
+  ],
+  "src": "https://cbbronx.cityofnewyork.us/cb8/wp-content/uploads/sites/3/2026/11/December-2026.pdf",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bx11-2026-12-16-economic-development-pub-01": {
+  "item_id": "bx11-2026-12-16-economic-development-pub-01",
+  "board": "BX11",
+  "cb": 211,
+  "meeting_date": "2026-12-16",
+  "time": "7:00 PM",
+  "committee": "Economic Development & Public Safety Committee",
+  "title": "Listed on CB11's December calendar.",
+  "context": "Economic Development & Public Safety Committee Local business and public safety: agenda not posted yet",
+  "kw": [
+   "police",
+   "bars & restaurants"
+  ],
+  "src": "https://www.nyc.gov/assets/bronxcb11/downloads/pdf/calendar/2026-12.pdf",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk13-2026-12-16-general-board-meeting-01": {
+  "item_id": "bk13-2026-12-16-general-board-meeting-01",
+  "board": "BK13",
+  "cb": 313,
+  "meeting_date": "2026-12-16",
+  "time": "7:00 PM",
+  "committee": "General Board Meeting",
+  "title": "Tentative date per CB13. Register to speak by emailing the board office.",
+  "context": "General Board Meeting Monthly board meeting (date tentative)",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://www.nyc.gov/site/brooklyncb13/index.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk17-2026-12-16-general-board-meeting-pu-01": {
+  "item_id": "bk17-2026-12-16-general-board-meeting-pu-01",
+  "board": "BK17",
+  "cb": 317,
+  "meeting_date": "2026-12-16",
+  "time": "7:00 PM",
+  "committee": "General Board Meeting & Public Hearing",
+  "title": "Monthly public hearing and full board meeting",
+  "context": "General Board Meeting & Public Hearing Monthly board meeting and public hearing",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://cbbrooklyn.cityofnewyork.us/cb17/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk18-2026-12-16-board-meeting-01": {
+  "item_id": "bk18-2026-12-16-board-meeting-01",
+  "board": "BK18",
+  "cb": 318,
+  "meeting_date": "2026-12-16",
+  "time": "7:00 PM",
+  "committee": "Board Meeting",
+  "title": "Listed on CB18's 2026-27 calendar. The city directory lists 7 PM; the borough directory lists 8 PM. Confirm.",
+  "context": "Board Meeting Monthly board meeting",
+  "kw": [
+   "full board meeting"
+  ],
+  "src": "https://www.nyc.gov/site/brooklyncb18/meetings/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "si1-2026-12-16-silver-lake-sunnyside-gr-01": {
+  "item_id": "si1-2026-12-16-silver-lake-sunnyside-gr-01",
+  "board": "SI1",
+  "cb": 501,
+  "meeting_date": "2026-12-16",
+  "time": "7:00 PM",
+  "committee": "Silver Lake / Sunnyside / Grymes Hill / Westerleigh / Willowbrook Committee",
+  "title": "Neighborhood committee meeting; agenda pending",
+  "context": "Silver Lake / Sunnyside / Grymes Hill / Westerleigh / Willowbrook Committee Silver Lake, Sunnyside and Westerleigh issues: agenda not posted yet",
+  "kw": [
+   "public comment"
+  ],
+  "src": "https://www.nyc.gov/assets/statenislandcb1/downloads/calendar/December_2026_Calendar_and_Agendas.pdf",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "si1-2026-12-16-silver-lake-sunnyside-gr-02": {
+  "item_id": "si1-2026-12-16-silver-lake-sunnyside-gr-02",
+  "board": "SI1",
+  "cb": 501,
+  "meeting_date": "2026-12-16",
+  "time": "7:00 PM",
+  "committee": "Silver Lake / Sunnyside / Grymes Hill / Westerleigh / Willowbrook Committee",
+  "title": "Join on Zoom; link and meeting ID are in the board's December calendar",
+  "context": "Silver Lake / Sunnyside / Grymes Hill / Westerleigh / Willowbrook Committee Silver Lake, Sunnyside and Westerleigh issues: agenda not posted yet",
+  "kw": [
+   "public comment"
+  ],
+  "src": "https://www.nyc.gov/assets/statenislandcb1/downloads/calendar/December_2026_Calendar_and_Agendas.pdf",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn11-2026-12-16-board-oversight-committe-01": {
+  "item_id": "mn11-2026-12-16-board-oversight-committe-01",
+  "board": "MN11",
+  "cb": 111,
+  "meeting_date": "2026-12-16",
+  "time": "Time TBC",
+  "committee": "Board Oversight Committee",
+  "title": "No agenda posted yet",
+  "context": "Board Oversight Committee Board rules and operations: agenda not posted yet",
+  "kw": [
+   "budget"
+  ],
+  "src": "https://www.cb11m.org/calendar/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn12-2026-12-16-general-board-meeting-01": {
+  "item_id": "mn12-2026-12-16-general-board-meeting-01",
+  "board": "MN12",
+  "cb": 112,
+  "meeting_date": "2026-12-16",
+  "time": "Time TBC",
+  "committee": "General Board Meeting",
+  "title": "Listed for Dec 16 on the board's site; the city directory's usual slot is the fourth Tuesday",
+  "context": "General Board Meeting Monthly board meeting",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://cb12m.org/en",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn10-2026-12-17-senior-task-force-01": {
+  "item_id": "mn10-2026-12-17-senior-task-force-01",
+  "board": "MN10",
+  "cb": 110,
+  "meeting_date": "2026-12-17",
+  "time": "10:00 AM",
+  "committee": "Senior Task Force",
+  "title": "No room listed; check with the board office (212-749-3105)",
+  "context": "Senior Task Force Issues for older residents: agenda not posted yet",
+  "kw": [
+   "seniors"
+  ],
+  "src": "https://cbmanhattan.cityofnewyork.us/cb10/event/juneteenth-2-4/2026-12-17/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn10-2026-12-17-senior-task-force-02": {
+  "item_id": "mn10-2026-12-17-senior-task-force-02",
+  "board": "MN10",
+  "cb": 110,
+  "meeting_date": "2026-12-17",
+  "time": "10:00 AM",
+  "committee": "Senior Task Force",
+  "title": "Agenda not posted yet",
+  "context": "Senior Task Force Issues for older residents: agenda not posted yet",
+  "kw": [
+   "seniors"
+  ],
+  "src": "https://cbmanhattan.cityofnewyork.us/cb10/event/juneteenth-2-4/2026-12-17/",
+  "generic": true,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn1-2026-12-17-monthly-board-meeting-01": {
+  "item_id": "mn1-2026-12-17-monthly-board-meeting-01",
+  "board": "MN1",
+  "cb": 101,
+  "meeting_date": "2026-12-17",
+  "time": "6:00 PM",
+  "committee": "Monthly Board Meeting",
+  "title": "Monthly full board meeting",
+  "context": "Monthly Board Meeting Monthly board vote; public can speak",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://manhattancb1.cityofnewyork.us/series/cb-1-monthly-meeting/",
+  "generic": true,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk8-2026-12-17-health-human-services-co-01": {
+  "item_id": "bk8-2026-12-17-health-human-services-co-01",
+  "board": "BK8",
+  "cb": 308,
+  "meeting_date": "2026-12-17",
+  "time": "6:00 PM",
+  "committee": "Health & Human Services Committee",
+  "title": "No agenda posted yet",
+  "context": "Health & Human Services Committee Health and social services: agenda not posted yet",
+  "kw": [
+   "social services"
+  ],
+  "src": "https://www.brooklyncb8.org/meetings/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn2-2026-12-17-full-board-meeting-01": {
+  "item_id": "mn2-2026-12-17-full-board-meeting-01",
+  "board": "MN2",
+  "cb": 102,
+  "meeting_date": "2026-12-17",
+  "time": "6:30 PM",
+  "committee": "Full Board Meeting",
+  "title": "Monthly full board meeting",
+  "context": "Full Board Meeting Monthly board vote; public can speak",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://cbmanhattan.cityofnewyork.us/cb2/event/full-board-valerie-de-la-rosa-chair-14/",
+  "generic": true,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn3-2026-12-17-full-board-meeting-01": {
+  "item_id": "mn3-2026-12-17-full-board-meeting-01",
+  "board": "MN3",
+  "cb": 103,
+  "meeting_date": "2026-12-17",
+  "time": "6:30 PM",
+  "committee": "Full Board Meeting",
+  "title": "Monthly full board meeting",
+  "context": "Full Board Meeting Monthly board vote; public can speak",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://www.nyc.gov/site/manhattancb3/calendar/calendar.page",
+  "generic": true,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn4-2026-12-17-economic-development-pub-01": {
+  "item_id": "mn4-2026-12-17-economic-development-pub-01",
+  "board": "MN4",
+  "cb": 104,
+  "meeting_date": "2026-12-17",
+  "time": "6:30 PM",
+  "committee": "Economic Development & Public Safety Committee",
+  "title": "Hybrid meeting; agenda not posted yet",
+  "context": "Economic Development & Public Safety Committee Local business and safety: agenda not posted yet",
+  "kw": [
+   "jobs",
+   "safety"
+  ],
+  "src": "https://cbmanhattan.cityofnewyork.us/cb4/events/2026-12-17/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn6-2026-12-17-land-use-waterfront-land-01": {
+  "item_id": "mn6-2026-12-17-land-use-waterfront-land-01",
+  "board": "MN6",
+  "cb": 106,
+  "meeting_date": "2026-12-17",
+  "time": "6:30 PM",
+  "committee": "Land Use, Waterfront & Landmarks Committee",
+  "title": "Agenda TBD",
+  "context": "Land Use, Waterfront & Landmarks Committee New buildings and waterfront: agenda not posted yet",
+  "kw": [
+   "new buildings"
+  ],
+  "src": "https://cbsix.org/meetings-calendar/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn7-2026-12-17-youth-education-librarie-01": {
+  "item_id": "mn7-2026-12-17-youth-education-librarie-01",
+  "board": "MN7",
+  "cb": 107,
+  "meeting_date": "2026-12-17",
+  "time": "6:30 PM",
+  "committee": "Youth, Education & Libraries Committee",
+  "title": "No agenda posted yet",
+  "context": "Youth, Education & Libraries Committee Schools, youth and libraries: agenda not posted yet",
+  "kw": [
+   "schools",
+   "youth",
+   "libraries"
+  ],
+  "src": "https://www.mcb7.org/#/meetings",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn8-2026-12-17-sanitation-environment-c-01": {
+  "item_id": "mn8-2026-12-17-sanitation-environment-c-01",
+  "board": "MN8",
+  "cb": 108,
+  "meeting_date": "2026-12-17",
+  "time": "6:30 PM",
+  "committee": "Sanitation & Environment Committee",
+  "title": "No agenda posted yet",
+  "context": "Sanitation & Environment Committee Trash and environment: agenda not posted yet",
+  "kw": [
+   "sanitation",
+   "pollution"
+  ],
+  "src": "https://cb8m.com/meetings/E153",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn9-2026-12-17-general-board-meeting-01": {
+  "item_id": "mn9-2026-12-17-general-board-meeting-01",
+  "board": "MN9",
+  "cb": 109,
+  "meeting_date": "2026-12-17",
+  "time": "6:30 PM",
+  "committee": "General Board Meeting",
+  "title": "Monthly general board meeting",
+  "context": "General Board Meeting Monthly board vote; public can speak",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://www.cb9m.org/cal_events",
+  "generic": true,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn10-2026-12-17-land-use-housing-committ-01": {
+  "item_id": "mn10-2026-12-17-land-use-housing-committ-01",
+  "board": "MN10",
+  "cb": 110,
+  "meeting_date": "2026-12-17",
+  "time": "6:30 PM",
+  "committee": "Land Use & Housing Committee",
+  "title": "No room listed; check with the board office (212-749-3105)",
+  "context": "Land Use & Housing Committee New buildings and housing: agenda not posted yet",
+  "kw": [
+   "new buildings",
+   "housing"
+  ],
+  "src": "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-land-use-16-2-2-2/2026-12-17/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn10-2026-12-17-land-use-housing-committ-02": {
+  "item_id": "mn10-2026-12-17-land-use-housing-committ-02",
+  "board": "MN10",
+  "cb": 110,
+  "meeting_date": "2026-12-17",
+  "time": "6:30 PM",
+  "committee": "Land Use & Housing Committee",
+  "title": "Agenda not posted yet",
+  "context": "Land Use & Housing Committee New buildings and housing: agenda not posted yet",
+  "kw": [
+   "new buildings",
+   "housing"
+  ],
+  "src": "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-land-use-16-2-2-2/2026-12-17/",
+  "generic": true,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bx9-2026-12-17-general-board-meeting-01": {
+  "item_id": "bx9-2026-12-17-general-board-meeting-01",
+  "board": "BX9",
+  "cb": 209,
+  "meeting_date": "2026-12-17",
+  "time": "6:30 PM",
+  "committee": "General Board Meeting",
+  "title": "The city's Bronx board directory lists CB9's board meeting on the 3rd Thursday at 6:30 PM. October's meeting was held here; confirm at 718-823-3034.",
+  "context": "General Board Meeting Monthly board meeting",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://www.nyc.gov/site/communityboards/about/bronx-boards.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk3-2026-12-17-executive-committee-01": {
+  "item_id": "bk3-2026-12-17-executive-committee-01",
+  "board": "BK3",
+  "cb": 303,
+  "meeting_date": "2026-12-17",
+  "time": "6:30 PM",
+  "committee": "Executive Committee",
+  "title": "No agenda posted yet",
+  "context": "Executive Committee Board leadership planning: agenda not posted yet",
+  "kw": [
+   "budget"
+  ],
+  "src": "https://www.nyc.gov/site/brooklyncb3/calendar/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk14-2026-12-17-transportation-committee-01": {
+  "item_id": "bk14-2026-12-17-transportation-committee-01",
+  "board": "BK14",
+  "cb": 314,
+  "meeting_date": "2026-12-17",
+  "time": "6:30 PM",
+  "committee": "Transportation Committee",
+  "title": "Update on the New York Metropolitan Plan: Sandra Reyes-Guerra, NYC Transportation Coordinating Committee Staff Director, New York Metropolitan Transportation Council",
+  "context": "Transportation Committee Regional transportation plan and neighborhood planning",
+  "kw": [
+   "transit",
+   "neighborhood plans"
+  ],
+  "src": "https://cb14brooklyn.com/meeting/transportation-committee-meeting-december-2026/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk14-2026-12-17-transportation-committee-02": {
+  "item_id": "bk14-2026-12-17-transportation-committee-02",
+  "board": "BK14",
+  "cb": 314,
+  "meeting_date": "2026-12-17",
+  "time": "6:30 PM",
+  "committee": "Transportation Committee",
+  "title": "Continued Conversation of the South of Prospect Neighborhood Plan",
+  "context": "Transportation Committee Regional transportation plan and neighborhood planning",
+  "kw": [
+   "transit",
+   "neighborhood plans"
+  ],
+  "src": "https://cb14brooklyn.com/meeting/transportation-committee-meeting-december-2026/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk14-2026-12-17-transportation-committee-03": {
+  "item_id": "bk14-2026-12-17-transportation-committee-03",
+  "board": "BK14",
+  "cb": 314,
+  "meeting_date": "2026-12-17",
+  "time": "6:30 PM",
+  "committee": "Transportation Committee",
+  "title": "Other Business",
+  "context": "Transportation Committee Regional transportation plan and neighborhood planning",
+  "kw": [
+   "transit",
+   "neighborhood plans"
+  ],
+  "src": "https://cb14brooklyn.com/meeting/transportation-committee-meeting-december-2026/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bx11-2026-12-17-public-hearing-and-full-01": {
+  "item_id": "bx11-2026-12-17-public-hearing-and-full-01",
+  "board": "BX11",
+  "cb": 211,
+  "meeting_date": "2026-12-17",
+  "time": "6:45 PM",
+  "committee": "Public Hearing and Full Board",
+  "title": "Public Hearing and Full Board per CB11's December calendar. Venue to be listed on the agenda; last December's was at the Bronx Psychiatric Wellness Center, 1500 Waters Place.",
+  "context": "Public Hearing and Full Board Monthly board meeting and public hearing",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://www.nyc.gov/assets/bronxcb11/downloads/pdf/calendar/2026-12.pdf",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bx8-2026-12-17-traffic-transportation-c-01": {
+  "item_id": "bx8-2026-12-17-traffic-transportation-c-01",
+  "board": "BX8",
+  "cb": 208,
+  "meeting_date": "2026-12-17",
+  "time": "7:00 PM",
+  "committee": "Traffic & Transportation Committee",
+  "title": "Listed on CB8's December calendar.",
+  "context": "Traffic & Transportation Committee Streets and transit: agenda not posted yet",
+  "kw": [
+   "streets",
+   "transit"
+  ],
+  "src": "https://cbbronx.cityofnewyork.us/cb8/wp-content/uploads/sites/3/2026/11/December-2026.pdf",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bx10-2026-12-17-full-board-public-hearin-01": {
+  "item_id": "bx10-2026-12-17-full-board-public-hearin-01",
+  "board": "BX10",
+  "cb": 210,
+  "meeting_date": "2026-12-17",
+  "time": "7:00 PM",
+  "committee": "Full Board & Public Hearing",
+  "title": "The city's Bronx board directory lists CB10's board meeting on the 3rd Thursday at 7:00 PM. The venue changes each month and appears on the board's monthly calendar; call 718-892-1161 to confirm.",
+  "context": "Full Board & Public Hearing Monthly board meeting and public hearing",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://www.nyc.gov/site/communityboards/about/bronx-boards.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "qn3-2026-12-17-december-2026-monthly-me-01": {
+  "item_id": "qn3-2026-12-17-december-2026-monthly-me-01",
+  "board": "QN3",
+  "cb": 403,
+  "meeting_date": "2026-12-17",
+  "time": "7:00 PM",
+  "committee": "December 2026 Monthly Meeting",
+  "title": "Board meeting and public hearings listed on CB3's site, streamed on YouTube.",
+  "context": "December 2026 Monthly Meeting Monthly board meeting and public hearings",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://queenscb3.cityofnewyork.us/",
+  "generic": true,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "qn6-2026-12-17-community-board-6-meetin-01": {
+  "item_id": "qn6-2026-12-17-community-board-6-meetin-01",
+  "board": "QN6",
+  "cb": 406,
+  "meeting_date": "2026-12-17",
+  "time": "7:00 PM",
+  "committee": "Community Board 6 Meeting",
+  "title": "CB6's homepage lists the next meeting on Thursday, December 17, 2026 and says to check back for the agenda. Time shown is the board's usual 7:00 PM.",
+  "context": "Community Board 6 Meeting Monthly board meeting",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://www.nyc.gov/site/queenscb6/calendar/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk5-2026-12-21-transportation-tlc-commi-01": {
+  "item_id": "bk5-2026-12-21-transportation-tlc-commi-01",
+  "board": "BK5",
+  "cb": 305,
+  "meeting_date": "2026-12-21",
+  "time": "6:00 PM",
+  "committee": "Transportation & TLC Committee",
+  "title": "Regular third-Monday meeting per CB5's committee schedule",
+  "context": "Transportation & TLC Committee Streets, buses and parking: agenda not posted yet",
+  "kw": [
+   "streets",
+   "transit"
+  ],
+  "src": "https://www.nyc.gov/site/brooklyncb5/meetings/meetings.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn6-2026-12-21-housing-homelessness-com-01": {
+  "item_id": "mn6-2026-12-21-housing-homelessness-com-01",
+  "board": "MN6",
+  "cb": 106,
+  "meeting_date": "2026-12-21",
+  "time": "6:30 PM",
+  "committee": "Housing & Homelessness Committee",
+  "title": "Agenda TBD",
+  "context": "Housing & Homelessness Committee Housing and homelessness: agenda not posted yet",
+  "kw": [
+   "housing"
+  ],
+  "src": "https://cbsix.org/meetings-calendar/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn7-2026-12-21-parks-environment-commit-01": {
+  "item_id": "mn7-2026-12-21-parks-environment-commit-01",
+  "board": "MN7",
+  "cb": 107,
+  "meeting_date": "2026-12-21",
+  "time": "6:30 PM",
+  "committee": "Parks & Environment Committee",
+  "title": "Manhattan Solid Waste Advisory Board presentation",
+  "context": "Parks & Environment Committee Trash and recycling planning; volunteer help for parks",
+  "kw": [
+   "sanitation",
+   "parks"
+  ],
+  "src": "https://docs.google.com/document/d/1etoS315bK_W3UKgGoW5-aS3GSkbC34ywK6NFDNld6-U/edit",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn7-2026-12-21-parks-environment-commit-02": {
+  "item_id": "mn7-2026-12-21-parks-environment-commit-02",
+  "board": "MN7",
+  "cb": 107,
+  "meeting_date": "2026-12-21",
+  "time": "6:30 PM",
+  "committee": "Parks & Environment Committee",
+  "title": "Partnership for Parks presentation (Lexi Echelman)",
+  "context": "Parks & Environment Committee Trash and recycling planning; volunteer help for parks",
+  "kw": [
+   "sanitation",
+   "parks"
+  ],
+  "src": "https://docs.google.com/document/d/1etoS315bK_W3UKgGoW5-aS3GSkbC34ywK6NFDNld6-U/edit",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn10-2026-12-21-health-and-human-service-01": {
+  "item_id": "mn10-2026-12-21-health-and-human-service-01",
+  "board": "MN10",
+  "cb": 110,
+  "meeting_date": "2026-12-21",
+  "time": "6:30 PM",
+  "committee": "Health and Human Services Committee",
+  "title": "No room listed; check with the board office (212-749-3105)",
+  "context": "Health and Human Services Committee Health and social services: agenda not posted yet",
+  "kw": [
+   "social services"
+  ],
+  "src": "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-health-and-human-services-10-2-2-2-2-2/2026-12-21/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn10-2026-12-21-health-and-human-service-02": {
+  "item_id": "mn10-2026-12-21-health-and-human-service-02",
+  "board": "MN10",
+  "cb": 110,
+  "meeting_date": "2026-12-21",
+  "time": "6:30 PM",
+  "committee": "Health and Human Services Committee",
+  "title": "Agenda not posted yet",
+  "context": "Health and Human Services Committee Health and social services: agenda not posted yet",
+  "kw": [
+   "social services"
+  ],
+  "src": "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-health-and-human-services-10-2-2-2-2-2/2026-12-21/",
+  "generic": true,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn10-2026-12-21-health-and-human-service-03": {
+  "item_id": "mn10-2026-12-21-health-and-human-service-03",
+  "board": "MN10",
+  "cb": 110,
+  "meeting_date": "2026-12-21",
+  "time": "6:30 PM",
+  "committee": "Health and Human Services Committee",
+  "title": "The listing shows 6:30 AM to 8:30 PM; 6:30 PM is likely, confirm",
+  "context": "Health and Human Services Committee Health and social services: agenda not posted yet",
+  "kw": [
+   "social services"
+  ],
+  "src": "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-health-and-human-services-10-2-2-2-2-2/2026-12-21/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk10-2026-12-21-monthly-board-meeting-01": {
+  "item_id": "bk10-2026-12-21-monthly-board-meeting-01",
+  "board": "BK10",
+  "cb": 310,
+  "meeting_date": "2026-12-21",
+  "time": "7:00 PM",
+  "committee": "Monthly Board Meeting",
+  "title": "Board meets the third Monday per the city's community board directory",
+  "context": "Monthly Board Meeting Monthly board meeting",
+  "kw": [
+   "full board meeting"
+  ],
+  "src": "https://www.nyc.gov/site/communityboards/about/brooklyn-boards.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk17-2026-12-21-sanitation-dep-committee-01": {
+  "item_id": "bk17-2026-12-21-sanitation-dep-committee-01",
+  "board": "BK17",
+  "cb": 317,
+  "meeting_date": "2026-12-21",
+  "time": "7:30 PM",
+  "committee": "Sanitation/DEP Committee",
+  "title": "Virtual meeting on Webex; link on the event page",
+  "context": "Sanitation/DEP Committee Trash and water: agenda not posted yet",
+  "kw": [
+   "sanitation"
+  ],
+  "src": "https://cbbrooklyn.cityofnewyork.us/cb17/event/sanitation-dep-committee-meeting-3/2026-12-21/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "qn6-2026-12-21-environmental-protection-01": {
+  "item_id": "qn6-2026-12-21-environmental-protection-01",
+  "board": "QN6",
+  "cb": 406,
+  "meeting_date": "2026-12-21",
+  "time": "8:00 PM",
+  "committee": "Environmental Protection & Sanitation Committee Briefing",
+  "title": "No agenda posted yet",
+  "context": "Environmental Protection & Sanitation Committee Briefing Environment and trash: agenda not posted yet",
+  "kw": [
+   "sanitation",
+   "pollution"
+  ],
+  "src": "https://www.nyc.gov/site/queenscb6/calendar/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bx4-2026-12-22-general-board-meeting-01": {
+  "item_id": "bx4-2026-12-22-general-board-meeting-01",
+  "board": "BX4",
+  "cb": 204,
+  "meeting_date": "2026-12-22",
+  "time": "6:00 PM",
+  "committee": "General Board Meeting",
+  "title": "The city's Bronx board directory lists CB4's board meeting on the 4th Tuesday at 6:00 PM. Recent meetings were held at the Bronx Museum of the Arts. December 22 is close to the holidays; confirm at 718-299-0800.",
+  "context": "General Board Meeting Monthly board meeting",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://www.nyc.gov/site/communityboards/about/bronx-boards.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk2-2026-12-22-finance-personnel-commit-01": {
+  "item_id": "bk2-2026-12-22-finance-personnel-commit-01",
+  "board": "BK2",
+  "cb": 302,
+  "meeting_date": "2026-12-22",
+  "time": "6:00 PM",
+  "committee": "Finance & Personnel Committee",
+  "title": "No agenda posted yet",
+  "context": "Finance & Personnel Committee Board budget: agenda not posted yet",
+  "kw": [
+   "budget"
+  ],
+  "src": "https://cbbrooklyn.cityofnewyork.us/cb2/calendar/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn7-2026-12-22-health-human-services-co-01": {
+  "item_id": "mn7-2026-12-22-health-human-services-co-01",
+  "board": "MN7",
+  "cb": 107,
+  "meeting_date": "2026-12-22",
+  "time": "6:30 PM",
+  "committee": "Health & Human Services Committee",
+  "title": "No agenda posted yet",
+  "context": "Health & Human Services Committee Health and social services: agenda not posted yet",
+  "kw": [
+   "social services"
+  ],
+  "src": "https://www.mcb7.org/#/meetings",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn9-2026-12-22-sgl-lgbtq-task-force-01": {
+  "item_id": "mn9-2026-12-22-sgl-lgbtq-task-force-01",
+  "board": "MN9",
+  "cb": 109,
+  "meeting_date": "2026-12-22",
+  "time": "6:30 PM",
+  "committee": "SGL/LGBTQ+ Task Force",
+  "title": "No agenda posted yet",
+  "context": "SGL/LGBTQ+ Task Force LGBTQ+ task force: agenda not posted yet",
+  "kw": [
+   "social services"
+  ],
+  "src": "https://www.cb9m.org/cal_events",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn9-2026-12-22-strategic-planning-commi-01": {
+  "item_id": "mn9-2026-12-22-strategic-planning-commi-01",
+  "board": "MN9",
+  "cb": 109,
+  "meeting_date": "2026-12-22",
+  "time": "6:30 PM",
+  "committee": "Strategic Planning Committee",
+  "title": "No agenda posted yet",
+  "context": "Strategic Planning Committee Board planning: agenda not posted yet",
+  "kw": [
+   "neighborhood plans"
+  ],
+  "src": "https://www.cb9m.org/cal_events",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk7-2026-12-22-economic-development-sma-01": {
+  "item_id": "bk7-2026-12-22-economic-development-sma-01",
+  "board": "BK7",
+  "cb": 307,
+  "meeting_date": "2026-12-22",
+  "time": "6:30 PM",
+  "committee": "Economic Development & Small Businesses Committee",
+  "title": "No agenda posted yet",
+  "context": "Economic Development & Small Businesses Committee Small businesses: agenda not posted yet",
+  "kw": [
+   "jobs"
+  ],
+  "src": "https://cbbrooklyn.cityofnewyork.us/cb7/event/cb7-economic-development-small-businesses-committee-meeting-december-22/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk14-2026-12-22-youth-services-education-01": {
+  "item_id": "bk14-2026-12-22-youth-services-education-01",
+  "board": "BK14",
+  "cb": 314,
+  "meeting_date": "2026-12-22",
+  "time": "6:30 PM",
+  "committee": "Youth Services, Education & Libraries Committee",
+  "title": "Presentation on the Class Size Working Group Report: Leonie Haimson, Executive Director, Class Size Matters",
+  "context": "Youth Services, Education & Libraries Committee Class sizes, youth fair and neighborhood planning",
+  "kw": [
+   "schools",
+   "youth",
+   "neighborhood plans"
+  ],
+  "src": "https://cb14brooklyn.com/meeting/youth-services-education-and-libraries-committee-meeting-december-2026/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk14-2026-12-22-youth-services-education-02": {
+  "item_id": "bk14-2026-12-22-youth-services-education-02",
+  "board": "BK14",
+  "cb": 314,
+  "meeting_date": "2026-12-22",
+  "time": "6:30 PM",
+  "committee": "Youth Services, Education & Libraries Committee",
+  "title": "Continued Planning for the Youth Resource Fair",
+  "context": "Youth Services, Education & Libraries Committee Class sizes, youth fair and neighborhood planning",
+  "kw": [
+   "schools",
+   "youth",
+   "neighborhood plans"
+  ],
+  "src": "https://cb14brooklyn.com/meeting/youth-services-education-and-libraries-committee-meeting-december-2026/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk14-2026-12-22-youth-services-education-03": {
+  "item_id": "bk14-2026-12-22-youth-services-education-03",
+  "board": "BK14",
+  "cb": 314,
+  "meeting_date": "2026-12-22",
+  "time": "6:30 PM",
+  "committee": "Youth Services, Education & Libraries Committee",
+  "title": "Continued Conversation of the South of Prospect Neighborhood Plan",
+  "context": "Youth Services, Education & Libraries Committee Class sizes, youth fair and neighborhood planning",
+  "kw": [
+   "schools",
+   "youth",
+   "neighborhood plans"
+  ],
+  "src": "https://cb14brooklyn.com/meeting/youth-services-education-and-libraries-committee-meeting-december-2026/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk14-2026-12-22-youth-services-education-04": {
+  "item_id": "bk14-2026-12-22-youth-services-education-04",
+  "board": "BK14",
+  "cb": 314,
+  "meeting_date": "2026-12-22",
+  "time": "6:30 PM",
+  "committee": "Youth Services, Education & Libraries Committee",
+  "title": "Other Business",
+  "context": "Youth Services, Education & Libraries Committee Class sizes, youth fair and neighborhood planning",
+  "kw": [
+   "schools",
+   "youth",
+   "neighborhood plans"
+  ],
+  "src": "https://cb14brooklyn.com/meeting/youth-services-education-and-libraries-committee-meeting-december-2026/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk9-2026-12-22-monthly-board-meeting-01": {
+  "item_id": "bk9-2026-12-22-monthly-board-meeting-01",
+  "board": "BK9",
+  "cb": 309,
+  "meeting_date": "2026-12-22",
+  "time": "7:00 PM",
+  "committee": "Monthly Board Meeting",
+  "title": "Fourth-Tuesday slot per the board's calendar page",
+  "context": "Monthly Board Meeting Monthly board meeting",
+  "kw": [
+   "full board meeting"
+  ],
+  "src": "https://www.nyc.gov/site/brooklyncb9/calendar/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk12-2026-12-22-monthly-board-meeting-01": {
+  "item_id": "bk12-2026-12-22-monthly-board-meeting-01",
+  "board": "BK12",
+  "cb": 312,
+  "meeting_date": "2026-12-22",
+  "time": "7:00 PM",
+  "committee": "Monthly Board Meeting",
+  "title": "Fourth-Tuesday slot per the board's site",
+  "context": "Monthly Board Meeting Monthly board meeting",
+  "kw": [
+   "full board meeting"
+  ],
+  "src": "https://www.nyc.gov/site/brooklyncb12/index.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn11-2026-12-22-executive-committee-01": {
+  "item_id": "mn11-2026-12-22-executive-committee-01",
+  "board": "MN11",
+  "cb": 111,
+  "meeting_date": "2026-12-22",
+  "time": "Time TBC",
+  "committee": "Executive Committee",
+  "title": "No agenda posted yet",
+  "context": "Executive Committee Board leadership planning: agenda not posted yet",
+  "kw": [
+   "budget"
+  ],
+  "src": "https://www.cb11m.org/calendar/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn10-2026-12-23-executive-committee-01": {
+  "item_id": "mn10-2026-12-23-executive-committee-01",
+  "board": "MN10",
+  "cb": 110,
+  "meeting_date": "2026-12-23",
+  "time": "6:30 PM",
+  "committee": "Executive Committee",
+  "title": "Location from the board's event listing",
+  "context": "Executive Committee Board leadership business",
+  "kw": [
+   "budget"
+  ],
+  "src": "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-executive-2023-02-28-5-3-2-2/2026-12-23/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn10-2026-12-23-executive-committee-02": {
+  "item_id": "mn10-2026-12-23-executive-committee-02",
+  "board": "MN10",
+  "cb": 110,
+  "meeting_date": "2026-12-23",
+  "time": "6:30 PM",
+  "committee": "Executive Committee",
+  "title": "Agenda not posted yet",
+  "context": "Executive Committee Board leadership business",
+  "kw": [
+   "budget"
+  ],
+  "src": "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-executive-2023-02-28-5-3-2-2/2026-12-23/",
+  "generic": true,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk5-2026-12-23-general-board-meeting-01": {
+  "item_id": "bk5-2026-12-23-general-board-meeting-01",
+  "board": "BK5",
+  "cb": 305,
+  "meeting_date": "2026-12-23",
+  "time": "6:30 PM",
+  "committee": "General Board Meeting",
+  "title": "The board's site lists the 4th Wednesday; the borough directory lists the 3rd Thursday (Dec 17). Confirm with the board.",
+  "context": "General Board Meeting Monthly board meeting (date unconfirmed)",
+  "kw": [
+   "full board meeting"
+  ],
+  "src": "https://www.nyc.gov/site/brooklyncb5/meetings/meetings.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk17-2026-12-23-public-safety-transporta-01": {
+  "item_id": "bk17-2026-12-23-public-safety-transporta-01",
+  "board": "BK17",
+  "cb": 317,
+  "meeting_date": "2026-12-23",
+  "time": "7:30 PM",
+  "committee": "Public Safety/Transportation Committee",
+  "title": "Virtual meeting on Webex; link on the event page",
+  "context": "Public Safety/Transportation Committee Police and streets: agenda not posted yet",
+  "kw": [
+   "police",
+   "streets"
+  ],
+  "src": "https://cbbrooklyn.cityofnewyork.us/cb17/event/public-safety-transportation-committee-meeting-7-2-2/2026-12-23/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn4-2026-12-28-executive-committee-01": {
+  "item_id": "mn4-2026-12-28-executive-committee-01",
+  "board": "MN4",
+  "cb": 104,
+  "meeting_date": "2026-12-28",
+  "time": "6:30 PM",
+  "committee": "Executive Committee",
+  "title": "Hybrid meeting; agenda not posted yet",
+  "context": "Executive Committee Board leadership business",
+  "kw": [
+   "budget"
+  ],
+  "src": "https://cbmanhattan.cityofnewyork.us/cb4/events/2026-12-28/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn10-2026-12-28-government-budget-commit-01": {
+  "item_id": "mn10-2026-12-28-government-budget-commit-01",
+  "board": "MN10",
+  "cb": 110,
+  "meeting_date": "2026-12-28",
+  "time": "6:30 PM",
+  "committee": "Government & Budget Committee",
+  "title": "Location from the board's event listing",
+  "context": "Government & Budget Committee District budget priorities: agenda not posted yet",
+  "kw": [
+   "budget"
+  ],
+  "src": "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-housing-17-6-2-3-4-2-2/2026-12-28/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn10-2026-12-28-government-budget-commit-02": {
+  "item_id": "mn10-2026-12-28-government-budget-commit-02",
+  "board": "MN10",
+  "cb": 110,
+  "meeting_date": "2026-12-28",
+  "time": "6:30 PM",
+  "committee": "Government & Budget Committee",
+  "title": "Agenda not posted yet",
+  "context": "Government & Budget Committee District budget priorities: agenda not posted yet",
+  "kw": [
+   "budget"
+  ],
+  "src": "https://cbmanhattan.cityofnewyork.us/cb10/event/committee-meeting-housing-17-6-2-3-4-2-2/2026-12-28/",
+  "generic": true,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bx8-2026-12-28-housing-committee-01": {
+  "item_id": "bx8-2026-12-28-housing-committee-01",
+  "board": "BX8",
+  "cb": 208,
+  "meeting_date": "2026-12-28",
+  "time": "6:30 PM",
+  "committee": "Housing Committee",
+  "title": "Listed on CB8's December calendar.",
+  "context": "Housing Committee Housing: agenda not posted yet",
+  "kw": [
+   "housing",
+   "tenants"
+  ],
+  "src": "https://cbbronx.cityofnewyork.us/cb8/wp-content/uploads/sites/3/2026/11/December-2026.pdf",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk8-2026-12-28-public-safety-committee-01": {
+  "item_id": "bk8-2026-12-28-public-safety-committee-01",
+  "board": "BK8",
+  "cb": 308,
+  "meeting_date": "2026-12-28",
+  "time": "6:30 PM",
+  "committee": "Public Safety Committee",
+  "title": "No agenda posted yet",
+  "context": "Public Safety Committee Public safety: agenda not posted yet",
+  "kw": [
+   "safety",
+   "police"
+  ],
+  "src": "https://www.brooklyncb8.org/meetings/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk17-2026-12-28-social-health-services-c-01": {
+  "item_id": "bk17-2026-12-28-social-health-services-c-01",
+  "board": "BK17",
+  "cb": 317,
+  "meeting_date": "2026-12-28",
+  "time": "7:30 PM",
+  "committee": "Social & Health Services Committee",
+  "title": "No location listed; check the event page",
+  "context": "Social & Health Services Committee Health and social services: agenda not posted yet",
+  "kw": [
+   "social services"
+  ],
+  "src": "https://cbbrooklyn.cityofnewyork.us/cb17/event/social-health-services-committee-meeting-3/2026-12-28/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "qn13-2026-12-28-general-board-meeting-01": {
+  "item_id": "qn13-2026-12-28-general-board-meeting-01",
+  "board": "QN13",
+  "cb": 413,
+  "meeting_date": "2026-12-28",
+  "time": "7:30 PM",
+  "committee": "General Board Meeting",
+  "title": "CB13 holds general board meetings on the fourth Monday of the month unless otherwise notified, on Zoom; sign-in 7:00 PM, meeting 7:30 PM. December 28 falls in the holiday week; confirm with the office at 718-464-9700.",
+  "context": "General Board Meeting Monthly board meeting (date unconfirmed)",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://www.nyc.gov/site/queenscb13/calendar/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bx2-2026-12-30-general-board-meeting-01": {
+  "item_id": "bx2-2026-12-30-general-board-meeting-01",
+  "board": "BX2",
+  "cb": 202,
+  "meeting_date": "2026-12-30",
+  "time": "6:00 PM",
+  "committee": "General Board Meeting",
+  "title": "The city's Bronx board directory lists CB2's board meeting on the last Wednesday at 6:00 PM. December 30 falls in the holiday week; confirm with the office at 718-328-9125.",
+  "context": "General Board Meeting Monthly board meeting (holiday-week date)",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://www.nyc.gov/site/communityboards/about/bronx-boards.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn8-2027-01-04-transportation-committee-01": {
+  "item_id": "mn8-2027-01-04-transportation-committee-01",
+  "board": "MN8",
+  "cb": 108,
+  "meeting_date": "2027-01-04",
+  "time": "6:30 PM",
+  "committee": "Transportation Committee",
+  "title": "Request to change parking regulations at East 87th Street, from the northeast corner of Madison Ave to the hydrant in front of 55 E 87th St, to a No Parking Anytime zone",
+  "context": "Transportation Committee No-parking zone on East 87th St at Madison Ave",
+  "kw": [
+   "streets"
+  ],
+  "src": "https://cb8m.com/meetings/E158",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn9-2027-01-04-health-environment-commi-01": {
+  "item_id": "mn9-2027-01-04-health-environment-commi-01",
+  "board": "MN9",
+  "cb": 109,
+  "meeting_date": "2027-01-04",
+  "time": "6:30 PM",
+  "committee": "Health & Environment Committee",
+  "title": "No agenda posted yet",
+  "context": "Health & Environment Committee Health and environment: agenda not posted yet",
+  "kw": [
+   "social services",
+   "pollution"
+  ],
+  "src": "https://www.cb9m.org/cal_events",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn9-2027-01-04-arts-culture-committee-01": {
+  "item_id": "mn9-2027-01-04-arts-culture-committee-01",
+  "board": "MN9",
+  "cb": 109,
+  "meeting_date": "2027-01-04",
+  "time": "6:30 PM",
+  "committee": "Arts & Culture Committee",
+  "title": "No agenda posted yet",
+  "context": "Arts & Culture Committee Arts and culture: agenda not posted yet",
+  "kw": [
+   "public space"
+  ],
+  "src": "https://www.cb9m.org/cal_events",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk8-2027-01-04-sla-committee-01": {
+  "item_id": "bk8-2027-01-04-sla-committee-01",
+  "board": "BK8",
+  "cb": 308,
+  "meeting_date": "2027-01-04",
+  "time": "6:30 PM",
+  "committee": "SLA Committee",
+  "title": "No agenda posted yet",
+  "context": "SLA Committee Liquor licenses: agenda not posted yet",
+  "kw": [
+   "bars & restaurants",
+   "business licenses"
+  ],
+  "src": "https://www.brooklyncb8.org/meetings/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk3-2027-01-04-regular-monthly-meeting-01": {
+  "item_id": "bk3-2027-01-04-regular-monthly-meeting-01",
+  "board": "BK3",
+  "cb": 303,
+  "meeting_date": "2027-01-04",
+  "time": "7:00 PM",
+  "committee": "Regular Monthly Meeting & Public Hearing",
+  "title": "Regular monthly board meeting and public hearing",
+  "context": "Regular Monthly Meeting & Public Hearing Monthly board vote; public can speak",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://www.nyc.gov/site/brooklyncb3/calendar/calendar.page",
+  "generic": true,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn9-2027-01-05-senior-actions-committee-01": {
+  "item_id": "mn9-2027-01-05-senior-actions-committee-01",
+  "board": "MN9",
+  "cb": 109,
+  "meeting_date": "2027-01-05",
+  "time": "11:00 AM",
+  "committee": "Senior Actions Committee",
+  "title": "No agenda posted yet",
+  "context": "Senior Actions Committee Seniors: agenda not posted yet",
+  "kw": [
+   "seniors"
+  ],
+  "src": "https://www.cb9m.org/cal_events",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk2-2027-01-05-health-environment-socia-01": {
+  "item_id": "bk2-2027-01-05-health-environment-socia-01",
+  "board": "BK2",
+  "cb": 302,
+  "meeting_date": "2027-01-05",
+  "time": "6:00 PM",
+  "committee": "Health, Environment & Social Services Committee",
+  "title": "No agenda posted yet",
+  "context": "Health, Environment & Social Services Committee Health, environment and social services: agenda not posted yet",
+  "kw": [
+   "social services",
+   "pollution"
+  ],
+  "src": "https://cbbrooklyn.cityofnewyork.us/cb2/calendar/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk8-2027-01-05-parks-youth-education-co-01": {
+  "item_id": "bk8-2027-01-05-parks-youth-education-co-01",
+  "board": "BK8",
+  "cb": 308,
+  "meeting_date": "2027-01-05",
+  "time": "6:00 PM",
+  "committee": "Parks, Youth & Education Committee",
+  "title": "No agenda posted yet",
+  "context": "Parks, Youth & Education Committee Parks, youth and schools: agenda not posted yet",
+  "kw": [
+   "parks",
+   "youth",
+   "schools"
+  ],
+  "src": "https://www.brooklyncb8.org/meetings/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn7-2027-01-05-full-board-meeting-01": {
+  "item_id": "mn7-2027-01-05-full-board-meeting-01",
+  "board": "MN7",
+  "cb": 107,
+  "meeting_date": "2027-01-05",
+  "time": "6:30 PM",
+  "committee": "Full Board Meeting",
+  "title": "Monthly full board meeting",
+  "context": "Full Board Meeting Monthly board vote; public can speak",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://www.mcb7.org/#/meetings",
+  "generic": true,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn8-2027-01-05-street-life-committee-01": {
+  "item_id": "mn8-2027-01-05-street-life-committee-01",
+  "board": "MN8",
+  "cb": 108,
+  "meeting_date": "2027-01-05",
+  "time": "6:30 PM",
+  "committee": "Street Life Committee",
+  "title": "No agenda posted yet",
+  "context": "Street Life Committee Street fairs and sidewalks: agenda not posted yet",
+  "kw": [
+   "public space"
+  ],
+  "src": "https://cb8m.com/meetings/E157",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn9-2027-01-05-economic-development-har-01": {
+  "item_id": "mn9-2027-01-05-economic-development-har-01",
+  "board": "MN9",
+  "cb": 109,
+  "meeting_date": "2027-01-05",
+  "time": "6:30 PM",
+  "committee": "Economic Development / Harlem Piers Committee",
+  "title": "No agenda posted yet",
+  "context": "Economic Development / Harlem Piers Committee Local business and Harlem Piers: agenda not posted yet",
+  "kw": [
+   "jobs",
+   "waterfront"
+  ],
+  "src": "https://www.cb9m.org/cal_events",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk3-2027-01-05-civic-public-safety-comm-01": {
+  "item_id": "bk3-2027-01-05-civic-public-safety-comm-01",
+  "board": "BK3",
+  "cb": 303,
+  "meeting_date": "2027-01-05",
+  "time": "6:30 PM",
+  "committee": "Civic & Public Safety Committee (tentative)",
+  "title": "Tentative date on the board's calendar; confirm with the board",
+  "context": "Civic & Public Safety Committee (tentative) Public safety: agenda not posted yet",
+  "kw": [
+   "safety",
+   "police"
+  ],
+  "src": "https://www.nyc.gov/site/brooklyncb3/calendar/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "si1-2027-01-05-land-use-committee-01": {
+  "item_id": "si1-2027-01-05-land-use-committee-01",
+  "board": "SI1",
+  "cb": 501,
+  "meeting_date": "2027-01-05",
+  "time": "6:30 PM",
+  "committee": "Land Use Committee",
+  "title": "Regular first-Tuesday Land Use meeting; the board says committees resume their normal schedule in January 2027",
+  "context": "Land Use Committee New buildings: agenda not posted yet",
+  "kw": [
+   "new buildings",
+   "neighborhood plans"
+  ],
+  "src": "https://www.nyc.gov/site/statenislandcb1/meetings/meetings.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn11-2027-01-05-second-avenue-subway-tas-01": {
+  "item_id": "mn11-2027-01-05-second-avenue-subway-tas-01",
+  "board": "MN11",
+  "cb": 111,
+  "meeting_date": "2027-01-05",
+  "time": "Time TBC",
+  "committee": "Second Avenue Subway Task Force",
+  "title": "No agenda posted yet",
+  "context": "Second Avenue Subway Task Force Second Avenue Subway: agenda not posted yet",
+  "kw": [
+   "transit"
+  ],
+  "src": "https://www.cb11m.org/calendar/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn11-2027-01-05-district-needs-budget-co-01": {
+  "item_id": "mn11-2027-01-05-district-needs-budget-co-01",
+  "board": "MN11",
+  "cb": 111,
+  "meeting_date": "2027-01-05",
+  "time": "Time TBC",
+  "committee": "District Needs & Budget Committee",
+  "title": "No agenda posted yet",
+  "context": "District Needs & Budget Committee Budget requests: agenda not posted yet",
+  "kw": [
+   "budget"
+  ],
+  "src": "https://www.cb11m.org/calendar/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk2-2027-01-06-land-use-committee-01": {
+  "item_id": "bk2-2027-01-06-land-use-committee-01",
+  "board": "BK2",
+  "cb": 302,
+  "meeting_date": "2027-01-06",
+  "time": "6:00 PM",
+  "committee": "Land Use Committee",
+  "title": "No agenda posted yet",
+  "context": "Land Use Committee New buildings: agenda not posted yet",
+  "kw": [
+   "new buildings"
+  ],
+  "src": "https://cbbrooklyn.cityofnewyork.us/cb2/calendar/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn8-2027-01-06-roosevelt-island-committ-01": {
+  "item_id": "mn8-2027-01-06-roosevelt-island-committ-01",
+  "board": "MN8",
+  "cb": 108,
+  "meeting_date": "2027-01-06",
+  "time": "6:30 PM",
+  "committee": "Roosevelt Island Committee",
+  "title": "No agenda posted yet",
+  "context": "Roosevelt Island Committee Roosevelt Island: agenda not posted yet",
+  "kw": [
+   "neighborhood plans"
+  ],
+  "src": "https://cb8m.com/meetings/E156",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn9-2027-01-06-landmarks-preservation-p-01": {
+  "item_id": "mn9-2027-01-06-landmarks-preservation-p-01",
+  "board": "MN9",
+  "cb": 109,
+  "meeting_date": "2027-01-06",
+  "time": "6:30 PM",
+  "committee": "Landmarks Preservation & Parks Committee",
+  "title": "No agenda posted yet",
+  "context": "Landmarks Preservation & Parks Committee Historic buildings and parks: agenda not posted yet",
+  "kw": [
+   "historic buildings",
+   "parks"
+  ],
+  "src": "https://www.cb9m.org/cal_events",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk3-2027-01-06-parks-arts-culture-commi-01": {
+  "item_id": "bk3-2027-01-06-parks-arts-culture-commi-01",
+  "board": "BK3",
+  "cb": 303,
+  "meeting_date": "2027-01-06",
+  "time": "6:30 PM",
+  "committee": "Parks, Arts & Culture Committee (tentative)",
+  "title": "Tentative date on the board's calendar; confirm with the board",
+  "context": "Parks, Arts & Culture Committee (tentative) Parks and arts: agenda not posted yet",
+  "kw": [
+   "parks"
+  ],
+  "src": "https://www.nyc.gov/site/brooklyncb3/calendar/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn11-2027-01-06-licenses-permits-committ-01": {
+  "item_id": "mn11-2027-01-06-licenses-permits-committ-01",
+  "board": "MN11",
+  "cb": 111,
+  "meeting_date": "2027-01-06",
+  "time": "Time TBC",
+  "committee": "Licenses & Permits Committee",
+  "title": "No agenda posted yet",
+  "context": "Licenses & Permits Committee Bar and restaurant licenses: agenda not posted yet",
+  "kw": [
+   "bars & restaurants",
+   "business licenses"
+  ],
+  "src": "https://www.cb11m.org/calendar/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn11-2027-01-06-public-safety-transporta-01": {
+  "item_id": "mn11-2027-01-06-public-safety-transporta-01",
+  "board": "MN11",
+  "cb": 111,
+  "meeting_date": "2027-01-06",
+  "time": "Time TBC",
+  "committee": "Public Safety & Transportation Committee",
+  "title": "No agenda posted yet",
+  "context": "Public Safety & Transportation Committee Safety and streets: agenda not posted yet",
+  "kw": [
+   "safety",
+   "streets"
+  ],
+  "src": "https://www.cb11m.org/calendar/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk2-2027-01-07-transportation-public-sa-01": {
+  "item_id": "bk2-2027-01-07-transportation-public-sa-01",
+  "board": "BK2",
+  "cb": 302,
+  "meeting_date": "2027-01-07",
+  "time": "6:00 PM",
+  "committee": "Transportation & Public Safety Committee",
+  "title": "No agenda posted yet",
+  "context": "Transportation & Public Safety Committee Streets and safety: agenda not posted yet",
+  "kw": [
+   "streets",
+   "safety"
+  ],
+  "src": "https://cbbrooklyn.cityofnewyork.us/cb2/calendar/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn9-2027-01-07-uniformed-services-trans-01": {
+  "item_id": "mn9-2027-01-07-uniformed-services-trans-01",
+  "board": "MN9",
+  "cb": 109,
+  "meeting_date": "2027-01-07",
+  "time": "6:30 PM",
+  "committee": "Uniformed Services & Transportation Committee",
+  "title": "No agenda posted yet",
+  "context": "Uniformed Services & Transportation Committee Police, fire and streets: agenda not posted yet",
+  "kw": [
+   "police",
+   "safety",
+   "streets"
+  ],
+  "src": "https://www.cb9m.org/cal_events",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk3-2027-01-07-economic-development-com-01": {
+  "item_id": "bk3-2027-01-07-economic-development-com-01",
+  "board": "BK3",
+  "cb": 303,
+  "meeting_date": "2027-01-07",
+  "time": "6:30 PM",
+  "committee": "Economic Development Committee (tentative)",
+  "title": "Tentative date on the board's calendar; confirm with the board",
+  "context": "Economic Development Committee (tentative) Local business: agenda not posted yet",
+  "kw": [
+   "jobs"
+  ],
+  "src": "https://www.nyc.gov/site/brooklyncb3/calendar/calendar.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "bk8-2027-01-07-housing-land-use-committ-01": {
+  "item_id": "bk8-2027-01-07-housing-land-use-committ-01",
+  "board": "BK8",
+  "cb": 308,
+  "meeting_date": "2027-01-07",
+  "time": "6:30 PM",
+  "committee": "Housing & Land Use Committee",
+  "title": "No agenda posted yet",
+  "context": "Housing & Land Use Committee Housing and new buildings: agenda not posted yet",
+  "kw": [
+   "housing",
+   "new buildings"
+  ],
+  "src": "https://www.brooklyncb8.org/meetings/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "qn2-2027-01-07-monthly-board-meeting-01": {
+  "item_id": "qn2-2027-01-07-monthly-board-meeting-01",
+  "board": "QN2",
+  "cb": 402,
+  "meeting_date": "2027-01-07",
+  "time": "6:30 PM",
+  "committee": "Monthly Board Meeting",
+  "title": "First-Thursday slot per the city's community board directory",
+  "context": "Monthly Board Meeting Monthly board meeting",
+  "kw": [
+   "full board meeting"
+  ],
+  "src": "https://www.nyc.gov/site/queenscb2/meetings/meeting-agendas-minutes.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "qn10-2027-01-07-monthly-board-meeting-01": {
+  "item_id": "qn10-2027-01-07-monthly-board-meeting-01",
+  "board": "QN10",
+  "cb": 410,
+  "meeting_date": "2027-01-07",
+  "time": "7:00 PM",
+  "committee": "Monthly Board Meeting",
+  "title": "First-Thursday slot per the city's community board directory; December met at Old Mill Yacht Club, 163-15 Cross Bay Blvd",
+  "context": "Monthly Board Meeting Monthly board meeting",
+  "kw": [
+   "full board meeting"
+  ],
+  "src": "https://www.nyc.gov/site/queenscb10/meetings/agendas-minutes.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "mn11-2027-01-07-environment-open-space-p-01": {
+  "item_id": "mn11-2027-01-07-environment-open-space-p-01",
+  "board": "MN11",
+  "cb": 111,
+  "meeting_date": "2027-01-07",
+  "time": "Time TBC",
+  "committee": "Environment, Open Space & Parks Committee",
+  "title": "No agenda posted yet",
+  "context": "Environment, Open Space & Parks Committee Parks and environment: agenda not posted yet",
+  "kw": [
+   "parks",
+   "pollution"
+  ],
+  "src": "https://www.cb11m.org/calendar/",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "si1-2027-01-12-full-board-meeting-01": {
+  "item_id": "si1-2027-01-12-full-board-meeting-01",
+  "board": "SI1",
+  "cb": 501,
+  "meeting_date": "2027-01-12",
+  "time": "6:30 PM",
+  "committee": "Full Board Meeting",
+  "title": "Regular second-Tuesday full board meeting; confirm date and place with the board",
+  "context": "Full Board Meeting Monthly board vote: agenda not posted yet",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://www.nyc.gov/site/statenislandcb1/meetings/meetings.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "si2-2027-01-19-full-board-meeting-01": {
+  "item_id": "si2-2027-01-19-full-board-meeting-01",
+  "board": "SI2",
+  "cb": 502,
+  "meeting_date": "2027-01-19",
+  "time": "7:00 PM",
+  "committee": "Full Board Meeting",
+  "title": "On the board's September 2026 to June 2027 full board schedule",
+  "context": "Full Board Meeting Monthly board vote: agenda not posted yet",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://www.nyc.gov/assets/statenislandcb2/downloads/pdf/2026/Full-Board-Monthly-Meeting-Schedule.pdf",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "si2-2027-01-19-full-board-meeting-02": {
+  "item_id": "si2-2027-01-19-full-board-meeting-02",
+  "board": "SI2",
+  "cb": 502,
+  "meeting_date": "2027-01-19",
+  "time": "7:00 PM",
+  "committee": "Full Board Meeting",
+  "title": "The public can also join on Zoom",
+  "context": "Full Board Meeting Monthly board vote: agenda not posted yet",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://www.nyc.gov/assets/statenislandcb2/downloads/pdf/2026/Full-Board-Monthly-Meeting-Schedule.pdf",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ },
+ "si3-2027-01-26-general-board-meeting-01": {
+  "item_id": "si3-2027-01-26-general-board-meeting-01",
+  "board": "SI3",
+  "cb": 503,
+  "meeting_date": "2027-01-26",
+  "time": "7:00 PM",
+  "committee": "General Board Meeting",
+  "title": "Regular fourth-Tuesday general board meeting; confirm with the board office",
+  "context": "General Board Meeting Monthly board vote: agenda not posted yet",
+  "kw": [
+   "full board meeting",
+   "public comment"
+  ],
+  "src": "https://www.nyc.gov/site/statenislandcb3/meetings/meetings.page",
+  "generic": false,
+  "first_seen": "2026-12-08T18:15:58Z"
+ }
+}
