@@ -28,6 +28,8 @@ def parse(html):
         out["title"] = m.group(1).strip()
     m = re.search(r'<meta property="og:description" content="([^"]+)"', html)
     out["description"] = m.group(1).strip() if m else ""
+    if (out["title"] or "").lower().startswith("sign the petition") and out["description"]:
+        out["title"] = out["description"][:200]
     return out
 
 
