@@ -29,19 +29,19 @@ AGENCY = {
     "Public Design Commission": ("landuse", "Public Design Commission"),
     "Franchise and Concession Review Committee": ("econ", "Franchise and Concession Review Committee"),
     "Citywide Administrative Services": ("gov", "Citywide Administrative Services"),
-    "Transportation": ("transport", "Dept. of Transportation"),
-    "Metropolitan Transportation Authority": ("transport", "MTA"),
+    "Transportation": ("transport", "Transportation Department"),
+    "Metropolitan Transportation Authority": ("transport", "Metropolitan Transportation Authority"),
     "Taxi and Limousine Commission": ("transport", "Taxi and Limousine Commission"),
     "Parks and Recreation": ("parks", "Parks Department"),
-    "Housing Authority": ("services", "NYCHA"),
+    "Housing Authority": ("services", "NYC Housing Authority"),
     "Housing Preservation and Development": ("landuse", "Housing Preservation and Development"),
     "Rent Guidelines Board": ("services", "Rent Guidelines Board"),
     "Environmental Protection": ("env", "Environmental Protection"),
     "Water Board": ("env", "NYC Water Board"),
     "Sanitation": ("env", "Sanitation"),
-    "Education": ("youth", "Dept. of Education"),
+    "Education": ("youth", "Education Department"),
     "Panel for Educational Policy": ("youth", "Panel for Educational Policy"),
-    "City University": ("youth", "CUNY"),
+    "City University": ("youth", "City University of New York"),
     "Youth and Community Development": ("youth", "Youth and Community Development"),
     "Health and Mental Hygiene": ("human", "Health Department"),
     "Board of Health": ("human", "Board of Health"),
@@ -50,11 +50,11 @@ AGENCY = {
     "Aging": ("human", "Dept. for the Aging"),
     "Civilian Complaint Review Board": ("safety", "Civilian Complaint Review Board"),
     "Board of Correction": ("safety", "Board of Correction"),
-    "Police": ("safety", "NYPD"),
-    "Fire": ("safety", "FDNY"),
+    "Police": ("safety", "Police Department"),
+    "Fire": ("safety", "Fire Department"),
     "Consumer and Worker Protection": ("econ", "Consumer and Worker Protection"),
     "Small Business Services": ("econ", "Small Business Services"),
-    "Economic Development Corporation": ("econ", "NYC EDC"),
+    "Economic Development Corporation": ("econ", "Economic Development Corporation"),
     "Industrial Development Agency": ("econ", "Industrial Development Agency"),
     "Build NYC Resource Corporation": ("econ", "Build NYC"),
     "Borough President - Manhattan": ("gov", "Manhattan Borough President"),
@@ -181,6 +181,101 @@ def summary(body, limit=260):
     return s if len(s) <= limit else s[:limit].rsplit(" ", 1)[0] + "…"
 
 
+# ---------------------------------------------------------------------------------------------------------------------
+# Plain-language headline (h) and why line, held to the same rules as board meetings (see the weekly task prompt):
+# say what is discussed, never what is not; no jargon or agency acronyms in h/why; h under about 8 words.
+JARGON = re.compile(r"\b(rezoning|zoning|land use|ulurp|variances?|special permits?|text amendment|mih|udaap|transfer of development rights|"
+                    r"landmarks?|quality of life|ibz|sla|dot|hpd|dcp|dob|lpc|bsa|nycha|dcas|ppb|eepc|bers|trs)\b", re.I)
+ABSENCE = re.compile(r"no vote|nothing is up for|not up for a vote|informational only|no action|no decision|not permitted", re.I)
+BORO = {"Manhattan": "Manhattan", "Brooklyn": "Brooklyn", "Bronx": "the Bronx", "Queens": "Queens", "Staten Island": "Staten Island"}
+
+
+def _ord(n):
+    n = int(n)
+    return f"{n}{'th' if 10 <= n % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(n % 10, 'th')}"
+
+
+def _street(a):
+    a = clean(re.split(r"[/,]", a)[0])  # first of several addresses for one lot
+    a = a.title() if a.isupper() else a
+    a = re.sub(r"\bStreet\b", "St", a); a = re.sub(r"\bAvenue\b", "Ave", a); a = re.sub(r"\bBoulevard\b", "Blvd", a)
+    return re.sub(r"^(\d[\d-]*\s+(?:[NSEW]\s+|East\s+|West\s+)?)(\d+)(?=\s+(?:St|Ave|Road|Place|Drive)\b)", lambda m: m.group(1) + _ord(m.group(2)), a)
+
+
+def _some(xs, n=2):
+    xs = list(dict.fromkeys(xs))
+    if len(xs) <= n:
+        return " and ".join(xs)
+    return ", ".join(xs[:n]) + f" and {len(xs) - n} more"
+
+
+def plain_text(ag, title, body):
+    t, b = title.lower(), body
+    # Outdoor dining permits (Transportation Department "Dining Out NYC" hearings)
+    cafes = re.findall(r"to (?:modify a license issued to )?maintain,? operate,? and use an? (?:[\w-]+ )?(roadway|sidewalk) cafe.*?adjacent to (.+?) in the Borough of (Manhattan|Brooklyn|Bronx|Queens|Staten Island)", b, re.I)
+    if "dining out" in t or cafes:
+        if cafes:
+            n = len(cafes)
+            spots = _some([f"{_street(a)} in {BORO[bo]}" for _, a, bo in cafes])
+            if n == 1:
+                return ("Outdoor dining permit for a restaurant",
+                        f"A restaurant asks to run a {cafes[0][0].lower()} cafe at {spots}. Neighbors can testify.")
+            return (f"Outdoor dining permits for {n} restaurants",
+                    f"Restaurants ask to run sidewalk or street cafes at {spots}. Neighbors can testify on each one.")
+        return ("Outdoor dining permits for restaurants",
+                "Restaurants ask to run sidewalk or street cafes. The notice lists each location; neighbors can testify.")
+    if ag == "Board of Standards and Appeals":
+        cases = re.findall(r"PREMISES AFFECTED\W+(.+?),\s*Block.*?Borough of (Manhattan|Brooklyn|Bronx|Queens|Staten Island)", b, re.I)
+        spots = _some([f"{_street(a)} in {BORO[bo]}" for a, bo in cases], 1)
+        return ("Requests for exceptions to building rules",
+                f"Property owners ask the city's appeals board for exceptions to building rules or challenge Buildings Department decisions"
+                + (f", including {spots}." if spots else ".") + " Neighbors can testify.")
+    if "lease" in t:
+        m = re.search(r"Lease\W+(.+?)(?:\s*\(|$)", title, re.I)
+        addr = _street(m.group(1)) if m else "a city-leased building"
+        u = re.search(r"for the (Department of [A-Z][\w ]+?|[A-Z][\w ]+? Department)(?: of New York City)? to use as an? (\w+)", b)
+        who = f" for {u.group(1).replace('Department of Parks and Recreation', 'the Parks Department')} {u.group(2)}s" if u else ""
+        return (f"City lease at {addr}", f"The city takes testimony on leasing space at {addr}{who}.".replace("for Department", "for the Department"))
+    if re.search(r"civil service|appropriation", t + " " + b, re.I):
+        if "cuny" in t + b.lower():
+            return ("Changes to CUNY staff job rules",
+                    "CUNY's civil service commission takes testimony on proposed changes to the job rules for its civil service staff.")
+        return ("Changes to city job titles and hiring lists",
+                "The city takes testimony on proposed changes to civil service job titles and the hiring lists that fill them.")
+    G = {
+        "City Planning Commission": ("Hearing on proposals that change what can be built",
+            "The City Planning Commission takes public testimony on proposals that change what can be built on specific sites or across neighborhoods, before it votes."),
+        "City Planning": ("Hearing on proposals that change what can be built",
+            "City Planning takes public testimony on proposals that change what can be built on specific sites or across neighborhoods."),
+        "Landmarks Preservation Commission": ("Hearing on changes to historic buildings",
+            "The city's historic preservation commission reviews proposed changes to protected buildings and districts, and anyone can testify."),
+        "Public Design Commission": ("Design review for city buildings, parks and art",
+            "The Public Design Commission reviews the look of city projects such as parks, buildings and public art, and takes public testimony."),
+        "Housing Authority": ("Public housing board meeting",
+            "The Housing Authority's board votes on contracts and policies for public housing. Residents and the public can comment on items on its calendar."),
+        "Procurement Policy Board": ("Meeting on city contracting rules",
+            "The Procurement Policy Board sets the rules the city follows when it buys goods and services."),
+        "Equal Employment Practices Commission": ("City workforce fairness commission meeting",
+            "The Equal Employment Practices Commission reviews how city agencies meet equal employment rules for their workers."),
+        "Comptroller": ("City audit committee meeting",
+            "The city's audit committee reviews the annual financial audit and the city's internal controls."),
+        "Rent Guidelines Board": ("Rent increases for stabilized apartments",
+            "The Rent Guidelines Board sets how much rents can rise on rent-stabilized leases, and tenants and owners can testify."),
+        "Parks and Recreation": ("Parks Department public hearing",
+            "The Parks Department takes public testimony on the park items in the notice."),
+    }
+    if ag in ("Teachers' Retirement System", "Board of Education Retirement System", "Police Pension Fund", "Fire Department Pension Fund", "New York City Employees' Retirement System"):
+        who = {"Teachers' Retirement System": "teachers'", "Board of Education Retirement System": "school staff"}.get(ag, "city workers'")
+        aud = "audit" in t
+        return (f"{who[0].upper() + who[1:]} pension fund {'audit committee' if aud else 'board meeting'}",
+                f"{'The audit committee reviews the audits and controls of' if aud else 'Trustees oversee investments and benefits for'} the {ag}.")
+    if ag in G:
+        return G[ag]
+    label = AGENCY.get(ag, ("gov", ag))[1]
+    return (f"{label} public meeting: agenda not posted yet" if not b else f"{label} public meeting",
+            f"A public meeting of the {label}. The City Record notice has the details.")
+
+
 def main():
     days = int(sys.argv[sys.argv.index("--days") + 1]) if "--days" in sys.argv else 60
     today = datetime.date.today()
@@ -215,7 +310,11 @@ def main():
                 street, city, zc = a[0], a[1], a[2] or zc
         ll = geocode(f"{street}, {city}, NY {zc}".strip(), cache) if street else None
         title = tidy_title(r.get("short_title", ""))
-        out.append({
+        h, why = plain_text(ag, title, body)
+        for f_ in (h, why):
+            if JARGON.search(f_) or ABSENCE.search(f_):
+                print(f"WARNING plain-language rule: {f_!r}", file=sys.stderr)
+        out.append({"h": h, "why": why,
             "id": r["request_id"], "ag": label, "cat": cat, "kind": r.get("type_of_notice_description", ""),
             "title": title, "d": w[0], "t": w[1],
             "place": place, "addr": ", ".join(x for x in [street, street2, f"{city}, NY {zc}".strip()] if x) if street else "",
