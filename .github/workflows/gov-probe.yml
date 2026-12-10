@@ -1,0 +1,11 @@
+name: Gov probe
+on:
+  push:
+    branches: [gov-layer]
+    paths: [tools/gov/probe.py, .github/workflows/gov-probe.yml]
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/gov/probe.py
