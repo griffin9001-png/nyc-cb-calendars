@@ -277,6 +277,7 @@ h1 .nyc{color:light-dark(#003884,#8FB0FF)}
 .govt .ic{width:14px;height:14px;fill:none;stroke:var(--gov);stroke-width:2.4;stroke-linejoin:round}
 .govt[aria-pressed=true]{background:var(--gov);border-color:var(--gov);color:var(--card)}
 .govt[aria-pressed=true] .ic{fill:var(--card);stroke:var(--card)}
+.gcnt text{fill:#fff;stroke:var(--gov);paint-order:stroke;font-weight:800;text-anchor:middle;dominant-baseline:central}
 .gpin{fill:var(--gov);stroke:var(--govr);cursor:pointer}
 .gpin.on{stroke:var(--ink)}
 .gpop .gag{font-size:.75rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--gov);margin:2px 36px 0 0;display:flex;align-items:center;gap:6px}
@@ -579,9 +580,10 @@ function select(id,fromMap){if(fromMap&&st.sel===id&&!pop.hidden){closePop();ret
  if(fromMap){if(m.subj&&!m.subj.every(s=>s.area))fitMeeting(m,false);else panPin(m);if(innerWidth>820){const el=document.querySelector(`.mt[data-id="${id}"]`);if(el)el.scrollIntoView({block:"nearest",behavior:SB()})}}
  else focusPin(m)}
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!pop.hidden)closePop()});
-{let dg=null;pop.addEventListener("pointerdown",e=>{if(innerWidth<=820||e.button||e.target.closest("button,a,textarea,input,summary,details"))return;if(e.pointerType!=="mouse"&&!e.target.closest(".grip"))return;const box=document.getElementById("mb").getBoundingClientRect(),r=pop.getBoundingClientRect();dg={dx:e.clientX-r.left,dy:e.clientY-r.top,box,w:r.width,h:r.height,sx:e.clientX,sy:e.clientY,on:false};pop.setPointerCapture(e.pointerId)});
-pop.addEventListener("pointermove",e=>{if(!dg)return;if(!dg.on&&Math.hypot(e.clientX-dg.sx,e.clientY-dg.sy)<5)return;if(!dg.on){dg.on=true;pop.classList.add("moved","dragging");pop.style.width=dg.w+"px"}const x=Math.max(0,Math.min(e.clientX-dg.box.left-dg.dx,dg.box.width-dg.w)),y=Math.max(0,Math.min(e.clientY-dg.box.top-dg.dy,dg.box.height-40));pop.style.left=x+"px";pop.style.top=y+"px";e.preventDefault()});
-const end=()=>{if(dg&&dg.on)pop.classList.remove("dragging");dg=null};pop.addEventListener("pointerup",end);pop.addEventListener("pointercancel",end)}
+/* drag a popover by its grip (or anywhere but its controls, with a mouse); shared by board and gov popovers */
+const dragPop=el=>{let dg=null;el.addEventListener("pointerdown",e=>{if(innerWidth<=820||e.button||e.target.closest("button,a,textarea,input,summary,details"))return;if(e.pointerType!=="mouse"&&!e.target.closest(".grip"))return;const box=document.getElementById("mb").getBoundingClientRect(),r=el.getBoundingClientRect();dg={dx:e.clientX-r.left,dy:e.clientY-r.top,box,w:r.width,h:r.height,sx:e.clientX,sy:e.clientY,on:false};el.setPointerCapture(e.pointerId)});
+el.addEventListener("pointermove",e=>{if(!dg)return;if(!dg.on&&Math.hypot(e.clientX-dg.sx,e.clientY-dg.sy)<5)return;if(!dg.on){dg.on=true;el.classList.add("moved","dragging");el.style.width=dg.w+"px"}const x=Math.max(0,Math.min(e.clientX-dg.box.left-dg.dx,dg.box.width-dg.w)),y=Math.max(0,Math.min(e.clientY-dg.box.top-dg.dy,dg.box.height-40));el.style.left=x+"px";el.style.top=y+"px";e.preventDefault()});
+const end=()=>{if(dg&&dg.on)el.classList.remove("dragging");dg=null};el.addEventListener("pointerup",end);el.addEventListener("pointercancel",end)};dragPop(pop);
 document.getElementById("side").addEventListener("click",e=>{if(e.target.closest("a"))return;const r=e.target.closest(".mt");if(r)select(+r.dataset.id,false)});
 
 st.mode="mtg";st.anchor=null;
@@ -730,23 +732,31 @@ const ro=new ResizeObserver(()=>{if(st.sel!==null)return;if(st.board)zoomBoard()
   const grp={},GM={};mapped.forEach(m=>{m.p=px([m.ll[1],m.ll[0]]);m.off=[0,0];m.gn=1;m.gk=m.ll.map(v=>v.toFixed(4)).join();(grp[m.gk]=grp[m.gk]||[]).push(m)});
   Object.values(grp).forEach(g=>{if(g.length<2)return;g.sort((a,b)=>a.d.localeCompare(b.d)||tm(a.t)-tm(b.t));g.forEach((m,i)=>{const a=i/g.length*2*Math.PI-Math.PI/2;m.gn=g.length;m.off=[Math.cos(a),Math.sin(a)]})});
   const gG=root.append("g").attr("class","govl").style("display","none");  /* last child of root: above the board pins and their touch targets */
-  const gT=gG.append("g"),gD2=gG.append("g");
+  const gT=gG.append("g"),gD2=gG.append("g"),gB=gG.append("g").attr("class","gcnt").style("pointer-events","none");
+  gB.selectAll("text").data(Object.values(grp).filter(g=>g.length>1).map(g=>g[0])).join("text").text(m=>m.gn);
   const D=1.2;  /* a diamond's half-diagonal is 1.2x a circle's radius, for about the same visual weight */
   const rad=m=>pr(m)+(cur===m?2.5:0);
-  const ctr=(m,k)=>{const G=m.gn>1?((GM[m.gk]||9)+1.5)/Math.sin(Math.PI/m.gn):0;return[m.p[0]+m.off[0]*G/k,m.p[1]+m.off[1]*G/k]};
+  /* a ring may push a diamond at most CAP map units (about 120 m) off its address; zoomed out further than that, the
+     group stacks on the address with a count, so nothing lands in the river. Clicking a stack zooms in until it spreads. */
+  const CAP=1.1,gpx=m=>((GM[m.gk]||9)+1.5)/Math.sin(Math.PI/m.gn),stk=(m,k)=>m.gn>1&&gpx(m)/k>CAP,
+   lead=m=>{const g=grp[m.gk];return g.includes(cur)?cur:g[0]},hid=(m,k)=>stk(m,k)&&lead(m)!==m;
+  const ctr=(m,k)=>{const G=m.gn>1&&!stk(m,k)?gpx(m):0;return[m.p[0]+m.off[0]*G/k,m.p[1]+m.off[1]*G/k]};
   function size(k){for(const g in GM)delete GM[g];mapped.forEach(m=>{if(m.gn>1)GM[m.gk]=Math.max(GM[m.gk]||0,rad(m)*D)});
    gD2.selectAll("path.gpin").attr("d",m=>{const[x,y]=ctr(m,k),r=rad(m)*D/k;return`M${x},${y-r}L${x+r},${y}L${x},${y+r}L${x-r},${y}Z`})
-    .attr("stroke-width",1.6/k).style("opacity",m=>cur&&cur!==m?0.3:1).classed("on",m=>cur===m);
-   gT.selectAll("circle").attr("cx",m=>ctr(m,k)[0]).attr("cy",m=>ctr(m,k)[1]).attr("r",m=>Math.max(rad(m)*D,22)/k);
+    .attr("stroke-width",1.6/k).style("opacity",m=>cur&&cur!==m?0.3:1).style("display",m=>hid(m,k)?"none":null).classed("on",m=>cur===m);
+   gB.selectAll("text").attr("x",m=>m.p[0]+rad(m)*D*0.75/k).attr("y",m=>m.p[1]-rad(m)*D*0.75/k).attr("font-size",11/k).attr("stroke-width",3/k)
+    .style("display",m=>stk(m,k)?null:"none").style("opacity",m=>cur&&!grp[m.gk].includes(cur)?0.3:1);
+   gT.selectAll("circle").style("display",m=>hid(m,k)?"none":null).attr("cx",m=>ctr(m,k)[0]).attr("cy",m=>ctr(m,k)[1]).attr("r",m=>Math.max(rad(m)*D,22)/k);
    gP.style("opacity",cur?0.3:null);place()}
   gD2.selectAll("path.gpin").data(mapped,m=>m.id).join("path").attr("class","gpin").on("click",(e,m)=>{e.stopPropagation();pick(m)})
    .sort((a,b)=>b.d.localeCompare(a.d)).append("title").text(m=>`${m.ag} · ${m.title} · ${fmtDay(m.d)}, ${m.t}`);
   if(COARSE.matches)gT.selectAll("circle").data(mapped).join("circle").attr("fill","transparent").style("cursor","pointer").on("click",(e,m)=>{e.stopPropagation();pick(m)});
+  dragPop(gp);
   zoom.on("zoom.gov",e=>size(e.transform.k));
   /* screen box of a meeting's ring (or its single diamond), like ringBox() for board pins */
   function box(m,t){const g=m.gn>1?grp[m.gk]:[m];let b=[1e9,1e9,-1e9,-1e9];g.forEach(d=>{const[x0,y0]=ctr(d,t.k),x=t.x+t.k*x0,y=t.y+t.k*y0,r=rad(d)*D;b=[Math.min(b[0],x-r),Math.min(b[1],y-r),Math.max(b[2],x+r),Math.max(b[3],y+r)]});return b}
   /* desktop placement scored like placePop(): right, left, below or above the ring; never over the ring, avoid controls, never cut off */
-  function place(){if(gp.hidden||!cur||innerWidth<=820){if(innerWidth<=820||!cur){gp.style.left="";gp.style.top=""}return}
+  function place(){if(gp.classList.contains("moved"))return;if(gp.hidden||!cur||innerWidth<=820){if(innerWidth<=820||!cur){gp.style.left="";gp.style.top=""}return}
    const t=d3.zoomTransform(svg.node()),mb=document.getElementById("mb"),W=mb.clientWidth,H=Math.min(mb.clientHeight,innerHeight-Math.max(0,mb.getBoundingClientRect().top)),pw=gp.offsetWidth,ph=gp.offsetHeight,
     R=box(cur,t),P=14,cx=(R[0]+R[2])/2,cy=(R[1]+R[3])/2,ob=[[R[0]-6,R[1]-6,R[2]+6,R[3]+6],...ovr()],
     cy0=v=>Math.max(8,Math.min(v,H-ph-8)),cx0=v=>Math.max(8,Math.min(v,W-pw-8)),
@@ -761,9 +771,12 @@ const ro=new ResizeObserver(()=>{if(st.sel!==null)return;if(st.board)zoomBoard()
    else{const pw=gp.offsetWidth,P=14,r=cl0(12-R[0],W-12-P-pw-R[2]),l=cl0(12+P+pw-R[0],W-12-R[2]);dx=Math.abs(r)<=Math.abs(l)?r:l;dy=cl0(T-R[1],H-12-R[3])}
    if(Math.abs(dx)>=1||Math.abs(dy)>=1)svg.transition().duration(DUR(350)).call(zoom.transform,d3.zoomIdentity.translate(t.x+dx,t.y+dy).scale(t.k))}
   const when=m=>`${esc(rel(m.d))} <span>${esc(m.t.replace(":00 "," "))}</span>`;
-  function show(html){if(!pop.hidden)closePop();gp.innerHTML=`<button type="button" class="x" aria-label="Close"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-x"/></svg></button>`+html;
+  function show(html){if(!pop.hidden)closePop();gp.classList.remove("moved");gp.style.left=gp.style.top=gp.style.width="";gp.innerHTML=`<button type="button" class="x" aria-label="Close"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-x"/></svg></button>`+html;
    gp.hidden=false;gp.scrollTop=0;gp.querySelector(".x").onclick=close;place();gp.querySelector("#gph")?.focus({preventScroll:true})}
-  function pick(m){if(cur===m&&!gp.hidden){close();return}open(m)}  /* a second click on the open pin closes it, as with board pins */
+  function pick(m){const n=svg.node(),t=d3.zoomTransform(n);
+   if(stk(m,t.k)&&!(cur===m&&!gp.hidden)){const k=Math.min(40,gpx(m)/CAP*1.08),W=n.clientWidth,H=n.clientHeight,cy=innerWidth<=820?H*0.3:H/2;
+    svg.transition().duration(DUR(450)).call(zoom.transform,d3.zoomIdentity.translate(W/2-k*m.p[0],cy-k*m.p[1]).scale(k));return}
+   if(cur===m&&!gp.hidden){close();return}open(m)}  /* a second click on the open pin closes it, as with board pins */  /* a second click on the open pin closes it, as with board pins */
   function open(m){cur=m;const where=m.online?"Online":[m.place,m.addr].filter(Boolean).map(esc).join(", ")||"Location in the notice";
    show(`<div class="grip"><div class="bar" style="background:var(--gov)"></div></div><p class="gag">${esc(m.ag)}</p><div class="when">${when(m)}</div><h3 id="gph" tabindex="-1">${esc(m.title)}</h3><p class="gloc">${where}</p>${m.sum?`<p class="gsum">${esc(m.sum)}</p>`:""}<div class="glinks"><a href="${esc(m.src)}" target="_blank" rel="noopener">City Record notice</a>${m.addr?`<a href="${mapUrl(m.addr)}" target="_blank" rel="noopener">Directions</a>`:""}</div>`);
    size(d3.zoomTransform(svg.node()).k);if(m.p)requestAnimationFrame(()=>fit(m))}
