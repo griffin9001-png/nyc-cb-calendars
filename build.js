@@ -29,5 +29,5 @@ fs.writeFileSync(path.join(out,'cal','index.html'),`<!doctype html><meta charset
 const site=path.join(__dirname,'site.html');
 if(fs.existsSync(site)){let h=fs.readFileSync(site,'utf8');const gc=(process.env.GOATCOUNTER_CODE||'').trim();
  if(gc)h=h.replace('<!--ANALYTICS-->',`<script data-goatcounter="https://${gc}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>`);
- fs.writeFileSync(path.join(out,'index.html'),h);fs.copyFileSync(path.join(__dirname,'data.js'),path.join(out,'data.js'));fs.copyFileSync(path.join(__dirname,'d3.min.js'),path.join(out,'d3.min.js'));fs.copyFileSync(path.join(__dirname,'geo.js'),path.join(out,'geo.js'));for(const f of ['hot_items.json']){const src=path.join(__dirname,'data',f);if(fs.existsSync(src))fs.copyFileSync(src,path.join(out,f))}}
+ fs.writeFileSync(path.join(out,'index.html'),h);fs.copyFileSync(path.join(__dirname,'data.js'),path.join(out,'data.js'));fs.copyFileSync(path.join(__dirname,'d3.min.js'),path.join(out,'d3.min.js'));fs.copyFileSync(path.join(__dirname,'geo.js'),path.join(out,'geo.js'));if(fs.existsSync(path.join(__dirname,'gov.js')))fs.copyFileSync(path.join(__dirname,'gov.js'),path.join(out,'gov.js'));for(const f of ['hot_items.json']){const src=path.join(__dirname,'data',f);if(fs.existsSync(src))fs.copyFileSync(src,path.join(out,f))}}
 console.log('built',idx.length,'feeds');

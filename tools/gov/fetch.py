@@ -17,7 +17,8 @@ NOTICE = "https://a856-cityrecord.nyc.gov/RequestDetail/{}"
 UA = {"User-Agent": "CommuniTea civic meeting finder (github.com/griffin9001-png/nyc-cb-calendars)"}
 
 # Agencies already covered by the community board layer.
-SKIP_AGENCIES = {"Community Boards"}
+SKIP_AGENCIES = {"Community Boards",
+                 "Board Meetings"}  # standing "meets twice monthly" boilerplate with no specific date
 
 # Agency -> (category code used by the app, short body label). Unknown agencies fall back to ("gov", agency name).
 AGENCY = {
@@ -82,8 +83,54 @@ def get_json(url, params=None):
 
 
 def text_of(h):
-    t = html.unescape(re.sub(r"<[^>]+>", " ", h or "")).replace("\u001a", "'")
-    return " ".join(t.split())
+    return clean(html.unescape(re.sub(r"<[^>]+>", " ", h or "")))
+
+
+def clean(s):
+    """Collapse whitespace (including non-breaking spaces) and fix the SUB character City Record uses for apostrophes."""
+    return " ".join((s or "").replace("\u001a", "'").split())
+
+
+SMALL = {"a", "an", "and", "at", "by", "for", "in", "of", "on", "or", "the", "to", "via"}
+KEEP_UP = {"NYC", "NYCHA", "CUNY", "MTA", "DOT", "PPB", "BSA", "LPC", "EEPC", "BERS", "TLC", "CCRB", "EDC", "DCAS", "HPD", "II", "III", "IV"}
+
+
+def tidy_title(t):
+    """Sentence-friendly case for titles printed in all capitals."""
+    t = clean(t)
+    if not t or t != t.upper():
+        return t
+    out = []
+    for i, w in enumerate(t.split()):
+        core = w.strip("(),.:;")
+        if core in KEEP_UP:
+            out.append(w)
+        elif i and core.lower() in SMALL:
+            out.append(w.lower())
+        else:
+            out.append(w.capitalize())
+    return " ".join(out)
+
+
+# "... in the Ceremonial Room on the 5th Floor of 90 Church Street, New York, New York 10007"
+STREET = r"(?:Street|St\.?|Avenue|Ave\.?|Broadway|Place|Plaza|Boulevard|Blvd\.?|Road|Rd\.?|Drive|Lane|Parkway|Way|Square|Slip)"
+ADDR_RE = re.compile(rf"\b(\d{{1,5}}(?:-\d{{1,4}})?\s+(?:(?:[NSEW]\.?|North|South|East|West)\s+)?(?:\d{{1,3}}(?:st|nd|rd|th)?\s+|[A-Z][A-Za-z']+\s+){{0,3}}{STREET})"
+                     rf"(?:,?\s+(?:New York|Brooklyn|Bronx|Queens|Staten Island|Long Island City|Jamaica|Flushing)(?:,\s*(?:New York|NY|N\.Y\.))?\s*(\d{{5}})?)?")
+NOT_VENUE = re.compile(r"(available for (public )?inspection|may be obtained|obtain(ed)? (a )?cop|mail(ed)? to|submit|office of|written comments)", re.I)
+
+
+def address_from_text(body):
+    """First street address in the notice that reads as the meeting place, not a mailing or inspection address."""
+    for m in ADDR_RE.finditer(body):
+        before = body[max(0, m.start() - 160):m.start()]
+        if NOT_VENUE.search(before):
+            continue
+        city = "New York"
+        cm = re.search(r"(Brooklyn|Bronx|Queens|Staten Island|Long Island City|Jamaica|Flushing)", m.group(0))
+        if cm:
+            city = cm.group(1)
+        return m.group(1), city, m.group(2) or ""
+    return None
 
 
 def fmt_time(h, m, ap):
@@ -157,18 +204,27 @@ def main():
             continue
         seen.add(key)
         cat, label = AGENCY.get(ag, ("gov", ag))
-        street = (r.get("street_address_1") or "").strip()
-        place = (r.get("building_name") or "").strip()
-        city, zc = (r.get("city") or "New York").strip(), (r.get("zip_code") or "").strip()
+        street = clean(r.get("street_address_1"))
+        street2 = clean(r.get("street_address_2"))
+        place = clean(r.get("building_name"))
+        city, zc = clean(r.get("city")) or "New York", clean(r.get("zip_code"))
         online = not street and bool(ONLINE_RE.search(body))
+        if not street and not online:
+            a = address_from_text(body)
+            if a:
+                street, city, zc = a[0], a[1], a[2] or zc
         ll = geocode(f"{street}, {city}, NY {zc}".strip(), cache) if street else None
+        title = tidy_title(r.get("short_title", ""))
         out.append({
             "id": r["request_id"], "ag": label, "cat": cat, "kind": r.get("type_of_notice_description", ""),
-            "title": " ".join(r.get("short_title", "").split()), "d": w[0], "t": w[1],
-            "place": place, "addr": ", ".join(x for x in [street, (r.get("street_address_2") or "").strip(), f"{city}, NY {zc}".strip()] if x) if street else "",
-            "ll": ll, "online": online, "sum": summary(body), "src": NOTICE.format(r["request_id"]),
+            "title": title, "d": w[0], "t": w[1],
+            "place": place, "addr": ", ".join(x for x in [street, street2, f"{city}, NY {zc}".strip()] if x) if street else "",
+            "ll": ll, "online": online, "sum": summary(body) if body else "", "src": NOTICE.format(r["request_id"]),
         })
-    out.sort(key=lambda m: (m["d"], m["t"]))
+    def mins(t):
+        m = re.match(r"(\d+):(\d\d) ([AP])M", t)
+        return (int(m.group(1)) % 12 + (12 if m.group(3) == "P" else 0)) * 60 + int(m.group(2)) if m else 24 * 60
+    out.sort(key=lambda m: (m["d"], mins(m["t"])))
     json.dump(cache, open(CACHE, "w"), indent=0, sort_keys=True)
     with open(OUT, "w") as f:
         f.write("/* Other NYC government public meetings and hearings, from City Record Online. Generated by tools/gov/fetch.py; do not edit. */\n")
