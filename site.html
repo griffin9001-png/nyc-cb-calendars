@@ -723,10 +723,20 @@ const ro=new ResizeObserver(()=>{if(st.sel!==null)return;if(st.board)zoomBoard()
 /* Government meetings layer (gov-layer preview): City Record hearings and meetings from gov.js, drawn as diamonds
    that follow the board pins' rules: size by how soon (pr), same-address meetings on a ring sorted by date, the
    selected pin grows and everything else fades, the popover picks the side that keeps the ring and the map controls
-   clear, and the map pans only as far as needed. Independent of the topic, ZIP and board filters for now. */
+   clear, and the map pans only as far as needed. Each meeting gets topics from its agency plus the topic words in its title and notice, so the topic filter fades the
+   ones that don't match, as it does board pins. The distance and board filters don't apply: these are citywide. */
 {const G=(Array.isArray(window.GOV)?window.GOV:(typeof GOV!=="undefined"?GOV:[])).filter(m=>m&&m.d>=TODAY),btn=document.getElementById("govt"),gp=document.getElementById("gpop");
  if(G.length){btn.hidden=false;
-  let on=false,cur=null;try{on=localStorage.getItem("govLayer")==="1"}catch(_){}
+  let on=true,cur=null;try{const v=localStorage.getItem("govLayer");if(v!==null)on=v==="1"}catch(_){}
+  /* agency -> topics; GNONE marks internal business (pension boards, procurement, civil service rules) that has no topic */
+  const GTOP=[[/city planning|standards and appeals/i,["build"]],[/landmarks/i,["historic"]],[/design commission|cultural affairs/i,["arts"]],[/nycha|housing|rent guidelines/i,["housing"]],
+   [/transportation|taxi|\bmta\b/i,["streets"]],[/dining out|sidewalk caf/i,["bars"]],[/\bparks\b/i,["parks"]],[/environmental protection|climate|resiliency/i,["env"]],[/sanitation/i,["clean"]],
+   [/police|fire dep|correction|civilian complaint/i,["safety"]],[/small business|economic development|consumer and worker|cannabis/i,["biz"]],[/education|\bcuny\b|library/i,["kids"]],
+   [/health|aging|homeless|social services|veterans/i,["health"]]],GNONE=/retirement|pension|procurement|equal employment|civil service|appropriations|investigator/i;
+  G.forEach(m=>{const s=new Set();if(!GNONE.test(m.ag+" "+m.title)){GTOP.forEach(([r,ids])=>{if(r.test(m.ag+" "+m.title))ids.forEach(i=>s.add(i))});
+   const h=(m.title+" "+(m.sum||"")).replace(ADDR," ").replace(NAMED," ").toLowerCase().replace(PLACES," ");  /* same cleanup as topicsOf: street names are not topics */
+   INTERESTS.forEach(i=>{if(IRX[i.id].test(h))s.add(i.id)})}m.tops=INTERESTS.filter(i=>s.has(i.id))});
+  const gfit=m=>!ints.size||m.tops.some(i=>ints.has(i.id));
   const mapped=G.filter(m=>Array.isArray(m.ll)),other=G.filter(m=>!Array.isArray(m.ll));
   /* same grouping as the board pins: 4-decimal address key, ring sorted by date, first meeting at 12 o'clock */
   const grp={},GM={};mapped.forEach(m=>{m.p=px([m.ll[1],m.ll[0]]);m.off=[0,0];m.gn=1;m.gk=m.ll.map(v=>v.toFixed(4)).join();(grp[m.gk]=grp[m.gk]||[]).push(m)});
@@ -743,7 +753,7 @@ const ro=new ResizeObserver(()=>{if(st.sel!==null)return;if(st.board)zoomBoard()
   const ctr=(m,k)=>{const G=m.gn>1&&!stk(m,k)?gpx(m):0;return[m.p[0]+m.off[0]*G/k,m.p[1]+m.off[1]*G/k]};
   function size(k){for(const g in GM)delete GM[g];mapped.forEach(m=>{if(m.gn>1)GM[m.gk]=Math.max(GM[m.gk]||0,rad(m)*D)});
    gD2.selectAll("path.gpin").attr("d",m=>{const[x,y]=ctr(m,k),r=rad(m)*D/k;return`M${x},${y-r}L${x+r},${y}L${x},${y+r}L${x-r},${y}Z`})
-    .attr("stroke-width",1.6/k).style("opacity",m=>cur&&cur!==m?0.3:1).style("display",m=>hid(m,k)?"none":null).classed("on",m=>cur===m);
+    .attr("stroke-width",1.6/k).style("opacity",m=>cur&&cur!==m?0.3:gfit(m)?1:0.25).style("display",m=>hid(m,k)?"none":null).classed("on",m=>cur===m);
    gB.selectAll("text").attr("x",m=>m.p[0]+rad(m)*D*0.75/k).attr("y",m=>m.p[1]-rad(m)*D*0.75/k).attr("font-size",11/k).attr("stroke-width",3/k)
     .style("display",m=>stk(m,k)?null:"none").style("opacity",m=>cur&&!grp[m.gk].includes(cur)?0.3:1);
    gT.selectAll("circle").style("display",m=>hid(m,k)?"none":null).attr("cx",m=>ctr(m,k)[0]).attr("cy",m=>ctr(m,k)[1]).attr("r",m=>Math.max(rad(m)*D,22)/k);
@@ -778,14 +788,14 @@ const ro=new ResizeObserver(()=>{if(st.sel!==null)return;if(st.board)zoomBoard()
     svg.transition().duration(DUR(450)).call(zoom.transform,d3.zoomIdentity.translate(W/2-k*m.p[0],cy-k*m.p[1]).scale(k));return}
    if(cur===m&&!gp.hidden){close();return}open(m)}  /* a second click on the open pin closes it, as with board pins */  /* a second click on the open pin closes it, as with board pins */
   function open(m){cur=m;const where=m.online?"Online":[m.place,m.addr].filter(Boolean).map(esc).join(", ")||"Location in the notice";
-   show(`<div class="grip"><div class="bar" style="background:var(--gov)"></div></div><p class="gag">${esc(m.ag)}</p><div class="when">${when(m)}</div><h3 id="gph" tabindex="-1">${esc(m.title)}</h3><p class="gloc">${where}</p>${m.sum?`<p class="gsum">${esc(m.sum)}</p>`:""}<div class="glinks"><a href="${esc(m.src)}" target="_blank" rel="noopener">City Record notice</a>${m.addr?`<a href="${mapUrl(m.addr)}" target="_blank" rel="noopener">Directions</a>`:""}</div>`);
+   show(`<div class="grip"><div class="bar" style="background:var(--gov)"></div></div><p class="gag">${esc(m.ag)}</p><div class="when">${when(m)}</div><h3 id="gph" tabindex="-1">${esc(m.title)}</h3>${m.tops.length?`<div class="ptop">${m.tops.map(i=>`<span class="pt tc-${i.id}${ints.has(i.id)?" on":""}" role="img" title="${esc(i.l)}" aria-label="${esc(i.l)}">${ic(ICO[i.id])}</span>`).join("")}</div>`:""}<p class="gloc">${where}</p>${m.sum?`<p class="gsum">${esc(m.sum)}</p>`:""}<div class="glinks"><a href="${esc(m.src)}" target="_blank" rel="noopener">City Record notice</a>${m.addr?`<a href="${mapUrl(m.addr)}" target="_blank" rel="noopener">Directions</a>`:""}</div>`);
    size(d3.zoomTransform(svg.node()).k);if(m.p)requestAnimationFrame(()=>fit(m))}
   function list(){cur=null;size(d3.zoomTransform(svg.node()).k);
-   show(`<p class="gag">Government meetings</p><h3 id="gph" tabindex="-1">${other.length} online or without an address</h3><ul class="glist">${other.map(m=>`<li><b>${esc(m.title)}</b><span>${esc(m.ag)} · ${esc(rel(m.d))}, ${esc(m.t)}${m.online?" · Online":""}</span><br><a href="${esc(m.src)}" target="_blank" rel="noopener">City Record notice</a></li>`).join("")}</ul>`)}
+   show(`<p class="gag">Government meetings</p><h3 id="gph" tabindex="-1">${other.filter(gfit).length} online or without an address</h3><ul class="glist">${other.filter(gfit).map(m=>`<li><b>${esc(m.title)}</b><span>${esc(m.ag)} · ${esc(rel(m.d))}, ${esc(m.t)}${m.online?" · Online":""}</span><br><a href="${esc(m.src)}" target="_blank" rel="noopener">City Record notice</a></li>`).join("")}</ul>`)}
   function close(){if(gp.hidden)return;gp.hidden=true;cur=null;size(d3.zoomTransform(svg.node()).k)}
   function apply(){btn.setAttribute("aria-pressed",on);gG.style("display",on?null:"none");if(!on)close();render()}
   btn.onclick=()=>{on=!on;try{localStorage.setItem("govLayer",on?"1":"0")}catch(_){}apply()};
-  window.govKey=L=>{if(!on)return;L.push(`<span class="dia"></span>Government meetings`);if(other.length)L.push(`<button type="button" class="gkey" id="gkey">+${other.length} online or without an address</button>`)};
+  window.govKey=L=>{if(!on)return;size(d3.zoomTransform(svg.node()).k);const n=other.filter(gfit).length;L.push(`<span class="dia"></span>Government meetings`);if(n)L.push(`<button type="button" class="gkey" id="gkey">+${n} online or without an address</button>`)};
   document.getElementById("lg").addEventListener("click",e=>{if(e.target.closest("#gkey"))list()});
   svg.on("click.gov",()=>close());
   document.addEventListener("keydown",e=>{if(e.key==="Escape")close()});
