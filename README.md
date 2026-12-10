@@ -1,6 +1,6 @@
 # NYC community board calendar feeds
 
-Subscribable calendar (.ics) feeds, one per community board, for the "NYCivic Engagement" page.
+Subscribable calendar (.ics) feeds, one per community board, for the "CommuniTea" page.
 
 - `data.js` holds the meeting data (copied from the page's data file each week).
 - `node build.js` writes `public/cal/<BoroCD>.ics` (e.g. `301.ics` for Brooklyn CB1) and `public/index.html`.
