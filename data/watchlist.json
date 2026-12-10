@@ -1,4 +1,60 @@
 {
- "generated_at": "2026-12-08T19:54:36Z",
- "items": []
+ "generated_at": "2026-12-10T01:29:32Z",
+ "items": [
+  {
+   "term": "forest park",
+   "district_guess": "BX12",
+   "signal_count_7d": 70,
+   "first_seen": "2026-12-03T13:49:56.040Z",
+   "sample_links": [
+    "https://bsky.app/profile/starlinechicago.bsky.social/post/3n46hsa42is24",
+    "https://qns.com/2026/12/loss-sylvia-hack-cb-9/",
+    "https://qns.com/2026/12/q53-bus-rider-attack-rob-damage-woodhaven/"
+   ]
+  },
+  {
+   "term": "atlantic ave",
+   "district_guess": "MN5",
+   "signal_count_7d": 11,
+   "first_seen": "2026-12-03T15:44:03.362Z",
+   "sample_links": [
+    "https://bsky.app/profile/stacos.bsky.social/post/3n3zcu6k4ws2v",
+    "https://bsky.app/profile/girlfriend.bsky.social/post/3n3zuxtquk22r",
+    "https://bsky.app/profile/besteatsnyc.bsky.social/post/3n464vvva7b2i"
+   ]
+  },
+  {
+   "term": "riverside park",
+   "district_guess": "MN7",
+   "signal_count_7d": 10,
+   "first_seen": "2026-12-03T18:40:42.664Z",
+   "sample_links": [
+    "https://bsky.app/profile/armyvet2.bsky.social/post/3n44lkxrsh22s",
+    "https://bsky.app/profile/armyvet2.bsky.social/post/3n44lpbp32k2s",
+    "https://bsky.app/profile/theiolaregister.bsky.social/post/3n46et5534o2x"
+   ]
+  },
+  {
+   "term": "tompkins square park",
+   "district_guess": "MN3",
+   "signal_count_7d": 7,
+   "first_seen": "2026-12-04T01:00:00Z",
+   "sample_links": [
+    "http://evgrieve.com/2026/12/at-35th-edition-of-tompkins-square.html",
+    "http://evgrieve.com/2026/12/from-tompkins-square-park-to-stage-at.html",
+    "https://citylimits.org/encampment-sweeps-are-sticking-around-in-mamdanis-street-homelessness-plan/"
+   ]
+  },
+  {
+   "term": "kings plaza",
+   "district_guess": "BK14",
+   "signal_count_7d": 5,
+   "first_seen": "2026-12-06T20:12:55Z",
+   "sample_links": [
+    "https://eldiariony.com/2026/12/07/arrestan-a-hombre-acusado-de-golpear-a-bebe-de-1-ano-en-un-centro-comercial-de-brooklyn/",
+    "https://canarsiecourier.com/arrest-made-in-vicious-attack-on-toddler-at-kings-plaza-mall/?utm_source=rss&utm_medium=rss&utm_campaign=arrest-made-in-vicious-attack-on-toddler-at-kings-plaza-mall",
+    "https://www.brooklynpaper.com/kings-plaza-one-year-old-baby-punch/"
+   ]
+  }
+ ]
 }
