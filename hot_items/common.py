@@ -12,7 +12,7 @@ CONFIG = os.path.join(ROOT, "config")
 STATE = os.path.join(ROOT, "state")
 DATA = os.path.join(REPO, "data")
 NY = ZoneInfo("America/New_York")
-UA = "NYCivicHotItems/1.0 (+https://nyc-cb-calendars.onrender.com/about-bot; github.com/griffin9001-png/nyc-cb-calendars)"
+UA = "NYCivicHotItems/1.0 (+https://communitea-nyc.com/about-bot; github.com/griffin9001-png/nyc-cb-calendars)"
 BORO = {1: "MN", 2: "BX", 3: "BK", 4: "QN", 5: "SI"}
 BORO_NAME = {1: "Manhattan", 2: "Bronx", 3: "Brooklyn", 4: "Queens", 5: "Staten Island"}
 
