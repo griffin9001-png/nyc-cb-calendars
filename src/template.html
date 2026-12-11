@@ -546,12 +546,10 @@ const ct=document.getElementById("chgt");if(ct)ct.onclick=()=>document.getElemen
  drawRad();hits();
  {const n=new Set(SUBS.filter(x=>visible(x.m)&&!x.s.area).map(x=>x.m.id)).size,b=document.querySelector('.mode [data-m="subj"]');document.getElementById("sjc").textContent=`(${n})`;b.setAttribute("aria-disabled",n?"false":"true");b.title=n?"":"No mapped places for the meetings in this search";if(!n&&st.mode==="subj"){st.mode="mtg";document.querySelectorAll(".mode button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.m==="mtg"));queueMicrotask(render)}}
  {const dot=(c,s,o)=>`<span class="dot" style="background:${c}${s?`;width:${s}px;height:${s}px`:""}${o?`;opacity:${o}`:""}"></span>`,sw=st=>`<span class="dot" style="border-radius:3px;${st}"></span>`,
-   L=[dot("var(--acc)")+"Community board meetings",dot("var(--tp)")+"On your topics",dot("var(--pin)")+"Other meetings, when you pick topics",dot("var(--mute)",0,.35)+"Faded: outside your search or another board",
+   L=[dot("var(--acc)")+"Community board meetings",dot("var(--tp)")+"On your topics",dot("var(--pin)")+"Other meetings",
    dot("var(--mute)",14)+dot("var(--mute)",8)+"Bigger = sooner",`<span class="lgb" aria-hidden="true">${ic("trend")}</span>Trending`,
-   `<span class="dia" aria-hidden="true"></span>Government meetings, shown citywide`,`<span class="lgn" aria-hidden="true">4</span>Meetings at one address; click to spread`,
-   `<span class="lgr" aria-hidden="true"></span>Your ZIP and search distance`,sw("background:color-mix(in srgb,var(--acc) 14%,transparent);border:1px solid var(--acc)")+"Your community board's area",
-   sw("background:var(--park);border:1px solid light-dark(#b5d6a8,#2a5240)")+"Parks and playgrounds",sw("background:color-mix(in srgb,var(--tp) 30%,transparent);border:1.5px solid var(--tp)")+"Places on an agenda (What's discussed)"];
-  const gk=window.govKey?window.govKey():"";document.getElementById("lg").innerHTML="<b>Map key</b>"+L.map(x=>`<div class="lg">${x}</div>`).join("")+(gk?`<div class="lg">${gk}</div>`:"")}
+   `<span class="dia" aria-hidden="true"></span>Government meetings`,`<span class="lgn" aria-hidden="true">4</span>Meetings at one address`];
+  if(window.govKey)window.govKey();document.getElementById("lg").innerHTML="<b>Map key</b>"+L.map(x=>`<div class="lg">${x}</div>`).join("")}
 }
 function tm(t){const m=/(\d+):(\d+) (AM|PM)/.exec(t);if(!m)return 9999;return(+m[1]%12+(m[3]==="PM"?12:0))*60+ +m[2]}
 const pop=document.getElementById("pop");
@@ -762,10 +760,10 @@ const ro=new ResizeObserver(()=>{if(st.sel!==null)return;if(st.board)zoomBoard()
   /* agency -> topics; GNONE marks internal business (pension boards, procurement, civil service rules) that has no topic */
   const GTOP=[[/city planning|standards and appeals/i,["build"]],[/landmarks/i,["historic"]],[/design commission|cultural affairs/i,["arts"]],[/nycha|housing|rent guidelines/i,["housing"]],
    [/transportation|taxi|\bmta\b/i,["streets"]],[/dining out|sidewalk caf/i,["bars"]],[/\bparks\b/i,["parks"]],[/environmental protection|climate|resiliency/i,["env"]],[/sanitation/i,["clean"]],
-   [/police|fire dep|correction|civilian complaint/i,["safety"]],[/small business|economic development|consumer and worker|cannabis/i,["biz"]],[/education|\bcuny\b|library/i,["kids"]],
+   [/police|fire dep|correction|civilian complaint/i,["safety"]],[/small business|economic development|consumer and worker|cannabis|workforce/i,["biz"]],[/education|\bcuny\b|library/i,["kids"]],
    [/health|aging|homeless|social services|veterans/i,["health"]]],GNONE=/retirement|pension|procurement|equal employment|civil service|appropriations|investigator/i;
-  G.forEach(m=>{const s=new Set();if(!GNONE.test(m.ag+" "+m.title)){GTOP.forEach(([r,ids])=>{if(r.test(m.ag+" "+m.title))ids.forEach(i=>s.add(i))});
-   const h=(m.title+" "+(m.sum||"")).replace(ADDR," ").replace(NAMED," ").toLowerCase().replace(PLACES," ");  /* same cleanup as topicsOf: street names are not topics */
+  G.forEach(m=>{const s=new Set();if(!GNONE.test(m.ag+" "+m.title+" "+(m.txt||"").slice(0,400))){GTOP.forEach(([r,ids])=>{if(r.test(m.ag+" "+m.title))ids.forEach(i=>s.add(i))});
+   const h=(m.txt!=null?m.txt:m.title+" "+(m.sum||"")).replace(ADDR," ").replace(NAMED," ").toLowerCase().replace(PLACES," ");  /* same cleanup as topicsOf: street names are not topics */
    INTERESTS.forEach(i=>{if(IRX[i.id].test(h))s.add(i.id)})}m.tops=INTERESTS.filter(i=>s.has(i.id))});
   const gfit=m=>!ints.size||m.tops.some(i=>ints.has(i.id));
   G.forEach(m=>m.gov=true);const mapped=G.filter(m=>Array.isArray(m.ll)),other=G.filter(m=>!Array.isArray(m.ll));

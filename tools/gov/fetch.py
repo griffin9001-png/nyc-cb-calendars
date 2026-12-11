@@ -176,6 +176,23 @@ def geocode(q, cache):
     return ll
 
 
+NOISE = re.compile(r"accommodat|wheelchair|accessib|interpret|testimony|testify|livestream|youtube|microsoft teams|zoom|webex|"
+                   r"phone|conference id|e-?mail|register|sign-?up|website|braille|captioning|occupancy|arrive early|rsvp|security|photo id|entry", re.I)
+
+
+def topic_text(body, ag=""):
+    """The notice's agenda wording for topic matching: no links, no attendance or accessibility instructions, and no
+    agency names (a lease "for the Department of Parks and Recreation" is not a parks item)."""
+    t = re.sub(r"https?://\S+|www\.\S+|\S+@\S+", " ", body)
+    t = " ".join(x for x in re.split(r"(?<=[.;])\s+", t) if not NOISE.search(x))
+    t = re.sub(r"\b(?:Department|Dept\.?|Office|Mayor's Office) (?:of|for) (?:the )?[A-Z][\w']*(?:,? (?:and |& )?[A-Z][\w']*)*", " ", t)
+    for name in {ag, AGENCY.get(ag, ("", ""))[1]} - {""}:
+        t = re.sub(re.escape(name), " ", t, flags=re.I)  # "Workforce Development Board" is not a building item
+    t = ADDR_RE.sub(" ", t)  # street addresses ("1 Tennis Place") are not topics
+    t = re.sub(r"\bthe building located at\b", " ", t, flags=re.I)
+    return clean(t)[:6000]
+
+
 def summary(body, limit=260):
     s = re.sub(r"^NOTICE IS HEREBY GIVEN,?( PURSUANT TO LAW,?)?( THAT)?\s*", "", body, flags=re.I)
     return s if len(s) <= limit else s[:limit].rsplit(" ", 1)[0] + "…"
@@ -318,7 +335,7 @@ def main():
             "id": r["request_id"], "ag": label, "cat": cat, "kind": r.get("type_of_notice_description", ""),
             "title": title, "d": w[0], "t": w[1],
             "place": place, "addr": ", ".join(x for x in [street, street2, f"{city}, NY {zc}".strip()] if x) if street else "",
-            "ll": ll, "online": online, "sum": summary(body) if body else "", "src": NOTICE.format(r["request_id"]),
+            "ll": ll, "online": online, "sum": summary(body) if body else "", "txt": topic_text(title + ". " + body, ag), "src": NOTICE.format(r["request_id"]),
         })
     def mins(t):
         m = re.match(r"(\d+):(\d\d) ([AP])M", t)
