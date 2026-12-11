@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>if(/\.onrender\.com$/.test(location.hostname))location.replace("https://www.communitea-nyc.com/tea/"+location.search+location.hash)</script>
+<link rel="canonical" href="https://www.communitea-nyc.com/tea/">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script>try{const v=localStorage.getItem("cbt");if(v==="light"||v==="dark")document.documentElement.dataset.theme=v}catch(_){}</script>
+<title>The tea · CommuniTea</title>
+<meta name="description" content="What's been in the local news this month near your NYC community board, sorted by topic, so you can bring it up at your next meeting.">
+<meta property="og:title" content="The tea · CommuniTea">
+<meta property="og:description" content="This month's local news by community board and topic.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* Shared with the meetings page (copied in by build.py): colours, type, header, tabs, topic hues. */
+:root{color-scheme:light dark;--sea:light-dark(#bfe3ee,#0d1c24);--land:light-dark(#fbfbf2,#16303b);--land2:light-dark(#ecebdd,#112630);--line:light-dark(#a8551b,#c98a5a);--ink:light-dark(#13242e,#e7eef1);--mute:light-dark(#4c5c64,#9fb2ba);--card:light-dark(#ffffff,#122631);--hi:light-dark(#dce6f5,#1d3a5c);--park:light-dark(#d9ecd2,#1d3a2c);--acc:light-dark(#003884,#8FB0FF);--ring:light-dark(#ffffff,#e7eef1);--st:light-dark(#d9cdb8,#2c4a57);--hwy:light-dark(#e3b27a,#6b5a3c)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--sea);color:var(--ink);font:1rem/1.5 Overpass,system-ui,sans-serif;overflow-x:clip}
+h1{font-weight:800;font-size:clamp(1.75rem,4.4vw,2.875rem);line-height:1.05;margin:0 0 6px;text-wrap:balance}
+.sub{color:var(--mute);margin:0;font-size:0.9375rem}
+.fld{display:flex;flex-direction:column;gap:4px;font-size:0.8125rem;color:var(--mute)}
+select{font:inherit;font-size:1rem;height:44px;padding:0 10px;border:1.5px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+input[type=text]{font:inherit;font-size:1rem;height:44px;padding:0 12px;border:1.5px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);width:150px}
+button{font:inherit;font-size:0.9375rem;min-height:44px;padding:0 14px;border-radius:8px;border:1.5px solid var(--ink);background:var(--ink);color:var(--card);cursor:pointer;font-weight:600}
+button.ghost{background:transparent;color:var(--ink)}
+button:focus-visible,input:focus-visible,.mtb:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+*{transition:none!important}
+.ic{width:1em;height:1em;flex:none;stroke:currentColor;fill:none}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+h1 .nyc{color:light-dark(#003884,#8FB0FF)}
+#home{display:inline-flex;align-items:center}.tea{width:.92em;height:.92em;flex:none;margin-left:.1em;color:light-dark(#003884,#8FB0FF);fill:none;stroke:currentColor;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round;transform:translateY(-.04em)}
+.top h1{margin:0;white-space:nowrap;transform-origin:left center;transition:transform .2s ease;will-change:transform}
+.top h1 a{color:inherit;text-decoration:none}
+body.scrolled .top{border-bottom-color:var(--line)}
+body.scrolled .top h1{transform:scale(.55)}
+.tc-rec,.pt.tc-rec{color:light-dark(#c2410c,#fb923c)}.tc-parks,.pt.tc-parks{color:light-dark(#15803d,#4ade80)}.tc-streets,.pt.tc-streets{color:light-dark(#1d4ed8,#7aa7ff)}.tc-housing,.pt.tc-housing{color:light-dark(#a21caf,#e879f9)}.tc-build,.pt.tc-build{color:light-dark(#a16207,#eab308)}.tc-historic,.pt.tc-historic{color:light-dark(#92400e,#d9a066)}.tc-env,.pt.tc-env{color:light-dark(#0f766e,#2dd4bf)}.tc-clean,.pt.tc-clean{color:light-dark(#57534e,#b8b2ad)}.tc-safety,.pt.tc-safety{color:light-dark(#b91c1c,#f87171)}.tc-bars,.pt.tc-bars{color:light-dark(#7e22ce,#c084fc)}.tc-biz,.pt.tc-biz{color:light-dark(#4338ca,#a5b4fc)}.tc-arts,.pt.tc-arts{color:light-dark(#be185d,#f472b6)}.tc-kids,.pt.tc-kids{color:light-dark(#0369a1,#38bdf8)}.tc-health,.pt.tc-health{color:light-dark(#0e7490,#22d3ee)}.tc-civic,.pt.tc-civic{color:light-dark(#4d7c0f,#a3e635)}
+.tabs{display:flex;gap:4px;margin-left:clamp(10px,3vw,28px)}.tabs a{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:999px;color:var(--ink);text-decoration:none;font-weight:700;font-size:.9375rem;white-space:nowrap}.tabs a:hover{background:color-mix(in srgb,var(--ink) 8%,transparent)}.tabs a[aria-current=page]{background:var(--ink);color:var(--card)}
+.tabs a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media(max-width:600px){.tabs{margin-left:6px;gap:0}.tabs a{padding:0 9px;font-size:.8125rem;min-height:36px}.top h1{font-size:1.375rem}}
+.thm{margin-left:auto;flex:none;width:44px;min-height:44px;padding:0;display:grid;place-items:center;border-radius:50%;background:var(--card);color:var(--ink);border:1.5px solid var(--line)}.thm .ic{width:20px;height:20px}
+.top{position:sticky;top:0;z-index:25;background:color-mix(in srgb,var(--sea) 94%,transparent);backdrop-filter:blur(6px);padding:0 max(4vw,16px);height:var(--th);display:flex;align-items:center;border-bottom:1px solid transparent;transition:border-color .2s}
+/* The tea page */
+:root{--th:64px}
+@media(max-width:600px){:root{--th:52px}}
+a{color:var(--acc)}
+.lede{padding:14px max(4vw,16px) 6px;max-width:80ch}
+.lede h2{font-weight:800;font-size:clamp(1.5rem,3.4vw,2.25rem);line-height:1.1;margin:0 0 6px}
+.lede p{margin:0 0 4px;font-size:clamp(1rem,1.5vw,1.0625rem)}
+.find{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:flex-end;padding:8px max(4vw,16px) 4px}
+.find select{max-width:min(100%,340px)}
+.zerr{margin:4px 0 0;color:light-dark(#b42318,#ff8f80);font-size:.875rem}
+.chips{display:flex;flex-wrap:wrap;gap:6px;padding:10px max(4vw,16px) 12px}
+.chip{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 12px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font-weight:600;font-size:.875rem}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--card);border-color:var(--ink)}
+.chip .ic{width:16px;height:16px}
+.chip .n{font-weight:400;opacity:.75}
+.vt{display:none}
+.wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);border-top:2px solid var(--line)}
+.side{background:var(--land);padding:18px max(3vw,16px) 28px;min-height:60vh}
+.mapbox{position:sticky;top:var(--th);height:calc(100svh - var(--th));background:var(--sea)}
+.mapbox svg{width:100%;height:100%;display:block;cursor:grab;touch-action:none}
+.dist{stroke:var(--line);stroke-width:.8;vector-effect:non-scaling-stroke;cursor:pointer;transition:fill .15s}
+.dist.joint{cursor:default}
+.dist.sel{stroke:var(--ink);stroke-width:2.6}
+.dist:hover:not(.joint){stroke:var(--ink);stroke-width:1.6}
+.dlbl{font-size:10px;font-weight:700;fill:var(--ink);paint-order:stroke;stroke:var(--land);stroke-width:2.5px;pointer-events:none;text-anchor:middle}
+.key{position:absolute;left:12px;bottom:12px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:.8125rem;display:flex;align-items:center;gap:8px}
+.key i{display:inline-block;width:72px;height:10px;border-radius:3px;background:linear-gradient(90deg,var(--land),var(--acc))}
+.bh{margin:0 0 2px;font-weight:800;font-size:clamp(1.25rem,2.6vw,1.625rem);line-height:1.15}
+.bn{margin:0 0 10px;color:var(--mute)}
+.nxt{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;margin:0 0 16px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card)}
+.nxt b{font-weight:700}
+.items{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.it{background:var(--card);border:1px solid color-mix(in srgb,var(--line) 45%,transparent);border-radius:10px;padding:12px 14px}
+.it .tp{display:flex;align-items:center;gap:6px;font-size:.8125rem;font-weight:700;margin:0 0 2px}
+.it .tp .ic{width:16px;height:16px}
+.it h3{margin:0 0 4px;font-size:1.0625rem;line-height:1.3}
+.it p.s{margin:0 0 6px}
+.it .src{margin:0;font-size:.8125rem;color:var(--mute)}
+.it .src a{color:inherit}
+.none{color:var(--mute)}
+.ov{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.ov button{width:100%;text-align:left;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;align-items:baseline;background:var(--card);color:var(--ink);border:1px solid color-mix(in srgb,var(--line) 45%,transparent);border-radius:10px;padding:10px 12px;font-weight:400;min-height:0}
+.ov b{font-weight:700}
+.ov .c{color:var(--mute);font-size:.8125rem}
+.ov .hh{grid-column:1/-1;color:var(--mute);font-size:.875rem}
+.city{padding:22px max(4vw,16px) 30px;border-top:2px solid var(--line);background:var(--land2)}
+.city h2{margin:0 0 4px;font-weight:800;font-size:clamp(1.25rem,2.6vw,1.625rem)}
+.city .items{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.foot{padding:16px max(4vw,16px) 40px;color:var(--mute);font-size:.875rem;max-width:90ch}
+.lnk{background:none;border:0;color:var(--acc);padding:0;min-height:0;font-weight:600;text-decoration:underline;cursor:pointer}
+@media(max-width:820px){
+.vt{display:flex;position:sticky;top:var(--th);z-index:20;gap:8px;padding:8px max(4vw,16px);background:var(--sea);border-top:1px solid var(--line)}
+.vt button{flex:1;background:transparent;color:var(--ink);border-radius:999px}
+.vt button[aria-pressed=true]{background:var(--ink);color:var(--card)}
+.wrap{grid-template-columns:minmax(0,1fr)}
+.wrap[data-v=list] .mapbox{display:none}
+.wrap[data-v=map] .side{display:none}
+.mapbox{position:relative;top:0;height:calc(100svh - var(--th) - 57px)}
+}
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true"><!-- Lucide icons, ISC license, lucide.dev --><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><symbol id="i-trend" viewBox="0 0 24 24"><path d="M16 7h6v6"/><path d="m22 7-8.5 8.5-5-5L2 17"/></symbol><symbol id="i-football" viewBox="0 0 24 24"><path d="m12 7.055-4.703 3.417-2.905-.944" /><path d="m15.651 21.312 1.051-2.84-1.795-2.471 1.797-5.53L12 7.056V4" /><path d="m16.702 18.472 3.026-.122" /><path d="m16.704 10.472 2.905-.944.819-2.915" /><path d="m19.609 9.528 2.376 1.877" /><path d="m3.573 6.612.819 2.916-2.376 1.877" /><path d="M7.297 10.472 9.094 16h5.813" /><path d="m8.35 21.312-1.052-2.84-3.026-.122" /><path d="m9.094 16-1.796 2.472" /><path d="M9.48 2.32 12 4l2.52-1.68" /><circle cx="12" cy="12" r="10" /></symbol><symbol id="i-trees" viewBox="0 0 24 24"><path d="M10 10v.2A3 3 0 0 1 8.9 16H5a3 3 0 0 1-1-5.8V10a3 3 0 0 1 6 0" /><path d="M7 16v6" /><path d="M13 19v3" /><path d="M12 19h8.3a1 1 0 0 0 .7-1.7L18 14h.3a1 1 0 0 0 .7-1.7L16 9h.2a1 1 0 0 0 .8-1.7L13 3l-1.4 1.5" /></symbol><symbol id="i-bus" viewBox="0 0 24 24"><path d="M8 6v6" /><path d="M15 6v6" /><path d="M2 12h19.6" /><path d="M18 18h3s.5-1.7.8-2.8c.1-.4.2-.8.2-1.2s-.1-.8-.2-1.2l-1.4-5C20.1 6.8 19.1 6 18 6H4a2 2 0 0 0-2 2v10h3" /><circle cx="7" cy="18" r="2" /><path d="M9 18h5" /><circle cx="16" cy="18" r="2" /></symbol><symbol id="i-house" viewBox="0 0 24 24"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" /><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /></symbol><symbol id="i-building-2" viewBox="0 0 24 24"><path d="M10 12h4" /><path d="M10 8h4" /><path d="M14 21v-3a2 2 0 0 0-4 0v3" /><path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2" /><path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16" /></symbol><symbol id="i-landmark" viewBox="0 0 24 24"><path d="M10 18v-7" /><path d="M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z" /><path d="M14 18v-7" /><path d="M18 18v-7" /><path d="M3 22h18" /><path d="M6 18v-7" /></symbol><symbol id="i-leaf" viewBox="0 0 24 24"><path d="M11 20a10 10 0 0 0 10-10 25.9 25.9 0 0 0-1.04-7.281 1 1 0 0 0-1.755-.325C15.833 5.5 13 5.5 9.8 6.1A7 7 0 0 0 11 20" /><path d="M2 21a5 5 0 0 1 2.911-4.544C7.613 15.212 8.351 15.24 11 13" /></symbol><symbol id="i-trash-2" viewBox="0 0 24 24"><path d="M10 11v6" /><path d="M14 11v6" /><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6" /><path d="M3 6h18" /><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" /></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /></symbol><symbol id="i-utensils" viewBox="0 0 24 24"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2" /><path d="M7 2v20" /><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2zm0 0v7" /></symbol><symbol id="i-store" viewBox="0 0 24 24"><path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5" /><path d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244" /><path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05" /></symbol><symbol id="i-drama" viewBox="0 0 24 24"><path d="M10 11h.01" /><path d="M14 6h.01" /><path d="M18 6h.01" /><path d="M6.5 13.1h.01" /><path d="M22 5c0 9-4 12-6 12s-6-3-6-12q0-3 6-3c6 0 6 1 6 3" /><path d="M17.4 9.9c-.8.8-2 .8-2.8 0" /><path d="M10.1 7.1C9 7.2 7.7 7.7 6 8.6c-3.5 2-4.7 3.9-3.7 5.6 4.5 7.8 9.5 8.4 11.2 7.4.9-.5 1.9-2.1 1.9-4.7" /><path d="M9.1 16.5c.3-1.1 1.4-1.7 2.4-1.4" /></symbol><symbol id="i-scale" viewBox="0 0 24 24"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></symbol><symbol id="i-school" viewBox="0 0 24 24"><path d="M14 21v-3a2 2 0 0 0-4 0v3" /><path d="M18 4.933V21" /><path d="m4 6 7.106-3.79a2 2 0 0 1 1.788 0L20 6" /><path d="m6 11-3.52 2.147a1 1 0 0 0-.48.854V19a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a1 1 0 0 0-.48-.853L18 11" /><path d="M6 4.933V21" /><circle cx="12" cy="9" r="2" /></symbol><symbol id="i-heart-pulse" viewBox="0 0 24 24"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5" /><path d="M3.22 13H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27" /></symbol><symbol id="i-calendar-plus" viewBox="0 0 24 24"><path d="M16 18h6" /><path d="M16 2v3" /><path d="M19 15v6" /><path d="M21 11.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h8.3" /><path d="M3 9h18" /><path d="M8 2v3" /></symbol><symbol id="i-calendar-days" viewBox="0 0 24 24"><path d="M8 2v3" /><path d="M16 2v3" /><rect x="3" y="3" width="18" height="18" rx="2" /><path d="M3 9h18" /><path d="M8 13h.01" /><path d="M12 13h.01" /><path d="M16 13h.01" /><path d="M8 17h.01" /><path d="M12 17h.01" /><path d="M16 17h.01" /></symbol><symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></symbol><symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14" /><path d="m19 12-7 7-7-7" /></symbol><symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7" /><path d="M12 19V5" /></symbol><symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7" /><path d="M19 12H5" /></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="M12 5v14" /></symbol><symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14" /></symbol><symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" /><path d="M12 2v2" /><path d="M12 20v2" /><path d="m4.93 4.93 1.41 1.41" /><path d="m17.66 17.66 1.41 1.41" /><path d="M2 12h2" /><path d="M20 12h2" /><path d="m6.34 17.66-1.41 1.41" /><path d="m19.07 4.93-1.41 1.41" /></symbol><symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" /></symbol></g></svg>
+<header class="top" id="top">
+<h1 aria-label="CommuniTea"><a href="../" id="home">Communi<span class="nyc">Tea</span><svg class="tea" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 2.5c-.7.9-.7 1.8 0 2.7M11.5 2.5c-.7.9-.7 1.8 0 2.7M15 2.5c-.7.9-.7 1.8 0 2.7"/><path d="M3.5 8.5h14v3.5a7 7 0 0 1-14 0z"/><path d="M17.5 10h1.3a2.6 2.6 0 0 1 0 5.2h-2"/><path d="M2 22h17.5"/></svg></a></h1>
+<nav class="tabs" aria-label="Pages"><a href="../">Meetings</a><a href="./" aria-current="page">The tea</a></nav>
+<button type="button" class="thm" id="thm" aria-pressed="false"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-moon"/></svg><span class="vh">Dark mode</span></button>
+</header>
+<main id="main">
+<div class="lede">
+<h2>The tea</h2>
+<p>What's been in the local news near your community board this past month, by topic. Bring it up at your next meeting.</p>
+<p class="sub" id="per"></p>
+</div>
+<div class="find">
+<label class="fld">Your ZIP code<input type="text" id="zip" inputmode="numeric" maxlength="5" pattern="[0-9]{5}" placeholder="e.g. 11211" autocomplete="postal-code"></label>
+<label class="fld">or pick a board<select id="bsel"><option value="">All boards</option></select></label>
+<p class="zerr" id="zerr" role="alert" hidden></p>
+</div>
+<div class="chips" id="chips" role="group" aria-label="Topics"></div>
+<div class="vt" id="vt" role="group" aria-label="View"><button type="button" data-v="list" aria-pressed="true">List</button><button type="button" data-v="map" aria-pressed="false">Map</button></div>
+<div class="wrap" id="wrap" data-v="list">
+<section class="side" id="side" aria-live="polite"></section>
+<div class="mapbox" id="mb"><svg id="map" role="img" aria-label="Map of community districts shaded by how much local news each had this month"></svg><div class="key" aria-hidden="true">Fewer stories <i></i> More</div></div>
+</div>
+<section class="city" aria-labelledby="cth"><h2 id="cth">Across the city</h2><p class="sub">Citywide news that touches every board.</p><ul class="items" id="city"></ul></section>
+<p class="foot" id="foot"></p>
+</main>
+<script src="../d3.min.js"></script>
+<script src="../data.js"></script>
+<script src="../geo.js"></script>
+<script src="../digest.js"></script>
+<script>
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ICO={rec:"football",parks:"trees",streets:"bus",housing:"house",build:"building-2",historic:"landmark",env:"leaf",clean:"trash-2",safety:"shield",bars:"utensils",biz:"store",arts:"drama",kids:"school",health:"heart-pulse",civic:"scale"};
+const ic=n=>`<svg class="ic" aria-hidden="true" focusable="false"><use href="#i-${n}"/></svg>`;
+const TOP=Object.fromEntries(INTERESTS.map(i=>[i.id,i]));
+const ORD=["Manhattan","Bronx","Brooklyn","Queens","Staten Island"];
+const cbn=cb=>`${BOARDS[cb].boro} CB${cb%100}`;
+const md=d=>new Date(d+"T12:00:00").toLocaleDateString("en-US",{month:"short",day:"numeric"});
+const st={cb:null,t:new Set()};
+const fit=e=>!st.t.size||st.t.has(e.t);
+const itemsOf=cb=>(DIGEST.boards[cb]||[]).filter(fit);
+function track(n){try{if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:"tea/"+n,title:"tea/"+n,event:true})}catch(_){}}
+
+document.getElementById("per").textContent=`${md(DIGEST.from)} to ${md(DIGEST.to)}, ${new Date(DIGEST.to+"T12:00:00").getFullYear()}, drawn from ${DIGEST.stories.toLocaleString()} stories in ${DIGEST.outlets} local and citywide outlets`;
+document.getElementById("foot").innerHTML=`How this works: we read the month's stories from local and citywide outlets, match each to the community districts it names (neighborhoods, addresses or a board by number) and to our topics, then summarize what's being talked about. Summaries describe; they don't take sides. Follow the source links for the full story. ${Object.values(DIGEST.notes||{}).map(esc).join(" ")}`;
+
+/* board picker */
+const bsel=document.getElementById("bsel");
+ORD.forEach(b=>{const g=document.createElement("optgroup");g.label=b;Object.keys(BOARDS).map(Number).filter(c=>BOARDS[c].boro===b).sort((a,c)=>a-c).forEach(c=>{const o=document.createElement("option");o.value=c;o.textContent=`${cbn(c)}: ${BOARDS[c].n}`;g.appendChild(o)});bsel.appendChild(g)});
+bsel.onchange=()=>{pick(bsel.value?+bsel.value:null,"select")};
+const zip=document.getElementById("zip"),zerr=document.getElementById("zerr");
+function byZip(z,quiet){const c=ZIPS[z];if(!c||!c.length){if(!quiet){zerr.hidden=false;zerr.textContent=/^\d{5}$/.test(z)?`We don't have ZIP ${z} on file. Try a New York City ZIP code.`:"Enter a 5-digit ZIP code."}return}zerr.hidden=true;pick(c[0],"zip");if(c.length>1&&!quiet){zerr.hidden=false;zerr.textContent=`ZIP ${z} spans ${c.map(cbn).join(" and ")}. Showing ${cbn(c[0])}; switch with the board menu.`}}
+zip.addEventListener("keydown",e=>{if(e.key==="Enter")byZip(zip.value.trim())});
+zip.addEventListener("change",()=>{if(zip.value.trim().length===5)byZip(zip.value.trim())});
+
+/* topic chips */
+const chips=document.getElementById("chips");
+function drawChips(){const pool=st.cb?(DIGEST.boards[st.cb]||[]):Object.values(DIGEST.boards).flat();const n={};pool.forEach(e=>n[e.t]=(n[e.t]||0)+1);
+ chips.innerHTML=`<button type="button" class="chip" data-t="" aria-pressed="${!st.t.size}">All topics</button>`+INTERESTS.filter(i=>n[i.id]||st.t.has(i.id)).map(i=>`<button type="button" class="chip" data-t="${i.id}" aria-pressed="${st.t.has(i.id)}"><span class="tc-${i.id}">${ic(ICO[i.id])}</span>${esc(i.l)} <span class="n">${n[i.id]||0}</span></button>`).join("")}
+chips.onclick=e=>{const b=e.target.closest(".chip");if(!b)return;const t=b.dataset.t;if(!t)st.t.clear();else{st.t.has(t)?st.t.delete(t):st.t.add(t);if(st.t.has(t))track("topic/"+t)}render()};
+
+/* list */
+const side=document.getElementById("side");
+const srcLine=e=>e.src.map(i=>DIGEST.src[i]).filter(Boolean).map(([u,o,,d])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(o)}</a>, ${md(d)}`).join("; ");
+const itemHtml=e=>`<li class="it"><p class="tp tc-${e.t}">${ic(ICO[e.t])}<span>${esc(TOP[e.t]?TOP[e.t].l:e.t)}</span></p><h3>${esc(e.h)}</h3><p class="s">${esc(e.s)}</p><p class="src">${srcLine(e)}</p></li>`;
+function nextMeeting(cb){const t=new Date().toLocaleDateString("en-CA",{timeZone:"America/New_York"});const ms=MEETINGS.filter(m=>m.cb===cb&&m.d>=t).sort((a,b)=>a.d<b.d?-1:a.d>b.d?1:0);return ms.find(m=>m.cat==="board"&&!/committee|executive/i.test(m.title))||ms[0]}
+function render(){drawChips();paint();
+ if(st.cb){const b=BOARDS[st.cb],all=DIGEST.boards[st.cb]||[],its=itemsOf(st.cb),m=nextMeeting(st.cb);
+  side.innerHTML=`<p class="bh">${esc(b.boro)} Community Board ${st.cb%100}</p><p class="bn">${esc(b.n)}. <button type="button" class="lnk" id="clr">See all boards</button></p>
+  ${m?`<p class="nxt"><span>Next meeting: <b>${new Date(m.d+"T12:00:00").toLocaleDateString("en-US",{weekday:"short",month:"short",day:"numeric"})}${m.t?", "+esc(m.t):""}</b> ${esc(m.title)}</span><a href="../">See meetings</a></p>`:""}
+  ${its.length?`<ul class="items">${its.map(itemHtml).join("")}</ul>`:`<p class="none">${all.length?`Nothing on ${st.t.size>1?"these topics":"this topic"} near ${esc(cbn(st.cb))} this month. <button type="button" class="lnk" id="allt">Show all ${all.length} topics</button>`:`We didn't find local stories tied to ${esc(cbn(st.cb))} this month. See what's happening across the city below.`}</p>`}`;
+  const c=document.getElementById("clr");if(c)c.onclick=()=>pick(null);const a=document.getElementById("allt");if(a)a.onclick=()=>{st.t.clear();render()};
+ }else{const rows=Object.keys(BOARDS).map(Number).map(c=>({c,its:itemsOf(c)})).filter(r=>r.its.length).sort((a,b)=>b.its.length-a.its.length||a.c-b.c);
+  side.innerHTML=`<p class="bh">Pick your board</p><p class="bn">Enter your ZIP, choose a board, or tap the map. ${rows.length} boards have news${st.t.size?" on your topics":""} this month.</p><ul class="ov">${rows.map(r=>`<li><button type="button" data-cb="${r.c}"><b>${esc(cbn(r.c))}: ${esc(BOARDS[r.c].n)}</b><span class="c">${r.its.length} ${r.its.length===1?"item":"items"}</span><span class="hh">${esc(r.its[0].h)}</span></button></li>`).join("")}</ul>`;
+  side.querySelectorAll(".ov button").forEach(b=>b.onclick=()=>pick(+b.dataset.cb,"list"))}
+ document.getElementById("city").innerHTML=DIGEST.city.filter(fit).map(itemHtml).join("")||`<li class="none">Nothing citywide on these topics this month.</li>`;
+ try{localStorage.setItem("cbtea",JSON.stringify({cb:st.cb,t:[...st.t]}))}catch(_){}}
+function pick(cb,via){st.cb=cb;bsel.value=cb||"";if(cb&&via)track("board/"+cb);render();zoomTo(cb);if(cb&&matchMedia("(max-width:820px)").matches&&via==="map")setView("list");if(cb&&via!=="init")document.getElementById("chips").scrollIntoView({behavior:"smooth",block:"start"})}
+
+/* map */
+const svg=d3.select("#map"),root=svg.append("g"),gD=root.append("g"),gL=root.append("g");let feats=[],K=1;
+const zoom=d3.zoom().scaleExtent([1,14]).on("zoom",e=>{K=e.transform.k;root.attr("transform",e.transform);gL.selectAll("text").style("font-size",(10/Math.sqrt(K))+"px").style("stroke-width",(2.5/K)+"px");gD.selectAll("path").style("stroke-width",null).attr("vector-effect","non-scaling-stroke")});svg.call(zoom).on("dblclick.zoom",null);
+function zoomTo(cb){const el=document.getElementById("mb"),W=el.clientWidth,H=el.clientHeight;if(!W||!feats.length)return;const f=feats.find(x=>x.code===cb);if(!f){svg.transition().duration(500).call(zoom.transform,d3.zoomIdentity);return}const n=gD.selectAll("path").filter(x=>x===f).node();if(!n)return;const b=n.getBBox(),k=Math.max(1,Math.min(4,0.3*Math.min(W/b.width,H/b.height)));svg.transition().duration(600).call(zoom.transform,d3.zoomIdentity.translate(W/2-k*(b.x+b.width/2),H/2-k*(b.y+b.height/2)).scale(k))}
+function drawMap(){const el=document.getElementById("mb"),W=el.clientWidth,H=el.clientHeight;if(!W||!H)return;svg.attr("viewBox",`0 0 ${W} ${H}`);
+ /* Mercator fitted to the city's districts */
+ const my=la=>Math.log(Math.tan(Math.PI/4+la*Math.PI/360));let x0=1/0,x1=-1/0,y0=1/0,y1=-1/0;
+ Object.values(CD).forEach(rs=>rs.forEach(r=>r.forEach(([lo,la])=>{const y=my(la),x=lo*Math.PI/180;if(x<x0)x0=x;if(x>x1)x1=x;if(y<y0)y0=y;if(y>y1)y1=y})));
+ const k=Math.min((W-24)/(x1-x0),(H-24)/(y1-y0)),ox=(W-k*(x1-x0))/2,oy=(H-k*(y1-y0))/2;
+ const px=([lo,la])=>[ox+k*(lo*Math.PI/180-x0),oy+k*(y1-my(la))];
+ feats=Object.entries(CD).map(([k,rings])=>{const code=+k,num=code%100;const R=rings.map(r=>r.map(px));let big=R[0];R.forEach(r=>{if(Math.abs(d3.polygonArea(r))>Math.abs(d3.polygonArea(big)))big=r});return{code,num,joint:num>18||!BOARDS[code],d:R.map(r=>"M"+r.map(p=>p[0].toFixed(1)+","+p[1].toFixed(1)).join("L")+"Z").join(""),c:d3.polygonCentroid(big)}});
+ gD.selectAll("path").data(feats).join("path").attr("d",f=>f.d).attr("fill-rule","evenodd").attr("class",f=>"dist"+(f.joint?" joint":"")).on("click",(e,f)=>{if(!f.joint)pick(st.cb===f.code?null:f.code,"map")}).selectAll("title").data(f=>[f]).join("title").text(f=>f.joint?"":`${cbn(f.code)}: ${itemsOf(f.code).length} items`);
+ paint()}
+function paint(){if(!feats.length)return;const max=Math.max(1,...feats.filter(f=>!f.joint).map(f=>itemsOf(f.code).length));const land=getComputedStyle(document.body).getPropertyValue("--land")||"#fbfbf2";
+ gD.selectAll("path").attr("fill",f=>f.joint?"var(--land2)":`color-mix(in srgb,var(--acc) ${Math.round(8+82*itemsOf(f.code).length/max)}%,var(--land))`).classed("sel",f=>f.code===st.cb).each(function(f){if(f.code===st.cb)this.parentNode.appendChild(this)});
+ gD.selectAll("path title").text(f=>f.joint?"":`${cbn(f.code)}: ${itemsOf(f.code).length} items`);
+ gL.selectAll("text").data(feats.filter(f=>!f.joint)).join("text").attr("class","dlbl").attr("x",f=>f.c[0]).attr("y",f=>f.c[1]+3).text(f=>f.num)}
+addEventListener("resize",()=>drawMap());
+
+/* list/map toggle on phones */
+const vt=document.getElementById("vt"),wrap=document.getElementById("wrap");
+function setView(v){wrap.dataset.v=v;vt.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===v));if(v==="map")requestAnimationFrame(()=>{drawMap();if(st.cb)zoomTo(st.cb)})}
+vt.onclick=e=>{const b=e.target.closest("button");if(b)setView(b.dataset.v)};
+
+/* theme + header */
+{const b=document.getElementById("thm"),de=document.documentElement,mq=matchMedia("(prefers-color-scheme: dark)");const dark=()=>de.dataset.theme?de.dataset.theme==="dark":mq.matches;
+ const sync=()=>{const d=dark();b.setAttribute("aria-pressed",d);b.title=d?"Switch to light mode":"Switch to dark mode";b.querySelector("use").setAttribute("href",d?"#i-sun":"#i-moon")};
+ b.onclick=()=>{const v=dark()?"light":"dark";de.dataset.theme=v;try{localStorage.setItem("cbt",v)}catch(_){}sync()};mq.addEventListener("change",sync);sync();
+ const onS=()=>document.body.classList.toggle("scrolled",scrollY>24);addEventListener("scroll",onS,{passive:true});onS()}
+
+/* start: last tea choice, else the ZIP and topics from the meetings page */
+try{const s=JSON.parse(localStorage.getItem("cbtea")||"null"),m=JSON.parse(localStorage.getItem("cbi")||"null");
+ if(s){(s.t||[]).forEach(t=>TOP[t]&&st.t.add(t));if(s.cb&&BOARDS[s.cb])st.cb=s.cb}
+ else if(m){(m.i||[]).forEach(t=>TOP[t]&&st.t.add(t));if(m.z){zip.value=m.z;const c=ZIPS[m.z];if(c&&c.length)st.cb=c[0]}}}catch(_){}
+bsel.value=st.cb||"";render();drawMap();if(st.cb)zoomTo(st.cb);
+</script>
+</body>
+</html>
