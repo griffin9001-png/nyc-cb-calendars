@@ -278,6 +278,8 @@ h1 .nyc{color:light-dark(#003884,#8FB0FF)}
 .gcnt text{fill:#fff;stroke:var(--gov);paint-order:stroke;font-weight:800;text-anchor:middle;dominant-baseline:central}
 .gpin{fill:var(--gov);stroke:var(--govr);cursor:pointer}
 .gpin.on{stroke:var(--ink)}
+.gpin.off{fill:var(--pin);stroke:var(--pinr)}  /* off your topics: same grey as board pins */
+.gcnt text.off{stroke:var(--pin)}
 .gpop .gag{font-size:.75rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--gov);margin:2px 36px 0 0;display:flex;align-items:center;gap:6px}
 .gpop .gag::before{content:"";width:9px;height:9px;background:var(--gov);transform:rotate(45deg);flex:none}
 .gpop .gsum{font-size:.875rem;line-height:1.45;margin:6px 0}
@@ -774,9 +776,9 @@ const ro=new ResizeObserver(()=>{if(st.sel!==null)return;if(st.board)zoomBoard()
   const ctr=(m,k)=>{const G=m.gn>1&&!stk(m,k)?gpx(m):0;return[m.p[0]+m.off[0]*G/k,m.p[1]+m.off[1]*G/k]};
   function size(k){for(const g in GM)delete GM[g];mapped.forEach(m=>{if(m.gn>1)GM[m.gk]=Math.max(GM[m.gk]||0,rad(m)*D)});
    gD2.selectAll("path.gpin").attr("d",m=>{const[x,y]=ctr(m,k),r=rad(m)*D/k;return`M${x},${y-r}L${x+r},${y}L${x},${y+r}L${x-r},${y}Z`})
-    .attr("stroke-width",1.6/k).style("opacity",m=>cur&&cur!==m?0.3:gfit(m)?1:0.25).style("display",m=>hid(m,k)?"none":null).classed("on",m=>cur===m);
+    .attr("stroke-width",1.6/k).style("opacity",m=>cur&&cur!==m?0.3:1).classed("off",m=>!gfit(m)).style("display",m=>hid(m,k)?"none":null).classed("on",m=>cur===m);
    gB.selectAll("text").attr("x",m=>m.p[0]+rad(m)*D*0.75/k).attr("y",m=>m.p[1]-rad(m)*D*0.75/k).attr("font-size",11/k).attr("stroke-width",3/k)
-    .style("display",m=>stk(m,k)?null:"none").style("opacity",m=>cur&&!grp[m.gk].includes(cur)?0.3:1);
+    .style("display",m=>stk(m,k)?null:"none").style("opacity",m=>cur&&!grp[m.gk].includes(cur)?0.3:1).classed("off",m=>!grp[m.gk].some(gfit));
    gT.selectAll("circle").style("display",m=>hid(m,k)?"none":null).attr("cx",m=>ctr(m,k)[0]).attr("cy",m=>ctr(m,k)[1]).attr("r",m=>Math.max(rad(m)*D,22)/k);
    gP.style("opacity",cur?0.3:null);place()}
   gD2.selectAll("path.gpin").data(mapped,m=>m.id).join("path").attr("class","gpin").on("click",(e,m)=>{e.stopPropagation();pick(m)})
@@ -810,7 +812,7 @@ const ro=new ResizeObserver(()=>{if(st.sel!==null)return;if(st.board)zoomBoard()
    if(cur===m&&!gp.hidden){close();return}open(m)}  /* a second click on the open pin closes it, as with board pins */
   /* same layout and writing rules as the board popover: when, plain headline, topic icons, why it matters, then actions */
   function open(m){cur=m;const np=/: agenda not posted yet$/.test(m.h);
-   show(`<div class="grip"><div class="bar" style="background:var(--gov)"></div></div><p class="gag">${esc(m.ag)}</p><div class="when">${when(m)}</div><h3 id="gph" tabindex="-1">${esc(m.h.replace(/: agenda not posted yet$/,""))}</h3>${np?'<p class="np pnp">Agenda not posted yet</p>':""}${m.tops.length?`<div class="ptop">${m.tops.map(i=>`<span class="pt tc-${i.id}${ints.has(i.id)?" on":""}" role="img" title="${esc(i.l)}" aria-label="${esc(i.l)}">${ic(ICO[i.id])}</span>`).join("")}</div>`:""}${addl(m.h,[m.why])?`<p class="why">${esc(m.why)}</p>`:""}<div class="pacts">${calMenu(m,"p")}<details class="cal mo"><summary>More</summary><div class="calm">${m.addr?`<a href="${mapUrl(m.addr)}" target="_blank" rel="noopener">Directions</a>`:""}<a href="${esc(m.src)}" target="_blank" rel="noopener">View full details</a></div></details></div>`);
+   show(`<div class="grip"><div class="bar" style="background:${gfit(m)?"var(--gov)":"var(--pin)"}"></div></div><p class="gag">${esc(m.ag)}</p><div class="when">${when(m)}</div><h3 id="gph" tabindex="-1">${esc(m.h.replace(/: agenda not posted yet$/,""))}</h3>${np?'<p class="np pnp">Agenda not posted yet</p>':""}${m.tops.length?`<div class="ptop">${m.tops.map(i=>`<span class="pt tc-${i.id}${ints.has(i.id)?" on":""}" role="img" title="${esc(i.l)}" aria-label="${esc(i.l)}">${ic(ICO[i.id])}</span>`).join("")}</div>`:""}${addl(m.h,[m.why])?`<p class="why">${esc(m.why)}</p>`:""}<div class="pacts">${calMenu(m,"p")}<details class="cal mo"><summary>More</summary><div class="calm">${m.addr?`<a href="${mapUrl(m.addr)}" target="_blank" rel="noopener">Directions</a>`:""}<a href="${esc(m.src)}" target="_blank" rel="noopener">View full details</a></div></details></div>`);
    size(d3.zoomTransform(svg.node()).k);if(m.p)requestAnimationFrame(()=>fit(m))}
   function list(){cur=null;size(d3.zoomTransform(svg.node()).k);
    show(`<p class="gag">Government meetings</p><h3 id="gph" tabindex="-1">${other.filter(gfit).length} online or without an address</h3><ul class="glist">${other.filter(gfit).map(m=>`<li><b>${esc(m.h.replace(/: agenda not posted yet$/,""))}</b><span>${esc(m.ag)} · ${esc(rel(m.d))}, ${esc(m.t.replace(":00 "," "))}${m.online?" · Online":""}</span><br><a href="${esc(m.src)}" target="_blank" rel="noopener">View full details</a></li>`).join("")}</ul>`)}
