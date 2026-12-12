@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-11T04:23:27Z",
+ "generated_at": "2026-12-12T04:10:42Z",
  "items": [
   {
    "term": "forest park",
    "district_guess": "BX12",
-   "signal_count_7d": 67,
-   "first_seen": "2026-12-04T16:08:03.202Z",
+   "signal_count_7d": 50,
+   "first_seen": "2026-12-05T12:37:06.272Z",
    "sample_links": [
     "https://bsky.app/profile/dustbunnymafia.bsky.social/post/3n463vv3jfs24",
     "https://bsky.app/profile/stateofstlouis.bsky.social/post/3n46ebnoqi22b",
@@ -13,36 +13,14 @@
    ]
   },
   {
-   "term": "riverside park",
-   "district_guess": "MN7",
-   "signal_count_7d": 9,
-   "first_seen": "2026-12-04T16:11:40.167Z",
-   "sample_links": [
-    "https://bsky.app/profile/armyvet2.bsky.social/post/3n44lkxrsh22s",
-    "https://bsky.app/profile/armyvet2.bsky.social/post/3n44lpbp32k2s",
-    "https://bsky.app/profile/theiolaregister.bsky.social/post/3n46et5534o2x"
-   ]
-  },
-  {
-   "term": "atlantic ave",
-   "district_guess": "MN5",
-   "signal_count_7d": 8,
-   "first_seen": "2026-12-04T01:41:53.395Z",
-   "sample_links": [
-    "https://bsky.app/profile/stacos.bsky.social/post/3n3zcu6k4ws2v",
-    "https://bsky.app/profile/girlfriend.bsky.social/post/3n3zuxtquk22r",
-    "https://bsky.app/profile/besteatsnyc.bsky.social/post/3n464vvva7b2i"
-   ]
-  },
-  {
    "term": "tompkins square park",
    "district_guess": "MN3",
-   "signal_count_7d": 7,
-   "first_seen": "2026-12-04T01:00:00Z",
+   "signal_count_7d": 9,
+   "first_seen": "2026-12-06T14:00:00Z",
    "sample_links": [
-    "http://evgrieve.com/2026/12/at-35th-edition-of-tompkins-square.html",
-    "http://evgrieve.com/2026/12/from-tompkins-square-park-to-stage-at.html",
-    "https://citylimits.org/encampment-sweeps-are-sticking-around-in-mamdanis-street-homelessness-plan/"
+    "http://evgrieve.com/2026/12/report-menorah-replaced-in-tompkins.html",
+    "http://evgrieve.com/2026/12/small-talk-and-big-anxieties-in-to.html",
+    "http://evgrieve.com/2026/12/fridays-parting-shot.html"
    ]
   },
   {
@@ -54,6 +32,28 @@
     "https://canarsiecourier.com/arrest-made-in-vicious-attack-on-toddler-at-kings-plaza-mall/?utm_source=rss&utm_medium=rss&utm_campaign=arrest-made-in-vicious-attack-on-toddler-at-kings-plaza-mall",
     "https://www.brooklynpaper.com/kings-plaza-one-year-old-baby-punch/",
     "https://nypost.com/2026/12/10/us-news/jerk-charged-with-hitting-girl-1-at-nyc-mall-is-back-on-the-streets/"
+   ]
+  },
+  {
+   "term": "riverside park",
+   "district_guess": "MN7",
+   "signal_count_7d": 6,
+   "first_seen": "2026-12-07T12:01:00.000Z",
+   "sample_links": [
+    "https://bsky.app/profile/armyvet2.bsky.social/post/3n44lkxrsh22s",
+    "https://bsky.app/profile/armyvet2.bsky.social/post/3n44lpbp32k2s",
+    "https://bsky.app/profile/theiolaregister.bsky.social/post/3n46et5534o2x"
+   ]
+  },
+  {
+   "term": "atlantic ave",
+   "district_guess": "MN5",
+   "signal_count_7d": 5,
+   "first_seen": "2026-12-05T20:57:36.823Z",
+   "sample_links": [
+    "https://bsky.app/profile/girlfriend.bsky.social/post/3n3zuxtquk22r",
+    "https://bsky.app/profile/besteatsnyc.bsky.social/post/3n464vvva7b2i",
+    "https://bushwickdaily.com/news/citys-bqe-repair-of-up-to-4-billion-would-put-traffic-on-temporary-elevated-roads-in-brooklyn-heights-until-2040/"
    ]
   }
  ]
