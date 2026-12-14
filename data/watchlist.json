@@ -1,37 +1,15 @@
 {
- "generated_at": "2026-12-13T02:51:34Z",
+ "generated_at": "2026-12-14T02:28:14Z",
  "items": [
-  {
-   "term": "forest park",
-   "district_guess": "BX12",
-   "signal_count_7d": 44,
-   "first_seen": "2026-12-06T00:07:49.674Z",
-   "sample_links": [
-    "https://bsky.app/profile/dustbunnymafia.bsky.social/post/3n463vv3jfs24",
-    "https://bsky.app/profile/stateofstlouis.bsky.social/post/3n46ebnoqi22b",
-    "https://bsky.app/profile/starlinechicago.bsky.social/post/3n46hsa42is24"
-   ]
-  },
   {
    "term": "tompkins square park",
    "district_guess": "MN3",
-   "signal_count_7d": 9,
-   "first_seen": "2026-12-06T14:00:00Z",
+   "signal_count_7d": 8,
+   "first_seen": "2026-12-07T01:14:44Z",
    "sample_links": [
-    "http://evgrieve.com/2026/12/report-menorah-replaced-in-tompkins.html",
     "http://evgrieve.com/2026/12/small-talk-and-big-anxieties-in-to.html",
-    "http://evgrieve.com/2026/12/fridays-parting-shot.html"
-   ]
-  },
-  {
-   "term": "kings plaza",
-   "district_guess": "BK18",
-   "signal_count_7d": 6,
-   "first_seen": "2026-12-06T20:12:55Z",
-   "sample_links": [
-    "https://canarsiecourier.com/arrest-made-in-vicious-attack-on-toddler-at-kings-plaza-mall/?utm_source=rss&utm_medium=rss&utm_campaign=arrest-made-in-vicious-attack-on-toddler-at-kings-plaza-mall",
-    "https://www.brooklynpaper.com/kings-plaza-one-year-old-baby-punch/",
-    "https://nypost.com/2026/12/10/us-news/jerk-charged-with-hitting-girl-1-at-nyc-mall-is-back-on-the-streets/"
+    "http://evgrieve.com/2026/12/fridays-parting-shot.html",
+    "http://evgrieve.com/2026/12/ev-grieves-east-village-week-in-review_01451416751.html"
    ]
   },
   {
@@ -43,6 +21,17 @@
     "https://bsky.app/profile/armyvet2.bsky.social/post/3n44lkxrsh22s",
     "https://bsky.app/profile/armyvet2.bsky.social/post/3n44lpbp32k2s",
     "https://bsky.app/profile/theiolaregister.bsky.social/post/3n46et5534o2x"
+   ]
+  },
+  {
+   "term": "kings plaza",
+   "district_guess": "BK18",
+   "signal_count_7d": 5,
+   "first_seen": "2026-12-07T13:32:14Z",
+   "sample_links": [
+    "https://canarsiecourier.com/arrest-made-in-vicious-attack-on-toddler-at-kings-plaza-mall/?utm_source=rss&utm_medium=rss&utm_campaign=arrest-made-in-vicious-attack-on-toddler-at-kings-plaza-mall",
+    "https://www.brooklynpaper.com/kings-plaza-one-year-old-baby-punch/",
+    "https://nypost.com/2026/12/10/us-news/jerk-charged-with-hitting-girl-1-at-nyc-mall-is-back-on-the-streets/"
    ]
   }
  ]
