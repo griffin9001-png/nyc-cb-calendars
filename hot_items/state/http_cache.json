@@ -1,131 +1,131 @@
 {
 "https://www.thecity.nyc/feed/": {
-"etag": "W/\"2688542f6e34a2df4edbbf483419ad4a\"",
-"lm": "Tue, 15 Dec 2026 19:08:37 GMT"
+"etag": "W/\"5b63ab03645f900897f3c4ab21b42780\"",
+"lm": "Wed, 16 Dec 2026 20:15:00 GMT"
 },
 "https://nyc.streetsblog.org/feed": {
-"etag": "W/\"3265a97b9b7d8149cccc94640f79d378\"",
-"lm": "Wed, 16 Dec 2026 05:01:06 GMT"
+"etag": "W/\"5f40781c785123dbf5cddb59c9b14bff\"",
+"lm": "Wed, 16 Dec 2026 18:59:14 GMT"
 },
 "https://gothamist.com/feed": {
 "etag": null,
-"lm": "Tue, 15 Dec 2026 23:52:00 GMT"
+"lm": "Wed, 16 Dec 2026 18:56:34 GMT"
 },
 "https://citylimits.org/feed/": {
-"etag": "W/\"609eb52b59e1e277dff7e258911c8a39\"",
-"lm": "Tue, 15 Dec 2026 21:35:24 GMT"
+"etag": "W/\"c7aaf117d9a85cd1002249685ef96aac\"",
+"lm": "Wed, 16 Dec 2026 18:31:29 GMT"
 },
 "https://www.amny.com/feed/": {
-"etag": "W/\"ef9c2605e5874f3210c39a566671ce28\"",
-"lm": "Wed, 16 Dec 2026 01:09:52 GMT"
+"etag": "W/\"f891d67ab9e0319048b4c3eeecb5dd9f\"",
+"lm": "Wed, 16 Dec 2026 20:15:49 GMT"
 },
 "https://newyorkyimby.com/feed": {
-"etag": "\"4e2118e27a73ad17078963fd87287fad-gzip\"",
-"lm": "Tue, 15 Dec 2026 13:00:20 GMT"
+"etag": "\"357b8cb228d87c7d16f47055bbf6f865-gzip\"",
+"lm": "Wed, 16 Dec 2026 13:00:05 GMT"
 },
 "https://www.6sqft.com/feed/": {
-"etag": "W/\"ba34b58aa8a2605c1657f7b0deedf988\"",
-"lm": "Tue, 15 Dec 2026 18:45:00 GMT"
+"etag": "W/\"1492e4cf3e13739d8f52957d336e1349\"",
+"lm": "Wed, 16 Dec 2026 18:45:00 GMT"
 },
 "https://www.amsterdamnews.com/feed/": {
 "etag": "W/\"131d9ca65e06995e33135c299edad8a4\"",
 "lm": "Wed, 16 Dec 2026 04:21:08 GMT"
 },
 "https://www.politicsny.com/feed/": {
-"etag": "W/\"ed22a5695f59a03b874e276fc9657bfc\"",
-"lm": "Wed, 16 Dec 2026 01:10:16 GMT"
+"etag": "W/\"3ef57897467781a015116824b3100c42\"",
+"lm": "Wed, 16 Dec 2026 17:31:17 GMT"
 },
 "https://www.cityandstateny.com/rss/all/": {
 "etag": null,
-"lm": "Wed, 16 Dec 2026 04:50:56 GMT"
+"lm": "Wed, 16 Dec 2026 20:15:15 GMT"
 },
 "https://www.chalkbeat.org/arc/outboundfeeds/rss/category/newyork/?outputType=xml": {
-"etag": "W/\"f462c-cA/Br8XkLhek4kbfy4oGHRITiSI\"",
-"lm": "Wed, 16 Dec 2026 05:02:07 GMT"
+"etag": "W/\"f475f-0BiY0wGnJQACEz4lJ6S0Pt6JiXw\"",
+"lm": "Wed, 16 Dec 2026 20:17:21 GMT"
 },
 "https://www.ny1.com/services/contentfeed.nyc|all-boroughs|news.landing.rss": {
 "etag": null,
 "lm": null
 },
 "https://eldiariony.com/feed/": {
-"etag": "W/\"2b3459e1301d043d9eac66d3a037280e\"",
-"lm": "Wed, 16 Dec 2026 04:55:15 GMT"
+"etag": "W/\"06a9113c69666ae97cc5bbff2557c717\"",
+"lm": "Wed, 16 Dec 2026 20:13:07 GMT"
 },
 "https://documentedny.com/feed/": {
-"etag": "\"f006d7ffaecdf848ad9d5e811c6f64e8-gzip\"",
-"lm": "Tue, 15 Dec 2026 23:53:59 GMT"
+"etag": "\"d19b592ea8068422ffca3955e8d2f2d2-gzip\"",
+"lm": "Wed, 16 Dec 2026 20:13:41 GMT"
 },
 "https://rss.nytimes.com/services/xml/rss/nyt/NYRegion.xml": {
 "etag": null,
 "lm": null
 },
 "https://nypost.com/metro/feed/": {
-"etag": "W/\"9ed491b8eefbd06e66f2bd16b855af31\"",
-"lm": "Wed, 16 Dec 2026 04:37:03 GMT"
+"etag": "W/\"75b1ad1f09ad5de6caf4c9aedee99f0a\"",
+"lm": "Wed, 16 Dec 2026 20:16:09 GMT"
 },
 "https://www.brooklynpaper.com/feed/": {
-"etag": "W/\"321eaad829f867f838113526999549e2\"",
-"lm": "Wed, 16 Dec 2026 01:10:14 GMT"
+"etag": "W/\"c45f03b27b1ef655b813046c7329dacc\"",
+"lm": "Wed, 16 Dec 2026 20:09:10 GMT"
 },
 "https://www.bkreader.com/rss": {
 "etag": null,
-"lm": "Wed, 16 Dec 2026 05:01:15 GMT"
+"lm": "Wed, 16 Dec 2026 20:16:10 GMT"
 },
 "https://www.brownstoner.com/feed/": {
-"etag": "W/\"19e8066b9004c1a60e607bca4c1a86ae\"",
-"lm": "Tue, 15 Dec 2026 22:17:43 GMT"
+"etag": "W/\"900d3167266da08ad45b55da22ac47c5\"",
+"lm": "Wed, 16 Dec 2026 19:01:57 GMT"
 },
 "https://www.bkmag.com/feed/": {
-"etag": "\"38b54fef4fcbf7567943dc7b45079d17\"",
-"lm": "Tue, 15 Dec 2026 17:08:23 GMT"
+"etag": "\"c49d805a3836defa06cc83ba7f0309e6\"",
+"lm": "Wed, 16 Dec 2026 19:07:51 GMT"
 },
 "https://greenpointers.com/feed/": {
-"etag": "W/\"8ab1259b3e5d6c59527e2c280b1fc0b9\"",
-"lm": "Tue, 15 Dec 2026 15:16:56 GMT"
+"etag": "W/\"32ddf551cbf472afa37c7d3e68dc2353\"",
+"lm": "Wed, 16 Dec 2026 19:53:14 GMT"
 },
 "https://northbrooklynnews.com/feed": {
 "etag": "W/\"14b01f367a54731be47e53f227f95f13\"",
 "lm": "Tue, 15 Dec 2026 17:49:55 GMT"
 },
 "https://bushwickdaily.com/feed/": {
-"etag": "\"997f08abba59d01c31d5e65a482582b6\"",
-"lm": "Mon, 14 Dec 2026 22:41:24 GMT"
+"etag": "\"412672c9eb4a73c57ef5dd748b7da314\"",
+"lm": "Wed, 16 Dec 2026 13:25:35 GMT"
 },
 "https://canarsiecourier.com/feed/": {
-"etag": "\"24f256c3abdd9b2e61bd59f733ee37ac\"",
-"lm": "Tue, 15 Dec 2026 20:50:54 GMT"
+"etag": "\"804dcc225d0a5bd0e138fb89a52da07f\"",
+"lm": "Wed, 16 Dec 2026 18:09:04 GMT"
 },
 "https://www.brooklynreporter.com/feed/": {
 "etag": "\"ff68fe3a6721c6dbdda3e5039f1a3781\"",
 "lm": "Wed, 09 Dec 2026 19:08:13 GMT"
 },
 "https://www.caribbeanlife.com/feed/": {
-"etag": "W/\"39a4e199f124b61837c5b1f8f3116db7\"",
-"lm": "Tue, 15 Dec 2026 19:19:45 GMT"
+"etag": "W/\"e9ccedb6a26aef6ac77b2787c5bc52be\"",
+"lm": "Wed, 16 Dec 2026 14:30:38 GMT"
 },
 "https://tribecacitizen.com/feed/": {
-"etag": "\"5b688f2595d91d7bbb8e5af2acea65c1-gzip\"",
-"lm": "Wed, 16 Dec 2026 04:33:56 GMT"
+"etag": "\"dc1215deb8942fb5979903cfd45cafe7-gzip\"",
+"lm": "Wed, 16 Dec 2026 17:36:39 GMT"
 },
 "https://evgrieve.com/feeds/posts/default": {
 "etag": null,
-"lm": "Wed, 16 Dec 2026 05:01:43 GMT"
+"lm": "Wed, 16 Dec 2026 19:36:22 GMT"
 },
 "https://w42st.com/feed/": {
-"etag": "W/\"9caaff8d0b5848f1f327339a43659d5e\"",
-"lm": "Tue, 15 Dec 2026 18:48:04 GMT"
+"etag": "W/\"8b05677ecbb6e0c95c1cf8192f728f5b\"",
+"lm": "Wed, 16 Dec 2026 12:04:46 GMT"
 },
 "https://www.westsiderag.com/feed": {
-"etag": "\"88a9ca754ecc580b48b8106128375355\"",
-"lm": "Wed, 16 Dec 2026 00:49:55 GMT"
+"etag": "\"8b6de967ef7d4ab951368c6f9c0b6a6b\"",
+"lm": "Wed, 16 Dec 2026 19:43:14 GMT"
 },
 "https://www.uppereastsite.com/feed/": {
 "etag": "W/\"09d2f7c91f4e705c1c42fdfb9bb44631\"",
 "lm": "Tue, 15 Dec 2026 21:30:36 GMT"
 },
 "https://www.harlemworldmagazine.com/feed/": {
-"etag": "\"0530681107d114a9735e9c65189bad52\"",
-"lm": "Wed, 16 Dec 2026 00:06:11 GMT"
+"etag": "\"358ec6d73ec87a93cf7496b6d5b9037a\"",
+"lm": "Wed, 16 Dec 2026 20:10:31 GMT"
 },
 "https://www.harlemcommunitynews.com/feed/": {
 "etag": null,
@@ -136,39 +136,39 @@
 "lm": "Tue, 15 Dec 2026 18:04:57 GMT"
 },
 "https://www.bxtimes.com/feed/": {
-"etag": "W/\"4836ae5998eef867f770cade19af57d0\"",
-"lm": "Wed, 16 Dec 2026 01:10:15 GMT"
+"etag": "W/\"28d762494a103c87a042294d47bbe668\"",
+"lm": "Wed, 16 Dec 2026 19:29:34 GMT"
 },
 "https://www.thebronxfreepress.com/feed/": {
 "etag": "\"24ae776e13fd9b6fb7ba66acaf90147a\"",
 "lm": "Tue, 15 Dec 2026 17:36:17 GMT"
 },
 "https://qns.com/feed/": {
-"etag": "W/\"e422a290ae430f0d9d1961a1dfe94588\"",
-"lm": "Wed, 16 Dec 2026 01:10:17 GMT"
+"etag": "W/\"39f26acc07682dcc8aaa2384a229b543\"",
+"lm": "Wed, 16 Dec 2026 20:18:45 GMT"
 },
 "https://queensledger.com/feed/": {
 "etag": null,
 "lm": null
 },
 "https://www.qgazette.com/rss/": {
-"etag": "\"64425682378a94ffa2478013dc65aa36\"",
-"lm": "Wed, 16 Dec 2026 04:48:45 GMT"
+"etag": "\"30221e1dcdad8df8a00530ece30a9641\"",
+"lm": "Wed, 16 Dec 2026 19:51:55 GMT"
 },
 "https://www.rockawave.com/rss/": {
-"etag": "\"6d4a83b32dfc1655037b5025919d40a9\"",
-"lm": "Tue, 15 Dec 2026 18:00:03 GMT"
+"etag": "\"d95148031e523e59c51274ca6c5215d4\"",
+"lm": "Wed, 16 Dec 2026 19:53:54 GMT"
 },
 "https://www.rockawaytimes.com/feed/": {
 "etag": "\"92de97e02d4f5225d059524027e44fa4\"",
 "lm": "Thu, 10 Dec 2026 19:00:41 GMT"
 },
 "https://www.silive.com/arc/outboundfeeds/rss/?outputType=xml": {
-"etag": "W/\"17bb1-nkmKk70a65/qxYhGQ9DQQ9+Muww\"",
-"lm": "Wed, 16 Dec 2026 05:02:25 GMT"
+"etag": "W/\"1f7d6-NRwrGsu8eWUN4NOgxexTQ3ilG44\"",
+"lm": "Wed, 16 Dec 2026 20:16:58 GMT"
 },
 "https://www.bxtimes.com/category/news/neighborhoods/mott-haven/feed/": {
-"etag": "W/\"4836ae5998eef867f770cade19af57d0\"",
-"lm": "Wed, 16 Dec 2026 01:10:15 GMT"
+"etag": "W/\"28d762494a103c87a042294d47bbe668\"",
+"lm": "Wed, 16 Dec 2026 19:29:34 GMT"
 }
 }

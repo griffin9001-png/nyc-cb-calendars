@@ -1,6 +1,17 @@
 {
- "generated_at": "2026-12-16T05:01:39Z",
+ "generated_at": "2026-12-16T20:16:53Z",
  "items": [
+  {
+   "term": "sands st",
+   "district_guess": "BK2",
+   "signal_count_7d": 6,
+   "first_seen": "2026-12-09T10:04:00Z",
+   "sample_links": [
+    "https://www.brownstoner.com/real-estate-market/brooklyn-90-sands-street-supportive-housing-safety-breaking-ground/",
+    "https://www.thecityreporter.nyc/2026/12/14/supportive-housing-brooklyn-mamdani-breaking-ground-cucs-oversight/",
+    "https://bushwickdaily.com/news/brooklyn-groups-push-back-on-mamdanis-plan-for-temporary-bqe-bypass-roads/"
+   ]
+  },
   {
    "term": "tompkins square park",
    "district_guess": "MN3",
@@ -13,14 +24,25 @@
    ]
   },
   {
-   "term": "sands st",
-   "district_guess": "BK2",
+   "term": "supreme court",
+   "district_guess": "SI1",
    "signal_count_7d": 5,
-   "first_seen": "2026-12-09T10:04:00Z",
+   "first_seen": "2026-12-09T11:00:00Z",
    "sample_links": [
-    "https://www.brownstoner.com/real-estate-market/brooklyn-90-sands-street-supportive-housing-safety-breaking-ground/",
-    "https://www.thecityreporter.nyc/2026/12/14/supportive-housing-brooklyn-mamdani-breaking-ground-cucs-oversight/",
-    "https://bushwickdaily.com/news/brooklyn-groups-push-back-on-mamdanis-plan-for-temporary-bqe-bypass-roads/"
+    "https://www.silive.com/nation/2026/12/supreme-court-revives-online-privacy-lawsuit-what-it-could-mean-for-your-personal-data.html",
+    "https://www.silive.com/crime-safety/2026/12/teen-charged-in-murder-of-jie-cai-liang-arraigned-by-brooklyn-judge-as-mamdani-addresses-public-safety.html",
+    "https://www.amny.com/law/justice-king-new-york-supreme-court-judge/"
+   ]
+  },
+  {
+   "term": "amsterdam ave",
+   "district_guess": "MN7",
+   "signal_count_7d": 5,
+   "first_seen": "2026-12-09T13:22:22Z",
+   "sample_links": [
+    "https://www.westsiderag.com/2026/12/09/basement-fire-badly-damages-popular-upper-west-side-restaurant-bodrum-burned-down",
+    "https://www.westsiderag.com/2026/12/14/after-devastating-blaze-owner-says-bodrum-will-be-back-in-a-matter-of-months-not-going-to-change-a-thing",
+    "https://www.westsiderag.com/2026/12/16/openings-puregym-coco-bubble-tea-picky-barista-bodrum"
    ]
   }
  ]
