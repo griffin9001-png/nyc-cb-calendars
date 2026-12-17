@@ -1,48 +1,26 @@
 {
- "generated_at": "2026-12-16T20:16:53Z",
+ "generated_at": "2026-12-17T17:13:17Z",
  "items": [
   {
-   "term": "sands st",
-   "district_guess": "BK2",
-   "signal_count_7d": 6,
-   "first_seen": "2026-12-09T10:04:00Z",
+   "term": "rockaway beach",
+   "district_guess": "QN14",
+   "signal_count_7d": 5,
+   "first_seen": "2026-12-10T07:49:23Z",
    "sample_links": [
-    "https://www.brownstoner.com/real-estate-market/brooklyn-90-sands-street-supportive-housing-safety-breaking-ground/",
-    "https://www.thecityreporter.nyc/2026/12/14/supportive-housing-brooklyn-mamdani-breaking-ground-cucs-oversight/",
-    "https://bushwickdaily.com/news/brooklyn-groups-push-back-on-mamdanis-plan-for-temporary-bqe-bypass-roads/"
+    "https://bushwickdaily.com/community/rockaway-beach-autism-families-group-still-needs-gifts-for-its-free-holiday-party-with-santa-on-friday/",
+    "https://www.qgazette.com/articles/queens-borough-president-convenes-public-hearing-on-land-use-by-dr-dan-miller-ph-d-photos-by-dan-miller-dmd-images/",
+    "https://rockawaytimes.com/rockaway-beach-pickleball-gets-rolling-with-new-roller-rink/"
    ]
   },
   {
-   "term": "tompkins square park",
-   "district_guess": "MN3",
+   "term": "manhattan supreme court",
+   "district_guess": "QN10",
    "signal_count_7d": 5,
-   "first_seen": "2026-12-09T10:01:00Z",
+   "first_seen": "2026-12-15T19:02:17Z",
    "sample_links": [
-    "http://evgrieve.com/2026/12/small-talk-and-big-anxieties-in-to.html",
-    "http://evgrieve.com/2026/12/fridays-parting-shot.html",
-    "http://evgrieve.com/2026/12/ev-grieves-east-village-week-in-review_01451416751.html"
-   ]
-  },
-  {
-   "term": "supreme court",
-   "district_guess": "SI1",
-   "signal_count_7d": 5,
-   "first_seen": "2026-12-09T11:00:00Z",
-   "sample_links": [
-    "https://www.silive.com/nation/2026/12/supreme-court-revives-online-privacy-lawsuit-what-it-could-mean-for-your-personal-data.html",
-    "https://www.silive.com/crime-safety/2026/12/teen-charged-in-murder-of-jie-cai-liang-arraigned-by-brooklyn-judge-as-mamdani-addresses-public-safety.html",
-    "https://www.amny.com/law/justice-king-new-york-supreme-court-judge/"
-   ]
-  },
-  {
-   "term": "amsterdam ave",
-   "district_guess": "MN7",
-   "signal_count_7d": 5,
-   "first_seen": "2026-12-09T13:22:22Z",
-   "sample_links": [
-    "https://www.westsiderag.com/2026/12/09/basement-fire-badly-damages-popular-upper-west-side-restaurant-bodrum-burned-down",
-    "https://www.westsiderag.com/2026/12/14/after-devastating-blaze-owner-says-bodrum-will-be-back-in-a-matter-of-months-not-going-to-change-a-thing",
-    "https://www.westsiderag.com/2026/12/16/openings-puregym-coco-bubble-tea-picky-barista-bodrum"
+    "https://politicsny.com/2026/12/15/eric-ulrich-found-guilty-of-accepting-bribes-filing-false-finance-reports-in-split-verdict/",
+    "https://politicsny.com/2026/12/16/nyc-landlords-against-rent-freeze-appeal-court-ruling-that-dismissed-their-case-in-bid-to-revive-legal-battle/",
+    "https://www.6sqft.com/nyc-landlords-revive-fight-over-rent-freeze-with-court-appeal/"
    ]
   }
  ]
