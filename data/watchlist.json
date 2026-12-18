@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-17T17:13:17Z",
+ "generated_at": "2026-12-18T16:46:07Z",
  "items": [
   {
    "term": "rockaway beach",
    "district_guess": "QN14",
-   "signal_count_7d": 5,
-   "first_seen": "2026-12-10T07:49:23Z",
+   "signal_count_7d": 6,
+   "first_seen": "2026-12-11T09:45:59Z",
    "sample_links": [
-    "https://bushwickdaily.com/community/rockaway-beach-autism-families-group-still-needs-gifts-for-its-free-holiday-party-with-santa-on-friday/",
-    "https://www.qgazette.com/articles/queens-borough-president-convenes-public-hearing-on-land-use-by-dr-dan-miller-ph-d-photos-by-dan-miller-dmd-images/",
-    "https://rockawaytimes.com/rockaway-beach-pickleball-gets-rolling-with-new-roller-rink/"
+    "https://rockawaytimes.com/rockaway-beach-pickleball-gets-rolling-with-new-roller-rink/",
+    "https://www.rockawave.com/articles/a-sweet-run-comes-to-an-end/",
+    "https://www.rockawave.com/articles/the-glorified-tomato-436/"
    ]
   },
   {
    "term": "manhattan supreme court",
-   "district_guess": "QN10",
-   "signal_count_7d": 5,
+   "district_guess": "QN14",
+   "signal_count_7d": 6,
    "first_seen": "2026-12-15T19:02:17Z",
    "sample_links": [
-    "https://politicsny.com/2026/12/15/eric-ulrich-found-guilty-of-accepting-bribes-filing-false-finance-reports-in-split-verdict/",
     "https://politicsny.com/2026/12/16/nyc-landlords-against-rent-freeze-appeal-court-ruling-that-dismissed-their-case-in-bid-to-revive-legal-battle/",
-    "https://www.6sqft.com/nyc-landlords-revive-fight-over-rent-freeze-with-court-appeal/"
+    "https://www.6sqft.com/nyc-landlords-revive-fight-over-rent-freeze-with-court-appeal/",
+    "https://www.rockawave.com/articles/eric-ulrich-convicted-of-bribery-in-corruption-trial/"
    ]
   }
  ]
