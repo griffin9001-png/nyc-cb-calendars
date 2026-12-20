@@ -5,8 +5,8 @@
   "note": "4 queries on https://api.bsky.app; 0 failed",
   "items": 30,
   "url": null,
-  "checked_at": "2026-12-19T15:55:43Z",
-  "last_success": "2026-12-19T15:55:43Z",
+  "checked_at": "2026-12-20T16:10:03Z",
+  "last_success": "2026-12-20T16:10:03Z",
   "first_checked": "2026-12-08T18:18:04Z"
  },
  "mobilize": {
@@ -15,8 +15,8 @@
   "note": "2 ZIP queries; 0 failed",
   "items": 7,
   "url": null,
-  "checked_at": "2026-12-19T15:55:45Z",
-  "last_success": "2026-12-19T15:55:45Z",
+  "checked_at": "2026-12-20T16:10:05Z",
+  "last_success": "2026-12-20T16:10:05Z",
   "first_checked": "2026-12-08T18:18:05Z"
  },
  "nyc311": {
@@ -25,8 +25,8 @@
   "note": "1 board queries; 0 failed",
   "items": 1,
   "url": null,
-  "checked_at": "2026-12-19T15:56:09Z",
-  "last_success": "2026-12-19T15:56:09Z",
+  "checked_at": "2026-12-20T16:10:27Z",
+  "last_success": "2026-12-20T16:10:27Z",
   "first_checked": "2026-12-08T18:18:20Z"
  },
  "petitions": {
@@ -35,8 +35,8 @@
   "note": "3 petitions, 3 counted today; 0 failed",
   "items": 3,
   "url": null,
-  "checked_at": "2026-12-19T15:56:08Z",
-  "last_success": "2026-12-19T15:56:08Z",
+  "checked_at": "2026-12-20T16:10:26Z",
+  "last_success": "2026-12-20T16:10:26Z",
   "first_checked": "2026-12-08T18:18:05Z"
  },
  "reddit": {
@@ -45,7 +45,7 @@
   "note": "reddit.com robots.txt disallows all paths; collector skipped",
   "items": 0,
   "url": "https://www.reddit.com/r/nyc/new/.rss",
-  "checked_at": "2026-12-19T15:55:45Z",
+  "checked_at": "2026-12-20T16:10:06Z",
   "last_success": null,
   "first_checked": "2026-12-08T18:18:05Z"
  },
@@ -55,28 +55,28 @@
   "note": "newest item 2026-12-18",
   "items": 10,
   "url": "https://www.6sqft.com/feed/",
-  "checked_at": "2026-12-19T15:54:08Z",
-  "last_success": "2026-12-19T15:54:08Z",
+  "checked_at": "2026-12-20T16:07:11Z",
+  "last_success": "2026-12-20T16:07:11Z",
   "first_checked": "2026-12-08T18:16:17Z"
  },
  "rss:BKMAG": {
   "source": "rss:BKMAG",
   "status": "ok",
-  "note": "newest item 2026-12-18",
-  "items": 10,
+  "note": "304 not modified",
+  "items": 0,
   "url": "https://www.bkmag.com/feed/",
-  "checked_at": "2026-12-19T15:54:41Z",
-  "last_success": "2026-12-19T15:54:41Z",
+  "checked_at": "2026-12-20T16:07:44Z",
+  "last_success": "2026-12-20T16:07:44Z",
   "first_checked": "2026-12-08T18:16:56Z"
  },
  "rss:BKReader": {
   "source": "rss:BKReader",
   "status": "ok",
-  "note": "newest item 2026-12-19",
+  "note": "newest item 2026-12-20",
   "items": 20,
   "url": "https://www.bkreader.com/rss",
-  "checked_at": "2026-12-19T15:54:38Z",
-  "last_success": "2026-12-19T15:54:38Z",
+  "checked_at": "2026-12-20T16:07:41Z",
+  "last_success": "2026-12-20T16:07:41Z",
   "first_checked": "2026-12-08T18:16:52Z"
  },
  "rss:Boro Park 24": {
@@ -85,7 +85,7 @@
   "note": "No feed URL (No feed: scrape)",
   "items": 0,
   "url": "https://www.boropark24.com",
-  "checked_at": "2026-12-19T15:54:51Z",
+  "checked_at": "2026-12-20T16:07:54Z",
   "last_success": null,
   "first_checked": "2026-12-08T18:17:10Z"
  },
@@ -95,28 +95,28 @@
   "note": "Excluded in source sheet: Excluded: inactive",
   "items": 0,
   "url": "https://www.boweryboogie.com",
-  "checked_at": "2026-12-19T15:55:37Z",
+  "checked_at": "2026-12-20T16:09:58Z",
   "last_success": null,
   "first_checked": "2026-12-08T18:18:03Z"
  },
  "rss:Bronx Times": {
   "source": "rss:Bronx Times",
   "status": "ok",
-  "note": "newest item 2026-12-18",
-  "items": 10,
+  "note": "304 not modified",
+  "items": 0,
   "url": "https://www.bxtimes.com/feed/",
-  "checked_at": "2026-12-19T15:55:19Z",
-  "last_success": "2026-12-19T15:55:19Z",
+  "checked_at": "2026-12-20T16:08:22Z",
+  "last_success": "2026-12-20T16:08:22Z",
   "first_checked": "2026-12-08T18:17:40Z"
  },
  "rss:Bronx Times: Mott Haven": {
   "source": "rss:Bronx Times: Mott Haven",
   "status": "ok",
-  "note": "newest item 2026-11-26",
-  "items": 10,
+  "note": "304 not modified",
+  "items": 0,
   "url": "https://www.bxtimes.com/category/news/neighborhoods/mott-haven/feed/",
-  "checked_at": "2026-12-19T15:55:38Z",
-  "last_success": "2026-12-19T15:55:38Z",
+  "checked_at": "2026-12-20T16:09:58Z",
+  "last_success": "2026-12-20T16:09:58Z",
   "first_checked": "2026-12-08T18:18:04Z"
  },
  "rss:Brooklyn Eagle": {
@@ -125,38 +125,38 @@
   "note": "HTTP 403",
   "items": 0,
   "url": "https://brooklyneagle.com/feed/",
-  "checked_at": "2026-12-19T15:54:36Z",
+  "checked_at": "2026-12-20T16:07:39Z",
   "last_success": null,
   "first_checked": "2026-12-08T18:16:50Z"
  },
  "rss:Brooklyn Home Reporter": {
   "source": "rss:Brooklyn Home Reporter",
   "status": "ok",
-  "note": "newest item 2026-12-18",
-  "items": 12,
+  "note": "304 not modified",
+  "items": 0,
   "url": "https://www.brooklynreporter.com/feed/",
-  "checked_at": "2026-12-19T15:54:49Z",
-  "last_success": "2026-12-19T15:54:49Z",
+  "checked_at": "2026-12-20T16:07:53Z",
+  "last_success": "2026-12-20T16:07:53Z",
   "first_checked": "2026-12-08T18:17:07Z"
  },
  "rss:Brooklyn Paper": {
   "source": "rss:Brooklyn Paper",
   "status": "ok",
-  "note": "newest item 2026-12-18",
-  "items": 10,
+  "note": "304 not modified",
+  "items": 0,
   "url": "https://www.brooklynpaper.com/feed/",
-  "checked_at": "2026-12-19T15:54:35Z",
-  "last_success": "2026-12-19T15:54:35Z",
+  "checked_at": "2026-12-20T16:07:38Z",
+  "last_success": "2026-12-20T16:07:38Z",
   "first_checked": "2026-12-08T18:16:48Z"
  },
  "rss:Brownstoner": {
   "source": "rss:Brownstoner",
   "status": "ok",
-  "note": "newest item 2026-12-18",
+  "note": "newest item 2026-12-19",
   "items": 10,
   "url": "https://www.brownstoner.com/feed/",
-  "checked_at": "2026-12-19T15:54:39Z",
-  "last_success": "2026-12-19T15:54:39Z",
+  "checked_at": "2026-12-20T16:07:43Z",
+  "last_success": "2026-12-20T16:07:43Z",
   "first_checked": "2026-12-08T18:16:54Z"
  },
  "rss:Bushwick Daily": {
@@ -165,28 +165,28 @@
   "note": "newest item 2026-12-19",
   "items": 36,
   "url": "https://bushwickdaily.com/feed/",
-  "checked_at": "2026-12-19T15:54:46Z",
-  "last_success": "2026-12-19T15:54:46Z",
+  "checked_at": "2026-12-20T16:07:49Z",
+  "last_success": "2026-12-20T16:07:49Z",
   "first_checked": "2026-12-08T18:17:03Z"
  },
  "rss:Canarsie Courier": {
   "source": "rss:Canarsie Courier",
   "status": "ok",
-  "note": "304 not modified",
-  "items": 0,
+  "note": "newest item 2026-12-19",
+  "items": 10,
   "url": "https://canarsiecourier.com/feed/",
-  "checked_at": "2026-12-19T15:54:48Z",
-  "last_success": "2026-12-19T15:54:48Z",
+  "checked_at": "2026-12-20T16:07:51Z",
+  "last_success": "2026-12-20T16:07:51Z",
   "first_checked": "2026-12-08T18:17:05Z"
  },
  "rss:Caribbean Life": {
   "source": "rss:Caribbean Life",
   "status": "ok",
-  "note": "newest item 2026-12-18",
-  "items": 10,
+  "note": "304 not modified",
+  "items": 0,
   "url": "https://www.caribbeanlife.com/feed/",
-  "checked_at": "2026-12-19T15:54:51Z",
-  "last_success": "2026-12-19T15:54:51Z",
+  "checked_at": "2026-12-20T16:07:54Z",
+  "last_success": "2026-12-20T16:07:54Z",
   "first_checked": "2026-12-08T18:17:10Z"
  },
  "rss:Chalkbeat New York": {
@@ -195,8 +195,8 @@
   "note": "newest item 2026-12-18",
   "items": 100,
   "url": "https://www.chalkbeat.org/arc/outboundfeeds/rss/category/newyork/?outputType=xml",
-  "checked_at": "2026-12-19T15:54:19Z",
-  "last_success": "2026-12-19T15:54:19Z",
+  "checked_at": "2026-12-20T16:07:22Z",
+  "last_success": "2026-12-20T16:07:22Z",
   "first_checked": "2026-12-08T18:16:27Z"
  },
  "rss:Chelsea News": {
@@ -205,7 +205,7 @@
   "note": "No feed URL (Active site: feed unconfirmed)",
   "items": 0,
   "url": "https://www.chelseanewsny.com",
-  "checked_at": "2026-12-19T15:55:01Z",
+  "checked_at": "2026-12-20T16:08:04Z",
   "last_success": null,
   "first_checked": "2026-12-08T18:17:19Z"
  },
@@ -215,8 +215,8 @@
   "note": "newest item 2026-12-18",
   "items": 25,
   "url": "https://www.cityandstateny.com/rss/all/",
-  "checked_at": "2026-12-19T15:54:14Z",
-  "last_success": "2026-12-19T15:54:14Z",
+  "checked_at": "2026-12-20T16:07:16Z",
+  "last_success": "2026-12-20T16:07:16Z",
   "first_checked": "2026-12-08T18:16:24Z"
  },
  "rss:City Limits": {
@@ -225,8 +225,8 @@
   "note": "newest item 2026-12-18",
   "items": 10,
   "url": "https://citylimits.org/feed/",
-  "checked_at": "2026-12-19T15:54:00Z",
-  "last_success": "2026-12-19T15:54:00Z",
+  "checked_at": "2026-12-20T16:07:03Z",
+  "last_success": "2026-12-20T16:07:03Z",
   "first_checked": "2026-12-08T18:16:08Z"
  },
  "rss:Crain's New York": {
@@ -235,7 +235,7 @@
   "note": "HTTP 404",
   "items": 0,
   "url": "https://www.crainsnewyork.com/rss",
-  "checked_at": "2026-12-19T15:54:31Z",
+  "checked_at": "2026-12-20T16:07:35Z",
   "last_success": null,
   "first_checked": "2026-12-08T18:16:44Z"
  },
@@ -245,28 +245,28 @@
   "note": "newest item 2026-12-19",
   "items": 10,
   "url": "https://documentedny.com/feed/",
-  "checked_at": "2026-12-19T15:54:24Z",
-  "last_success": "2026-12-19T15:54:24Z",
+  "checked_at": "2026-12-20T16:07:27Z",
+  "last_success": "2026-12-20T16:07:27Z",
   "first_checked": "2026-12-08T18:16:34Z"
  },
  "rss:EV Grieve": {
   "source": "rss:EV Grieve",
   "status": "ok",
-  "note": "newest item 2026-12-19",
+  "note": "newest item 2026-12-20",
   "items": 25,
   "url": "https://evgrieve.com/feeds/posts/default",
-  "checked_at": "2026-12-19T15:55:01Z",
-  "last_success": "2026-12-19T15:55:01Z",
+  "checked_at": "2026-12-20T16:08:04Z",
+  "last_success": "2026-12-20T16:08:04Z",
   "first_checked": "2026-12-08T18:17:19Z"
  },
  "rss:El Diario NY": {
   "source": "rss:El Diario NY",
   "status": "ok",
-  "note": "newest item 2026-12-19",
+  "note": "newest item 2026-12-20",
   "items": 49,
   "url": "https://eldiariony.com/feed/",
-  "checked_at": "2026-12-19T15:54:22Z",
-  "last_success": "2026-12-19T15:54:22Z",
+  "checked_at": "2026-12-20T16:07:25Z",
+  "last_success": "2026-12-20T16:07:25Z",
   "first_checked": "2026-12-08T18:16:32Z"
  },
  "rss:Gotham Gazette": {
@@ -275,28 +275,28 @@
   "note": "Excluded in source sheet: Excluded: inactive",
   "items": 0,
   "url": "https://www.gothamgazette.com",
-  "checked_at": "2026-12-19T15:55:37Z",
+  "checked_at": "2026-12-20T16:09:58Z",
   "last_success": null,
   "first_checked": "2026-12-08T18:18:03Z"
  },
  "rss:Gothamist": {
   "source": "rss:Gothamist",
   "status": "ok",
-  "note": "newest item 2026-12-19",
+  "note": "newest item 2026-12-20",
   "items": 40,
   "url": "https://gothamist.com/feed",
-  "checked_at": "2026-12-19T15:53:58Z",
-  "last_success": "2026-12-19T15:53:58Z",
+  "checked_at": "2026-12-20T16:07:01Z",
+  "last_success": "2026-12-20T16:07:01Z",
   "first_checked": "2026-12-08T18:16:05Z"
  },
  "rss:Greenpointers": {
   "source": "rss:Greenpointers",
   "status": "ok",
-  "note": "newest item 2026-12-18",
-  "items": 10,
+  "note": "304 not modified",
+  "items": 0,
   "url": "https://greenpointers.com/feed/",
-  "checked_at": "2026-12-19T15:54:43Z",
-  "last_success": "2026-12-19T15:54:43Z",
+  "checked_at": "2026-12-20T16:07:46Z",
+  "last_success": "2026-12-20T16:07:46Z",
   "first_checked": "2026-12-08T18:16:58Z"
  },
  "rss:Harlem Community News": {
@@ -305,18 +305,18 @@
   "note": "304 not modified",
   "items": 0,
   "url": "https://www.harlemcommunitynews.com/feed/",
-  "checked_at": "2026-12-19T15:55:16Z",
-  "last_success": "2026-12-19T15:55:16Z",
+  "checked_at": "2026-12-20T16:08:18Z",
+  "last_success": "2026-12-20T16:08:18Z",
   "first_checked": "2026-12-08T18:17:36Z"
  },
  "rss:Harlem World Magazine": {
   "source": "rss:Harlem World Magazine",
   "status": "ok",
-  "note": "newest item 2026-12-18",
-  "items": 14,
+  "note": "304 not modified",
+  "items": 0,
   "url": "https://www.harlemworldmagazine.com/feed/",
-  "checked_at": "2026-12-19T15:55:10Z",
-  "last_success": "2026-12-19T15:55:10Z",
+  "checked_at": "2026-12-20T16:08:13Z",
+  "last_success": "2026-12-20T16:08:13Z",
   "first_checked": "2026-12-08T18:17:30Z"
  },
  "rss:Hell Gate": {
@@ -325,18 +325,18 @@
   "note": "HTTP 404",
   "items": 0,
   "url": "https://hellgatenyc.com/rss/",
-  "checked_at": "2026-12-19T15:54:02Z",
+  "checked_at": "2026-12-20T16:07:05Z",
   "last_success": null,
   "first_checked": "2026-12-08T18:16:10Z"
  },
  "rss:Manhattan Times": {
   "source": "rss:Manhattan Times",
-  "status": "error",
-  "note": "not a feed: <unknown>:2:119: not well-formed (invalid token)",
-  "items": 0,
+  "status": "ok",
+  "note": "newest item 2026-12-16",
+  "items": 8,
   "url": "https://www.manhattantimesnews.com/feed/",
-  "checked_at": "2026-12-19T15:55:18Z",
-  "last_success": "2026-12-17T17:14:48Z",
+  "checked_at": "2026-12-20T16:08:21Z",
+  "last_success": "2026-12-20T16:08:21Z",
   "first_checked": "2026-12-08T18:17:38Z"
  },
  "rss:NY Daily News": {
@@ -345,18 +345,18 @@
   "note": "HTTP 403",
   "items": 0,
   "url": "https://www.nydailynews.com/news/new-york/feed/",
-  "checked_at": "2026-12-19T15:54:29Z",
+  "checked_at": "2026-12-20T16:07:32Z",
   "last_success": null,
   "first_checked": "2026-12-08T18:16:41Z"
  },
  "rss:NY1": {
   "source": "rss:NY1",
   "status": "ok",
-  "note": "newest item 2026-12-18",
+  "note": "newest item 2026-12-20",
   "items": 100,
   "url": "https://www.ny1.com/services/contentfeed.nyc|all-boroughs|news.landing.rss",
-  "checked_at": "2026-12-19T15:54:20Z",
-  "last_success": "2026-12-19T15:54:20Z",
+  "checked_at": "2026-12-20T16:07:24Z",
+  "last_success": "2026-12-20T16:07:24Z",
   "first_checked": "2026-12-08T18:16:30Z"
  },
  "rss:New York Amsterdam News": {
@@ -365,38 +365,38 @@
   "note": "newest item 2026-12-19",
   "items": 10,
   "url": "https://www.amsterdamnews.com/feed/",
-  "checked_at": "2026-12-19T15:54:10Z",
-  "last_success": "2026-12-19T15:54:10Z",
+  "checked_at": "2026-12-20T16:07:13Z",
+  "last_success": "2026-12-20T16:07:13Z",
   "first_checked": "2026-12-08T18:16:19Z"
  },
  "rss:New York Post: Metro": {
   "source": "rss:New York Post: Metro",
   "status": "ok",
-  "note": "newest item 2026-12-19",
+  "note": "newest item 2026-12-20",
   "items": 20,
   "url": "https://nypost.com/metro/feed/",
-  "checked_at": "2026-12-19T15:54:27Z",
-  "last_success": "2026-12-19T15:54:27Z",
+  "checked_at": "2026-12-20T16:07:30Z",
+  "last_success": "2026-12-20T16:07:30Z",
   "first_checked": "2026-12-08T18:16:39Z"
  },
  "rss:New York Times: N.Y. Region": {
   "source": "rss:New York Times: N.Y. Region",
   "status": "ok",
-  "note": "newest item 2026-12-19",
+  "note": "newest item 2026-12-20",
   "items": 20,
   "url": "https://rss.nytimes.com/services/xml/rss/nyt/NYRegion.xml",
-  "checked_at": "2026-12-19T15:54:26Z",
-  "last_success": "2026-12-19T15:54:26Z",
+  "checked_at": "2026-12-20T16:07:29Z",
+  "last_success": "2026-12-20T16:07:29Z",
   "first_checked": "2026-12-08T18:16:36Z"
  },
  "rss:New York YIMBY": {
   "source": "rss:New York YIMBY",
   "status": "ok",
-  "note": "newest item 2026-12-19",
+  "note": "newest item 2026-12-20",
   "items": 5,
   "url": "https://newyorkyimby.com/feed",
-  "checked_at": "2026-12-19T15:54:05Z",
-  "last_success": "2026-12-19T15:54:05Z",
+  "checked_at": "2026-12-20T16:07:08Z",
+  "last_success": "2026-12-20T16:07:08Z",
   "first_checked": "2026-12-08T18:16:14Z"
  },
  "rss:Norwood News": {
@@ -405,7 +405,7 @@
   "note": "Excluded in source sheet: Excluded: inactive",
   "items": 0,
   "url": "https://www.norwoodnews.org",
-  "checked_at": "2026-12-19T15:55:37Z",
+  "checked_at": "2026-12-20T16:09:58Z",
   "last_success": null,
   "first_checked": "2026-12-08T18:18:03Z"
  },
@@ -415,7 +415,7 @@
   "note": "No feed URL (Active site: feed unconfirmed)",
   "items": 0,
   "url": "https://www.ourtownny.com",
-  "checked_at": "2026-12-19T15:55:06Z",
+  "checked_at": "2026-12-20T16:08:09Z",
   "last_success": null,
   "first_checked": "2026-12-08T18:17:25Z"
  },
@@ -425,7 +425,7 @@
   "note": "No feed URL (Active site: feed unconfirmed)",
   "items": 0,
   "url": "https://www.otdowntown.com",
-  "checked_at": "2026-12-19T15:54:57Z",
+  "checked_at": "2026-12-20T16:08:00Z",
   "last_success": null,
   "first_checked": "2026-12-08T18:17:15Z"
  },
@@ -435,28 +435,28 @@
   "note": "No feed URL (No feed: scrape)",
   "items": 0,
   "url": "https://patch.com/new-york/<site>",
-  "checked_at": "2026-12-19T15:54:08Z",
+  "checked_at": "2026-12-20T16:07:11Z",
   "last_success": null,
   "first_checked": "2026-12-08T18:16:17Z"
  },
  "rss:PoliticsNY": {
   "source": "rss:PoliticsNY",
   "status": "ok",
-  "note": "newest item 2026-12-18",
+  "note": "newest item 2026-12-19",
   "items": 18,
   "url": "https://www.politicsny.com/feed/",
-  "checked_at": "2026-12-19T15:54:12Z",
-  "last_success": "2026-12-19T15:54:12Z",
+  "checked_at": "2026-12-20T16:07:15Z",
+  "last_success": "2026-12-20T16:07:15Z",
   "first_checked": "2026-12-08T18:16:22Z"
  },
  "rss:QNS": {
   "source": "rss:QNS",
   "status": "ok",
-  "note": "newest item 2026-12-19",
+  "note": "newest item 2026-12-20",
   "items": 18,
   "url": "https://qns.com/feed/",
-  "checked_at": "2026-12-19T15:55:23Z",
-  "last_success": "2026-12-19T15:55:23Z",
+  "checked_at": "2026-12-20T16:08:26Z",
+  "last_success": "2026-12-20T16:08:26Z",
   "first_checked": "2026-12-08T18:17:45Z"
  },
  "rss:Queens Chronicle": {
@@ -465,7 +465,7 @@
   "note": "Excluded in source sheet: Excluded: inactive",
   "items": 0,
   "url": null,
-  "checked_at": "2026-12-19T15:55:37Z",
+  "checked_at": "2026-12-20T16:09:58Z",
   "last_success": null,
   "first_checked": "2026-12-08T18:18:03Z"
  },
@@ -475,17 +475,17 @@
   "note": "No feed URL (Active site: feed unconfirmed)",
   "items": 0,
   "url": "https://queenseagle.com",
-  "checked_at": "2026-12-19T15:55:23Z",
+  "checked_at": "2026-12-20T16:08:26Z",
   "last_success": null,
   "first_checked": "2026-12-08T18:17:45Z"
  },
  "rss:Queens Gazette": {
   "source": "rss:Queens Gazette",
-  "status": "ok",
-  "note": "newest item 2026-12-16",
-  "items": 10,
+  "status": "error",
+  "note": "ConnectTimeout: timed out",
+  "items": 0,
   "url": "https://www.qgazette.com/rss/",
-  "checked_at": "2026-12-19T15:55:28Z",
+  "checked_at": "2026-12-20T16:09:10Z",
   "last_success": "2026-12-19T15:55:28Z",
   "first_checked": "2026-12-08T18:17:51Z"
  },
@@ -495,8 +495,8 @@
   "note": "newest item 2026-12-17",
   "items": 10,
   "url": "https://queensledger.com/feed/",
-  "checked_at": "2026-12-19T15:55:25Z",
-  "last_success": "2026-12-19T15:55:25Z",
+  "checked_at": "2026-12-20T16:08:28Z",
+  "last_success": "2026-12-20T16:08:28Z",
   "first_checked": "2026-12-08T18:17:48Z"
  },
  "rss:Queens Post sites": {
@@ -505,7 +505,7 @@
   "note": "Excluded in source sheet: Excluded: inactive",
   "items": 0,
   "url": null,
-  "checked_at": "2026-12-19T15:55:37Z",
+  "checked_at": "2026-12-20T16:09:58Z",
   "last_success": null,
   "first_checked": "2026-12-08T18:18:03Z"
  },
@@ -515,18 +515,18 @@
   "note": "HTTP 404",
   "items": 0,
   "url": "https://www.redhookstar.com/feed/",
-  "checked_at": "2026-12-19T15:54:54Z",
+  "checked_at": "2026-12-20T16:07:58Z",
   "last_success": null,
   "first_checked": "2026-12-08T18:17:12Z"
  },
  "rss:SILive / Staten Island Advance": {
   "source": "rss:SILive / Staten Island Advance",
   "status": "ok",
-  "note": "newest item 2026-12-19",
+  "note": "newest item 2026-12-20",
   "items": 50,
   "url": "https://www.silive.com/arc/outboundfeeds/rss/?outputType=xml",
-  "checked_at": "2026-12-19T15:55:36Z",
-  "last_success": "2026-12-19T15:55:36Z",
+  "checked_at": "2026-12-20T16:09:56Z",
+  "last_success": "2026-12-20T16:09:56Z",
   "first_checked": "2026-12-08T18:18:01Z"
  },
  "rss:Staten Islander News": {
@@ -535,7 +535,7 @@
   "note": "HTTP 403",
   "items": 0,
   "url": "https://statenislander.org/feed/",
-  "checked_at": "2026-12-19T15:55:37Z",
+  "checked_at": "2026-12-20T16:09:58Z",
   "last_success": null,
   "first_checked": "2026-12-08T18:18:03Z"
  },
@@ -545,8 +545,8 @@
   "note": "newest item 2026-12-18",
   "items": 10,
   "url": "https://nyc.streetsblog.org/feed",
-  "checked_at": "2026-12-19T15:53:56Z",
-  "last_success": "2026-12-19T15:53:56Z",
+  "checked_at": "2026-12-20T16:06:59Z",
+  "last_success": "2026-12-20T16:06:59Z",
   "first_checked": "2026-12-08T18:16:03Z"
  },
  "rss:THE CITY": {
@@ -555,18 +555,18 @@
   "note": "newest item 2026-12-18",
   "items": 10,
   "url": "https://www.thecity.nyc/feed/",
-  "checked_at": "2026-12-19T15:53:55Z",
-  "last_success": "2026-12-19T15:53:55Z",
+  "checked_at": "2026-12-20T16:06:58Z",
+  "last_success": "2026-12-20T16:06:58Z",
   "first_checked": "2026-12-08T18:16:01Z"
  },
  "rss:The Bronx Free Press": {
   "source": "rss:The Bronx Free Press",
-  "status": "error",
-  "note": "not a feed: <unknown>:2:119: not well-formed (invalid token)",
+  "status": "ok",
+  "note": "304 not modified",
   "items": 0,
   "url": "https://www.thebronxfreepress.com/feed/",
-  "checked_at": "2026-12-19T15:55:21Z",
-  "last_success": "2026-12-17T17:14:52Z",
+  "checked_at": "2026-12-20T16:08:24Z",
+  "last_success": "2026-12-20T16:08:24Z",
   "first_checked": "2026-12-08T18:17:44Z"
  },
  "rss:The Greenline": {
@@ -575,8 +575,8 @@
   "note": "304 not modified",
   "items": 0,
   "url": "https://northbrooklynnews.com/feed",
-  "checked_at": "2026-12-19T15:54:44Z",
-  "last_success": "2026-12-19T15:54:44Z",
+  "checked_at": "2026-12-20T16:07:47Z",
+  "last_success": "2026-12-20T16:07:47Z",
   "first_checked": "2026-12-08T18:17:00Z"
  },
  "rss:The Real Deal": {
@@ -585,7 +585,7 @@
   "note": "no entries",
   "items": 0,
   "url": "https://therealdeal.com/new-york/feed/",
-  "checked_at": "2026-12-19T15:54:33Z",
+  "checked_at": "2026-12-20T16:07:36Z",
   "last_success": null,
   "first_checked": "2026-12-08T18:16:46Z"
  },
@@ -595,7 +595,7 @@
   "note": "No feed URL (Active site: feed unconfirmed)",
   "items": 0,
   "url": "https://www.riverdalepress.com",
-  "checked_at": "2026-12-19T15:55:21Z",
+  "checked_at": "2026-12-20T16:08:24Z",
   "last_success": null,
   "first_checked": "2026-12-08T18:17:44Z"
  },
@@ -605,8 +605,8 @@
   "note": "newest item 2026-12-17",
   "items": 10,
   "url": "https://www.rockawaytimes.com/feed/",
-  "checked_at": "2026-12-19T15:55:34Z",
-  "last_success": "2026-12-19T15:55:34Z",
+  "checked_at": "2026-12-20T16:09:54Z",
+  "last_success": "2026-12-20T16:09:54Z",
   "first_checked": "2026-12-08T18:17:58Z"
  },
  "rss:The Village Sun": {
@@ -615,17 +615,17 @@
   "note": "Excluded in source sheet: Excluded: inactive",
   "items": 0,
   "url": "https://thevillagesun.com/feed",
-  "checked_at": "2026-12-19T15:55:37Z",
+  "checked_at": "2026-12-20T16:09:58Z",
   "last_success": null,
   "first_checked": "2026-12-08T18:18:03Z"
  },
  "rss:The Wave": {
   "source": "rss:The Wave",
-  "status": "ok",
-  "note": "newest item 2026-12-18",
-  "items": 10,
+  "status": "error",
+  "note": "ConnectTimeout: timed out",
+  "items": 0,
   "url": "https://www.rockawave.com/rss/",
-  "checked_at": "2026-12-19T15:55:31Z",
+  "checked_at": "2026-12-20T16:09:52Z",
   "last_success": "2026-12-19T15:55:31Z",
   "first_checked": "2026-12-08T18:17:55Z"
  },
@@ -635,48 +635,48 @@
   "note": "ConnectError: [Errno -2] Name or service not known",
   "items": 0,
   "url": "https://www.townandvillage.net/feed/",
-  "checked_at": "2026-12-19T15:55:04Z",
+  "checked_at": "2026-12-20T16:08:08Z",
   "last_success": null,
   "first_checked": "2026-12-08T18:17:23Z"
  },
  "rss:Tribeca Citizen": {
   "source": "rss:Tribeca Citizen",
   "status": "ok",
-  "note": "newest item 2026-12-19",
-  "items": 10,
+  "note": "304 not modified",
+  "items": 0,
   "url": "https://tribecacitizen.com/feed/",
-  "checked_at": "2026-12-19T15:54:57Z",
-  "last_success": "2026-12-19T15:54:57Z",
+  "checked_at": "2026-12-20T16:08:00Z",
+  "last_success": "2026-12-20T16:08:00Z",
   "first_checked": "2026-12-08T18:17:15Z"
  },
  "rss:Upper East Site": {
   "source": "rss:Upper East Site",
   "status": "ok",
-  "note": "newest item 2026-12-19",
-  "items": 9,
+  "note": "newest item 2026-12-20",
+  "items": 10,
   "url": "https://www.uppereastsite.com/feed/",
-  "checked_at": "2026-12-19T15:55:08Z",
-  "last_success": "2026-12-19T15:55:08Z",
+  "checked_at": "2026-12-20T16:08:11Z",
+  "last_success": "2026-12-20T16:08:11Z",
   "first_checked": "2026-12-08T18:17:28Z"
  },
  "rss:W42ST": {
   "source": "rss:W42ST",
   "status": "ok",
-  "note": "newest item 2026-12-19",
-  "items": 10,
+  "note": "304 not modified",
+  "items": 0,
   "url": "https://w42st.com/feed/",
-  "checked_at": "2026-12-19T15:55:02Z",
-  "last_success": "2026-12-19T15:55:02Z",
+  "checked_at": "2026-12-20T16:08:06Z",
+  "last_success": "2026-12-20T16:08:06Z",
   "first_checked": "2026-12-08T18:17:21Z"
  },
  "rss:West Side Rag": {
   "source": "rss:West Side Rag",
   "status": "ok",
-  "note": "newest item 2026-12-19",
+  "note": "newest item 2026-12-20",
   "items": 12,
   "url": "https://www.westsiderag.com/feed",
-  "checked_at": "2026-12-19T15:55:06Z",
-  "last_success": "2026-12-19T15:55:06Z",
+  "checked_at": "2026-12-20T16:08:09Z",
+  "last_success": "2026-12-20T16:08:09Z",
   "first_checked": "2026-12-08T18:17:25Z"
  },
  "rss:West Side Spirit": {
@@ -685,18 +685,18 @@
   "note": "No feed URL (Active site: feed unconfirmed)",
   "items": 0,
   "url": "https://www.westsidespirit.com",
-  "checked_at": "2026-12-19T15:55:06Z",
+  "checked_at": "2026-12-20T16:08:09Z",
   "last_success": null,
   "first_checked": "2026-12-08T18:17:25Z"
  },
  "rss:amNY": {
   "source": "rss:amNY",
   "status": "ok",
-  "note": "newest item 2026-12-19",
+  "note": "newest item 2026-12-20",
   "items": 9,
   "url": "https://www.amny.com/feed/",
-  "checked_at": "2026-12-19T15:54:03Z",
-  "last_success": "2026-12-19T15:54:03Z",
+  "checked_at": "2026-12-20T16:07:06Z",
+  "last_success": "2026-12-20T16:07:06Z",
   "first_checked": "2026-12-08T18:16:12Z"
  },
  "youtube": {
@@ -705,7 +705,7 @@
   "note": "YOUTUBE_API_KEY not set",
   "items": 0,
   "url": null,
-  "checked_at": "2026-12-19T15:56:09Z",
+  "checked_at": "2026-12-20T16:10:27Z",
   "last_success": null,
   "first_checked": "2026-12-08T18:18:20Z"
  }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T15:53:52Z",
+ "generated_at": "2026-12-20T16:06:55Z",
  "items": [
   {
    "term": "manhattan supreme court",
@@ -13,25 +13,25 @@
    ]
   },
   {
-   "term": "world trade center",
-   "district_guess": "MN1",
-   "signal_count_7d": 5,
-   "first_seen": "2026-12-14T20:49:00Z",
+   "term": "supreme court",
+   "district_guess": "SI1",
+   "signal_count_7d": 6,
+   "first_seen": "2026-12-14T22:25:25Z",
    "sample_links": [
-    "https://tribecacitizen.com/2026/12/16/battery-park-city-designer-dies/",
-    "https://www.thecityreporter.nyc/2026/12/17/trash-tattoo-sanitation-garbage-ink-brooklyn/",
-    "https://bushwickdaily.com/entertainment/andy-karl-stars-as-scrooge-in-a-christmas-carol-at-world-trade-center-through-january-3/"
+    "https://www.silive.com/nation/2026/12/supreme-court-takes-up-new-gun-case-could-ammunition-limits-disappear-nationwide.html",
+    "https://www.silive.com/nation/2026/12/can-using-a-car-turn-kidnapping-into-a-federal-crime-supreme-court-justice-raises-concerns.html",
+    "https://www.silive.com/nation/2026/12/can-websites-share-what-videos-you-watch-supreme-court-ruling-raises-new-questions.html"
    ]
   },
   {
-   "term": "supreme court",
-   "district_guess": "SI1",
+   "term": "canal st",
+   "district_guess": "MN3",
    "signal_count_7d": 5,
-   "first_seen": "2026-12-14T22:25:25Z",
+   "first_seen": "2026-12-13T15:00:00Z",
    "sample_links": [
-    "https://www.silive.com/nation/2026/12/supreme-court-weighs-95000-plane-seizure-over-72-beers-is-the-punishment-too-harsh.html",
-    "https://www.silive.com/nation/2026/12/supreme-court-takes-up-new-gun-case-could-ammunition-limits-disappear-nationwide.html",
-    "https://www.silive.com/nation/2026/12/can-using-a-car-turn-kidnapping-into-a-federal-crime-supreme-court-justice-raises-concerns.html"
+    "https://www.amny.com/news/chinatown-street-vendor-punches-cop-12152026/",
+    "https://tribecacitizen.com/2026/12/17/newsletter-december-17-2/",
+    "https://nypost.com/2026/12/19/us-news/christmas-shoppers-flock-to-nycs-canal-street-for-counterfeit-designer-goods/"
    ]
   }
  ]
