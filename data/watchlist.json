@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T16:06:55Z",
+ "generated_at": "2026-12-21T20:13:58Z",
  "items": [
   {
    "term": "manhattan supreme court",
@@ -24,14 +24,14 @@
    ]
   },
   {
-   "term": "canal st",
-   "district_guess": "MN3",
+   "term": "world trade center",
+   "district_guess": "MN1",
    "signal_count_7d": 5,
-   "first_seen": "2026-12-13T15:00:00Z",
+   "first_seen": "2026-12-14T20:49:00Z",
    "sample_links": [
-    "https://www.amny.com/news/chinatown-street-vendor-punches-cop-12152026/",
-    "https://tribecacitizen.com/2026/12/17/newsletter-december-17-2/",
-    "https://nypost.com/2026/12/19/us-news/christmas-shoppers-flock-to-nycs-canal-street-for-counterfeit-designer-goods/"
+    "https://tribecacitizen.com/2026/12/16/battery-park-city-designer-dies/",
+    "https://www.thecityreporter.nyc/2026/12/17/trash-tattoo-sanitation-garbage-ink-brooklyn/",
+    "https://bushwickdaily.com/entertainment/andy-karl-stars-as-scrooge-in-a-christmas-carol-at-world-trade-center-through-january-3/"
    ]
   }
  ]
