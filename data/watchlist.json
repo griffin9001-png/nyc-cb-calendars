@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T20:13:58Z",
+ "generated_at": "2026-12-22T17:57:42Z",
  "items": [
   {
    "term": "manhattan supreme court",
@@ -15,23 +15,45 @@
   {
    "term": "supreme court",
    "district_guess": "SI1",
-   "signal_count_7d": 6,
-   "first_seen": "2026-12-14T22:25:25Z",
+   "signal_count_7d": 7,
+   "first_seen": "2026-12-18T11:00:01Z",
    "sample_links": [
-    "https://www.silive.com/nation/2026/12/supreme-court-takes-up-new-gun-case-could-ammunition-limits-disappear-nationwide.html",
-    "https://www.silive.com/nation/2026/12/can-using-a-car-turn-kidnapping-into-a-federal-crime-supreme-court-justice-raises-concerns.html",
-    "https://www.silive.com/nation/2026/12/can-websites-share-what-videos-you-watch-supreme-court-ruling-raises-new-questions.html"
+    "https://bushwickdaily.com/news/federal-judge-dismisses-st-johns-university-bid-to-avoid-state-labor-law/",
+    "https://www.silive.com/politics/2026/12/hegseth-scorned-after-west-point-disses-hollywood-icon-supreme-court-jurist.html",
+    "https://www.silive.com/politics/2026/12/forget-impeachment-dems-bill-would-instantly-boot-3-conservative-supreme-court-justices.html"
    ]
   },
   {
-   "term": "world trade center",
-   "district_guess": "MN1",
+   "term": "york public library",
+   "district_guess": "BK4",
    "signal_count_7d": 5,
-   "first_seen": "2026-12-14T20:49:00Z",
+   "first_seen": "2026-12-15T11:18:05Z",
    "sample_links": [
-    "https://tribecacitizen.com/2026/12/16/battery-park-city-designer-dies/",
-    "https://www.thecityreporter.nyc/2026/12/17/trash-tattoo-sanitation-garbage-ink-brooklyn/",
-    "https://bushwickdaily.com/entertainment/andy-karl-stars-as-scrooge-in-a-christmas-carol-at-world-trade-center-through-january-3/"
+    "https://bushwickdaily.com/news/cork-born-samantha-barry-appointed-to-rt-board/",
+    "https://bushwickdaily.com/news/sonia-manzano-brings-almas-way-to-parkchester-library-in-the-bronx/",
+    "https://bushwickdaily.com/news/yoshitomo-naras-2011-painting-sells-for-159-million-in-new-york/"
+   ]
+  },
+  {
+   "term": "west 72nd st",
+   "district_guess": "MN7",
+   "signal_count_7d": 5,
+   "first_seen": "2026-12-17T17:56:35Z",
+   "sample_links": [
+    "https://www.westsiderag.com/2026/12/21/monday-bulletin-uwsers-discuss-their-gift-lists-actors-continue-the-fight-for-uws-church-soon-to-reopen-cafe-des-artistes-names-a-chef",
+    "https://www.westsiderag.com/2026/12/21/heres-the-uws-dish-shibashi72s-chicken-udon-soup",
+    "https://bushwickdaily.com/news/nypd-captures-red-fox-spotted-repeatedly-on-upper-west-side-streets/"
+   ]
+  },
+  {
+   "term": "brooklyn public library",
+   "district_guess": "BK9",
+   "signal_count_7d": 5,
+   "first_seen": "2026-12-18T14:18:00Z",
+   "sample_links": [
+    "https://www.brownstoner.com/brooklyn-life/daily-links-roads-remain-closed-in-sunset-park-following-massive-sinkhole/",
+    "https://www.caribbeanlife.com/persaud-100k-center-for-brooklyn-history/",
+    "https://bushwickdaily.com/news/brooklyn-public-library-announces-105-favorite-reads-for-2026/"
    ]
   }
  ]
