@@ -1,59 +1,70 @@
 {
- "generated_at": "2026-12-22T17:57:42Z",
+ "generated_at": "2026-12-23T17:54:04Z",
  "items": [
-  {
-   "term": "manhattan supreme court",
-   "district_guess": "QN14",
-   "signal_count_7d": 7,
-   "first_seen": "2026-12-15T19:02:17Z",
-   "sample_links": [
-    "https://www.6sqft.com/nyc-landlords-revive-fight-over-rent-freeze-with-court-appeal/",
-    "https://www.rockawave.com/articles/eric-ulrich-convicted-of-bribery-in-corruption-trial/",
-    "https://nypost.com/2026/12/19/us-news/what-happens-next-for-luigi-mangione-after-federal-sentencing/"
-   ]
-  },
   {
    "term": "supreme court",
    "district_guess": "SI1",
-   "signal_count_7d": 7,
+   "signal_count_7d": 9,
    "first_seen": "2026-12-18T11:00:01Z",
    "sample_links": [
-    "https://bushwickdaily.com/news/federal-judge-dismisses-st-johns-university-bid-to-avoid-state-labor-law/",
-    "https://www.silive.com/politics/2026/12/hegseth-scorned-after-west-point-disses-hollywood-icon-supreme-court-jurist.html",
-    "https://www.silive.com/politics/2026/12/forget-impeachment-dems-bill-would-instantly-boot-3-conservative-supreme-court-justices.html"
-   ]
-  },
-  {
-   "term": "york public library",
-   "district_guess": "BK4",
-   "signal_count_7d": 5,
-   "first_seen": "2026-12-15T11:18:05Z",
-   "sample_links": [
-    "https://bushwickdaily.com/news/cork-born-samantha-barry-appointed-to-rt-board/",
-    "https://bushwickdaily.com/news/sonia-manzano-brings-almas-way-to-parkchester-library-in-the-bronx/",
-    "https://bushwickdaily.com/news/yoshitomo-naras-2011-painting-sells-for-159-million-in-new-york/"
-   ]
-  },
-  {
-   "term": "west 72nd st",
-   "district_guess": "MN7",
-   "signal_count_7d": 5,
-   "first_seen": "2026-12-17T17:56:35Z",
-   "sample_links": [
-    "https://www.westsiderag.com/2026/12/21/monday-bulletin-uwsers-discuss-their-gift-lists-actors-continue-the-fight-for-uws-church-soon-to-reopen-cafe-des-artistes-names-a-chef",
-    "https://www.westsiderag.com/2026/12/21/heres-the-uws-dish-shibashi72s-chicken-udon-soup",
-    "https://bushwickdaily.com/news/nypd-captures-red-fox-spotted-repeatedly-on-upper-west-side-streets/"
+    "http://www.ny1.com/nyc/all-boroughs/papers/2026/12/23/in-the-papers-122326",
+    "https://www.silive.com/nation/2026/12/supreme-court-tries-to-limit-doj-investigation-into-abortion-ruling-leak-report-says.html",
+    "https://www.silive.com/nation/2026/12/supreme-court-divided-over-ar-15-bans-what-could-the-ruling-mean-for-gun-owners.html"
    ]
   },
   {
    "term": "brooklyn public library",
    "district_guess": "BK9",
-   "signal_count_7d": 5,
+   "signal_count_7d": 6,
    "first_seen": "2026-12-18T14:18:00Z",
    "sample_links": [
-    "https://www.brownstoner.com/brooklyn-life/daily-links-roads-remain-closed-in-sunset-park-following-massive-sinkhole/",
     "https://www.caribbeanlife.com/persaud-100k-center-for-brooklyn-history/",
-    "https://bushwickdaily.com/news/brooklyn-public-library-announces-105-favorite-reads-for-2026/"
+    "https://bushwickdaily.com/news/brooklyn-public-library-announces-105-favorite-reads-for-2026/",
+    "https://www.bkreader.com/non-profit-community/brooklyn-public-library-reopens-carroll-gardens-branch-after-renovation-13163686"
+   ]
+  },
+  {
+   "term": "manhattan supreme court",
+   "district_guess": "QN14",
+   "signal_count_7d": 5,
+   "first_seen": "2026-12-16T21:10:40Z",
+   "sample_links": [
+    "https://www.rockawave.com/articles/eric-ulrich-convicted-of-bribery-in-corruption-trial/",
+    "https://nypost.com/2026/12/19/us-news/what-happens-next-for-luigi-mangione-after-federal-sentencing/",
+    "https://www.thecityreporter.nyc/2026/12/22/empower-app-investigation-attorney-general/"
+   ]
+  },
+  {
+   "term": "madison square garden",
+   "district_guess": "MN9",
+   "signal_count_7d": 5,
+   "first_seen": "2026-12-17T00:36:37.661Z",
+   "sample_links": [
+    "https://www.amny.com/sports/rangers-extend-tye-kartye-with-4-year-deal/",
+    "https://www.amny.com/entertainment/music/andrea-bocelli-celebrates-romanza-madison-square-garden/",
+    "https://bsky.app/profile/spacemonkeyx.bsky.social/post/3n5dppruf4c2g"
+   ]
+  },
+  {
+   "term": "rockaway beach",
+   "district_guess": "QN14",
+   "signal_count_7d": 5,
+   "first_seen": "2026-12-17T06:28:09Z",
+   "sample_links": [
+    "https://www.rockawave.com/articles/the-glorified-tomato-436/",
+    "https://qns.com/2026/12/edgemere-parolee-kidnapping-boys/",
+    "https://www.rockawave.com/articles/rotator-cuff-tear-tips-queens-rockaways/"
+   ]
+  },
+  {
+   "term": "marcy ave",
+   "district_guess": "BK1",
+   "signal_count_7d": 5,
+   "first_seen": "2026-12-19T07:47:53Z",
+   "sample_links": [
+    "https://nyc.streetsblog.org/2026/12/21/safety-last-under-fire-from-anti-safety-revanchists-dot-waters-down-bklyn-bike-lane-plan",
+    "https://greenpointers.com/2026/12/22/brooklyn-art-haus-starts-crowdfunding-campaign-to-prevent-potential-closure/",
+    "https://gothamist.com/news/teen-dead-after-subway-surfing-on-brooklyn-j-train-police-said"
    ]
   }
  ]
