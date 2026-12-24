@@ -1,48 +1,37 @@
 {
- "generated_at": "2026-12-23T17:54:04Z",
+ "generated_at": "2026-12-24T17:42:18Z",
  "items": [
   {
    "term": "supreme court",
    "district_guess": "SI1",
-   "signal_count_7d": 9,
+   "signal_count_7d": 10,
    "first_seen": "2026-12-18T11:00:01Z",
    "sample_links": [
-    "http://www.ny1.com/nyc/all-boroughs/papers/2026/12/23/in-the-papers-122326",
     "https://www.silive.com/nation/2026/12/supreme-court-tries-to-limit-doj-investigation-into-abortion-ruling-leak-report-says.html",
-    "https://www.silive.com/nation/2026/12/supreme-court-divided-over-ar-15-bans-what-could-the-ruling-mean-for-gun-owners.html"
+    "https://www.silive.com/nation/2026/12/supreme-court-divided-over-ar-15-bans-what-could-the-ruling-mean-for-gun-owners.html",
+    "https://amsterdamnews.com/news/2026/12/24/best-of-2026/"
    ]
   },
   {
    "term": "brooklyn public library",
    "district_guess": "BK9",
-   "signal_count_7d": 6,
+   "signal_count_7d": 7,
    "first_seen": "2026-12-18T14:18:00Z",
    "sample_links": [
-    "https://www.caribbeanlife.com/persaud-100k-center-for-brooklyn-history/",
     "https://bushwickdaily.com/news/brooklyn-public-library-announces-105-favorite-reads-for-2026/",
-    "https://www.bkreader.com/non-profit-community/brooklyn-public-library-reopens-carroll-gardens-branch-after-renovation-13163686"
+    "https://www.bkreader.com/non-profit-community/brooklyn-public-library-reopens-carroll-gardens-branch-after-renovation-13163686",
+    "https://www.qgazette.com/articles/most-checked-out-books-at-the-library/"
    ]
   },
   {
-   "term": "manhattan supreme court",
-   "district_guess": "QN14",
-   "signal_count_7d": 5,
-   "first_seen": "2026-12-16T21:10:40Z",
-   "sample_links": [
-    "https://www.rockawave.com/articles/eric-ulrich-convicted-of-bribery-in-corruption-trial/",
-    "https://nypost.com/2026/12/19/us-news/what-happens-next-for-luigi-mangione-after-federal-sentencing/",
-    "https://www.thecityreporter.nyc/2026/12/22/empower-app-investigation-attorney-general/"
-   ]
-  },
-  {
-   "term": "madison square garden",
+   "term": "york public library",
    "district_guess": "MN9",
    "signal_count_7d": 5,
-   "first_seen": "2026-12-17T00:36:37.661Z",
+   "first_seen": "2026-12-17T05:00:00Z",
    "sample_links": [
-    "https://www.amny.com/sports/rangers-extend-tye-kartye-with-4-year-deal/",
-    "https://www.amny.com/entertainment/music/andrea-bocelli-celebrates-romanza-madison-square-garden/",
-    "https://bsky.app/profile/spacemonkeyx.bsky.social/post/3n5dppruf4c2g"
+    "https://www.qgazette.com/articles/most-checked-out-books-at-the-library/",
+    "https://www.nytimes.com/2026/12/24/arts/moby-dick-first-edition-new-york-public-library-heist.html",
+    "https://gothamist.com/news/early-addition-the-nypls-white-whale-getting-back-its-1st-edition-of-moby-dick"
    ]
   },
   {
@@ -54,17 +43,6 @@
     "https://www.rockawave.com/articles/the-glorified-tomato-436/",
     "https://qns.com/2026/12/edgemere-parolee-kidnapping-boys/",
     "https://www.rockawave.com/articles/rotator-cuff-tear-tips-queens-rockaways/"
-   ]
-  },
-  {
-   "term": "marcy ave",
-   "district_guess": "BK1",
-   "signal_count_7d": 5,
-   "first_seen": "2026-12-19T07:47:53Z",
-   "sample_links": [
-    "https://nyc.streetsblog.org/2026/12/21/safety-last-under-fire-from-anti-safety-revanchists-dot-waters-down-bklyn-bike-lane-plan",
-    "https://greenpointers.com/2026/12/22/brooklyn-art-haus-starts-crowdfunding-campaign-to-prevent-potential-closure/",
-    "https://gothamist.com/news/teen-dead-after-subway-surfing-on-brooklyn-j-train-police-said"
    ]
   }
  ]
