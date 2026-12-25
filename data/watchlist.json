@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T17:42:18Z",
+ "generated_at": "2026-12-25T17:42:43Z",
  "items": [
   {
    "term": "supreme court",
@@ -14,35 +14,35 @@
   },
   {
    "term": "brooklyn public library",
-   "district_guess": "BK9",
-   "signal_count_7d": 7,
+   "district_guess": "BK8",
+   "signal_count_7d": 9,
    "first_seen": "2026-12-18T14:18:00Z",
    "sample_links": [
-    "https://bushwickdaily.com/news/brooklyn-public-library-announces-105-favorite-reads-for-2026/",
-    "https://www.bkreader.com/non-profit-community/brooklyn-public-library-reopens-carroll-gardens-branch-after-renovation-13163686",
-    "https://www.qgazette.com/articles/most-checked-out-books-at-the-library/"
+    "https://www.6sqft.com/here-are-the-library-books-new-yorkers-borrowed-most-in-2026/",
+    "https://bushwickdaily.com/news/sen-roxanne-persaud-secures-100000-for-center-for-brooklyn-history/",
+    "https://www.amny.com/entertainment/arts-entertainment/2026-top-books-that-new-yorkers-checked-out/"
    ]
   },
   {
    "term": "york public library",
    "district_guess": "MN9",
-   "signal_count_7d": 5,
-   "first_seen": "2026-12-17T05:00:00Z",
+   "signal_count_7d": 6,
+   "first_seen": "2026-12-23T10:13:24Z",
    "sample_links": [
-    "https://www.qgazette.com/articles/most-checked-out-books-at-the-library/",
-    "https://www.nytimes.com/2026/12/24/arts/moby-dick-first-edition-new-york-public-library-heist.html",
-    "https://gothamist.com/news/early-addition-the-nypls-white-whale-getting-back-its-1st-edition-of-moby-dick"
+    "https://gothamist.com/news/early-addition-the-nypls-white-whale-getting-back-its-1st-edition-of-moby-dick",
+    "https://www.6sqft.com/here-are-the-library-books-new-yorkers-borrowed-most-in-2026/",
+    "https://www.amny.com/entertainment/arts-entertainment/2026-top-books-that-new-yorkers-checked-out/"
    ]
   },
   {
-   "term": "rockaway beach",
-   "district_guess": "QN14",
+   "term": "queens public library",
+   "district_guess": "QN1",
    "signal_count_7d": 5,
-   "first_seen": "2026-12-17T06:28:09Z",
+   "first_seen": "2026-12-22T16:10:27Z",
    "sample_links": [
-    "https://www.rockawave.com/articles/the-glorified-tomato-436/",
-    "https://qns.com/2026/12/edgemere-parolee-kidnapping-boys/",
-    "https://www.rockawave.com/articles/rotator-cuff-tear-tips-queens-rockaways/"
+    "https://qns.com/2026/12/south-hollis-christmas-toy-drive/",
+    "https://www.6sqft.com/here-are-the-library-books-new-yorkers-borrowed-most-in-2026/",
+    "https://www.amny.com/entertainment/arts-entertainment/2026-top-books-that-new-yorkers-checked-out/"
    ]
   }
  ]
