@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-25T17:42:43Z",
+ "generated_at": "2026-12-26T16:50:44Z",
  "items": [
   {
    "term": "supreme court",
    "district_guess": "SI1",
-   "signal_count_7d": 10,
-   "first_seen": "2026-12-18T11:00:01Z",
+   "signal_count_7d": 8,
+   "first_seen": "2026-12-19T10:30:00Z",
    "sample_links": [
     "https://www.silive.com/nation/2026/12/supreme-court-tries-to-limit-doj-investigation-into-abortion-ruling-leak-report-says.html",
     "https://www.silive.com/nation/2026/12/supreme-court-divided-over-ar-15-bans-what-could-the-ruling-mean-for-gun-owners.html",
@@ -15,8 +15,8 @@
   {
    "term": "brooklyn public library",
    "district_guess": "BK8",
-   "signal_count_7d": 9,
-   "first_seen": "2026-12-18T14:18:00Z",
+   "signal_count_7d": 8,
+   "first_seen": "2026-12-20T15:00:00Z",
    "sample_links": [
     "https://www.6sqft.com/here-are-the-library-books-new-yorkers-borrowed-most-in-2026/",
     "https://bushwickdaily.com/news/sen-roxanne-persaud-secures-100000-for-center-for-brooklyn-history/",
