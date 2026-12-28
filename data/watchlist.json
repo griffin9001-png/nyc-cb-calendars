@@ -1,26 +1,48 @@
 {
- "generated_at": "2026-12-27T17:22:23Z",
+ "generated_at": "2026-12-28T21:28:42Z",
  "items": [
   {
    "term": "supreme court",
    "district_guess": "SI1",
    "signal_count_7d": 8,
-   "first_seen": "2026-12-20T10:30:00Z",
+   "first_seen": "2026-12-22T17:34:31Z",
    "sample_links": [
-    "https://www.silive.com/nation/2026/12/supreme-court-divided-over-ar-15-bans-what-could-the-ruling-mean-for-gun-owners.html",
     "https://amsterdamnews.com/news/2026/12/24/best-of-2026/",
-    "https://www.silive.com/nation/2026/12/what-happens-if-someone-illegally-downloads-music-using-your-home-internet-connection.html"
+    "https://www.silive.com/nation/2026/12/what-happens-if-someone-illegally-downloads-music-using-your-home-internet-connection.html",
+    "https://www.caribbeanlife.com/spain-court-upholds-rubiales-conviction/"
    ]
   },
   {
    "term": "brooklyn public library",
-   "district_guess": "BK8",
-   "signal_count_7d": 8,
-   "first_seen": "2026-12-20T15:00:00Z",
+   "district_guess": "BK1",
+   "signal_count_7d": 7,
+   "first_seen": "2026-12-21T13:30:00Z",
    "sample_links": [
     "https://www.6sqft.com/here-are-the-library-books-new-yorkers-borrowed-most-in-2026/",
     "https://bushwickdaily.com/news/sen-roxanne-persaud-secures-100000-for-center-for-brooklyn-history/",
     "https://www.amny.com/entertainment/arts-entertainment/2026-top-books-that-new-yorkers-checked-out/"
+   ]
+  },
+  {
+   "term": "queens public library",
+   "district_guess": "QN1",
+   "signal_count_7d": 6,
+   "first_seen": "2026-12-22T16:10:27Z",
+   "sample_links": [
+    "https://www.6sqft.com/here-are-the-library-books-new-yorkers-borrowed-most-in-2026/",
+    "https://www.amny.com/entertainment/arts-entertainment/2026-top-books-that-new-yorkers-checked-out/",
+    "https://qns.com/2026/12/menin-lee-city-council-2026/"
+   ]
+  },
+  {
+   "term": "madison square garden",
+   "district_guess": "SI1",
+   "signal_count_7d": 6,
+   "first_seen": "2026-12-22T16:45:05Z",
+   "sample_links": [
+    "https://www.silive.com/tv/2026/12/how-to-watch-knicks-vs-spurs-nba-on-christmas-day-for-free.html",
+    "https://www.amny.com/lifestyle/style/nike-unveils-new-world-of-athletes-collection-in-madison-square-garden/",
+    "https://bsky.app/profile/mlapinski.bsky.social/post/3n5p6huokvk2t"
    ]
   },
   {
@@ -35,25 +57,25 @@
    ]
   },
   {
-   "term": "queens public library",
-   "district_guess": "QN1",
+   "term": "dekalb ave",
+   "district_guess": "BK4",
    "signal_count_7d": 5,
-   "first_seen": "2026-12-22T16:10:27Z",
+   "first_seen": "2026-12-22T12:30:43Z",
    "sample_links": [
-    "https://qns.com/2026/12/south-hollis-christmas-toy-drive/",
-    "https://www.6sqft.com/here-are-the-library-books-new-yorkers-borrowed-most-in-2026/",
-    "https://www.amny.com/entertainment/arts-entertainment/2026-top-books-that-new-yorkers-checked-out/"
+    "https://bushwickdaily.com/news/mta-sets-all-time-record-with-1000th-subway-track-panel-of-2026-on-midwoods-elevated-f-line/",
+    "https://www.change.org/p/revise-the-lafayette-avenue-and-dekalb-ave-bus-bike-lane-plan-before-implementation",
+    "https://newyorkyimby.com/2026/12/new-rendering-revealed-for-481-dekalb-avenue-in-clinton-hill-brooklyn.html"
    ]
   },
   {
-   "term": "madison square garden",
-   "district_guess": "SI1",
+   "term": "rockaway beach",
+   "district_guess": "QN14",
    "signal_count_7d": 5,
-   "first_seen": "2026-12-22T16:45:05Z",
+   "first_seen": "2026-12-22T13:00:07Z",
    "sample_links": [
-    "https://bsky.app/profile/spacemonkeyx.bsky.social/post/3n5dppruf4c2g",
-    "https://www.silive.com/tv/2026/12/how-to-watch-knicks-vs-spurs-nba-on-christmas-day-for-free.html",
-    "https://www.amny.com/lifestyle/style/nike-unveils-new-world-of-athletes-collection-in-madison-square-garden/"
+    "https://qns.com/2026/12/a-high-speed-train-to-the-plane-that-almost-ran-through-forest-park-our-neighborhood-the-way-it-was/",
+    "https://newyorkyimby.com/2026/12/renovation-complete-for-hammel-community-center-at-81-14-rockaway-beach-boulevard-in-rockaway-beach-queens.html",
+    "https://qns.com/2026/12/renovation-hammel-community-center-rockaway-beach/"
    ]
   }
  ]
