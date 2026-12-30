@@ -1,44 +1,55 @@
 {
- "generated_at": "2026-12-29T18:48:57Z",
+ "generated_at": "2026-12-30T22:51:51Z",
  "items": [
+  {
+   "term": "york public library",
+   "district_guess": "MN7",
+   "signal_count_7d": 8,
+   "first_seen": "2026-12-23T10:13:24Z",
+   "sample_links": [
+    "https://www.amny.com/entertainment/arts-entertainment/2026-top-books-that-new-yorkers-checked-out/",
+    "https://www.bxtimes.com/bronxsmart-makes-finding-local-resources-easier/",
+    "https://www.westsiderag.com/2026/12/30/an-upper-west-side-post-grads-guide-to-work-from-home-coffee-shops-and-libaries"
+   ]
+  },
   {
    "term": "supreme court",
    "district_guess": "SI1",
-   "signal_count_7d": 9,
-   "first_seen": "2026-12-22T17:34:31Z",
+   "signal_count_7d": 8,
+   "first_seen": "2026-12-23T10:38:00Z",
    "sample_links": [
-    "https://www.silive.com/nation/2026/12/what-happens-if-someone-illegally-downloads-music-using-your-home-internet-connection.html",
     "https://www.harlemworldmagazine.com/hud-asks-supreme-court-to-allow-homelessness-overhaul-from-harlem-to-hollywood/",
-    "https://queensledger.com/2026/12/29/how-to-file-for-divorce-in-queens/"
+    "https://queensledger.com/2026/12/29/how-to-file-for-divorce-in-queens/",
+    "https://www.amny.com/law/court-of-appeals-police-leeway-stop-drivers-covering-license-plate/"
    ]
   },
   {
    "term": "madison square garden",
-   "district_guess": "SI1",
-   "signal_count_7d": 7,
-   "first_seen": "2026-12-22T16:45:05Z",
+   "district_guess": "MN7",
+   "signal_count_7d": 8,
+   "first_seen": "2026-12-23T13:00:57Z",
    "sample_links": [
-    "https://www.amny.com/lifestyle/style/nike-unveils-new-world-of-athletes-collection-in-madison-square-garden/",
-    "https://bsky.app/profile/mlapinski.bsky.social/post/3n5p6huokvk2t",
-    "https://qns.com/2026/12/sports-beat-professional-bull-riders-return-to-madison-square-garden/"
+    "https://qns.com/2026/12/sports-beat-professional-bull-riders-return-to-madison-square-garden/",
+    "https://www.westsiderag.com/2026/12/30/top-ten-most-read-west-side-rag-stories-of-2026",
+    "https://www.silive.com/betting/2026/12/experts-release-knicks-vs-jazz-prediction-as-new-york-looks-for-revenge-in-utah.html"
    ]
   },
   {
-   "term": "york public library",
-   "district_guess": "MN9",
-   "signal_count_7d": 7,
-   "first_seen": "2026-12-23T10:13:24Z",
+   "term": "prospect park",
+   "district_guess": "MN1",
+   "signal_count_7d": 5,
+   "first_seen": "2026-12-23T10:14:43Z",
    "sample_links": [
-    "https://www.6sqft.com/here-are-the-library-books-new-yorkers-borrowed-most-in-2026/",
-    "https://www.amny.com/entertainment/arts-entertainment/2026-top-books-that-new-yorkers-checked-out/",
-    "https://www.bxtimes.com/bronxsmart-makes-finding-local-resources-easier/"
+    "https://tribecacitizen.com/2026/12/29/nosy-neighbor-where-can-dogs-be-off-leash-in-the-neighborhood/",
+    "https://www.brooklynpaper.com/new-years-eve-brooklyn-events-december-31/",
+    "https://www.bkreader.com/lifestyle-culture/where-to-see-fireworks-across-brooklyn-this-new-years-eve-13179813"
    ]
   },
   {
    "term": "brooklyn public library",
    "district_guess": "BK6",
-   "signal_count_7d": 6,
-   "first_seen": "2026-12-22T09:44:37Z",
+   "signal_count_7d": 5,
+   "first_seen": "2026-12-23T16:35:17Z",
    "sample_links": [
     "https://www.6sqft.com/here-are-the-library-books-new-yorkers-borrowed-most-in-2026/",
     "https://bushwickdaily.com/news/sen-roxanne-persaud-secures-100000-for-center-for-brooklyn-history/",
@@ -46,47 +57,25 @@
    ]
   },
   {
-   "term": "prospect park",
-   "district_guess": "MN1",
-   "signal_count_7d": 5,
-   "first_seen": "2026-12-22T09:56:45Z",
-   "sample_links": [
-    "https://bushwickdaily.com/news/mta-adds-overnight-new-years-eve-service-on-15-subway-lines-and-14-extra-lirr-trains/",
-    "https://tribecacitizen.com/2026/12/29/nosy-neighbor-where-can-dogs-be-off-leash-in-the-neighborhood/",
-    "https://www.brooklynpaper.com/new-years-eve-brooklyn-events-december-31/"
-   ]
-  },
-  {
    "term": "dekalb ave",
    "district_guess": "BK4",
    "signal_count_7d": 5,
-   "first_seen": "2026-12-22T12:30:43Z",
+   "first_seen": "2026-12-23T17:46:03Z",
    "sample_links": [
-    "https://bushwickdaily.com/news/mta-sets-all-time-record-with-1000th-subway-track-panel-of-2026-on-midwoods-elevated-f-line/",
     "https://www.change.org/p/revise-the-lafayette-avenue-and-dekalb-ave-bus-bike-lane-plan-before-implementation",
-    "https://newyorkyimby.com/2026/12/new-rendering-revealed-for-481-dekalb-avenue-in-clinton-hill-brooklyn.html"
+    "https://newyorkyimby.com/2026/12/new-rendering-revealed-for-481-dekalb-avenue-in-clinton-hill-brooklyn.html",
+    "https://gothamist.com/news/new-york-city-department-of-transportations-plans-to-create-bus-and-cyclist-only-traffic-lanes-on-two-busy-brooklyn-avenues-are-getting-pushback-from-neighbors-who-claim-the-project-is-unfairly-costing-them-treasured-parking-spaces-in-front-of-their-bed"
    ]
   },
   {
-   "term": "rockaway beach",
-   "district_guess": "QN14",
+   "term": "lincoln center",
+   "district_guess": "MN7",
    "signal_count_7d": 5,
-   "first_seen": "2026-12-22T13:00:07Z",
+   "first_seen": "2026-12-25T14:40:00Z",
    "sample_links": [
-    "https://qns.com/2026/12/a-high-speed-train-to-the-plane-that-almost-ran-through-forest-park-our-neighborhood-the-way-it-was/",
-    "https://newyorkyimby.com/2026/12/renovation-complete-for-hammel-community-center-at-81-14-rockaway-beach-boulevard-in-rockaway-beach-queens.html",
-    "https://qns.com/2026/12/renovation-hammel-community-center-rockaway-beach/"
-   ]
-  },
-  {
-   "term": "queens public library",
-   "district_guess": "QN1",
-   "signal_count_7d": 5,
-   "first_seen": "2026-12-22T16:10:27Z",
-   "sample_links": [
-    "https://qns.com/2026/12/south-hollis-christmas-toy-drive/",
-    "https://www.6sqft.com/here-are-the-library-books-new-yorkers-borrowed-most-in-2026/",
-    "https://www.amny.com/entertainment/arts-entertainment/2026-top-books-that-new-yorkers-checked-out/"
+    "https://bushwickdaily.com/music/holly-hyun-choi-makes-ny-philharmonic-debut-at-lunar-new-year-concert/",
+    "https://www.amny.com/opinion/high-school-artists-ai-new-york-listen/",
+    "https://bushwickdaily.com/news/gospel-pioneer-thomas-dorsey-musical-gets-free-lincoln-center-reading-jan-20/"
    ]
   }
  ]
