@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-30T22:51:51Z",
+ "generated_at": "2026-12-31T18:42:16Z",
  "items": [
   {
    "term": "york public library",
    "district_guess": "MN7",
-   "signal_count_7d": 8,
-   "first_seen": "2026-12-23T10:13:24Z",
+   "signal_count_7d": 7,
+   "first_seen": "2026-12-24T01:11:37Z",
    "sample_links": [
     "https://www.amny.com/entertainment/arts-entertainment/2026-top-books-that-new-yorkers-checked-out/",
     "https://www.bxtimes.com/bronxsmart-makes-finding-local-resources-easier/",
@@ -13,21 +13,21 @@
    ]
   },
   {
-   "term": "supreme court",
-   "district_guess": "SI1",
-   "signal_count_7d": 8,
-   "first_seen": "2026-12-23T10:38:00Z",
+   "term": "lincoln center",
+   "district_guess": "MN7",
+   "signal_count_7d": 6,
+   "first_seen": "2026-12-25T14:40:00Z",
    "sample_links": [
-    "https://www.harlemworldmagazine.com/hud-asks-supreme-court-to-allow-homelessness-overhaul-from-harlem-to-hollywood/",
-    "https://queensledger.com/2026/12/29/how-to-file-for-divorce-in-queens/",
-    "https://www.amny.com/law/court-of-appeals-police-leeway-stop-drivers-covering-license-plate/"
+    "https://www.amny.com/opinion/high-school-artists-ai-new-york-listen/",
+    "https://bushwickdaily.com/news/gospel-pioneer-thomas-dorsey-musical-gets-free-lincoln-center-reading-jan-20/",
+    "https://www.amny.com/entertainment/broadway/2027-preview-broadway-off-broadway-shows/"
    ]
   },
   {
    "term": "madison square garden",
    "district_guess": "MN7",
-   "signal_count_7d": 8,
-   "first_seen": "2026-12-23T13:00:57Z",
+   "signal_count_7d": 6,
+   "first_seen": "2026-12-25T15:00:00Z",
    "sample_links": [
     "https://qns.com/2026/12/sports-beat-professional-bull-riders-return-to-madison-square-garden/",
     "https://www.westsiderag.com/2026/12/30/top-ten-most-read-west-side-rag-stories-of-2026",
@@ -35,47 +35,36 @@
    ]
   },
   {
-   "term": "prospect park",
-   "district_guess": "MN1",
+   "term": "supreme court",
+   "district_guess": "MN9",
    "signal_count_7d": 5,
-   "first_seen": "2026-12-23T10:14:43Z",
+   "first_seen": "2026-12-24T05:00:00Z",
    "sample_links": [
-    "https://tribecacitizen.com/2026/12/29/nosy-neighbor-where-can-dogs-be-off-leash-in-the-neighborhood/",
-    "https://www.brooklynpaper.com/new-years-eve-brooklyn-events-december-31/",
-    "https://www.bkreader.com/lifestyle-culture/where-to-see-fireworks-across-brooklyn-this-new-years-eve-13179813"
+    "https://www.harlemworldmagazine.com/hud-asks-supreme-court-to-allow-homelessness-overhaul-from-harlem-to-hollywood/",
+    "https://queensledger.com/2026/12/29/how-to-file-for-divorce-in-queens/",
+    "https://www.silive.com/nation/2026/12/trump-asks-supreme-court-to-intervene-in-4-billion-homelessness-funding-battle.html"
    ]
   },
   {
-   "term": "brooklyn public library",
-   "district_guess": "BK6",
+   "term": "sixth ave",
+   "district_guess": "MN5",
    "signal_count_7d": 5,
-   "first_seen": "2026-12-23T16:35:17Z",
+   "first_seen": "2026-12-24T10:58:59Z",
    "sample_links": [
-    "https://www.6sqft.com/here-are-the-library-books-new-yorkers-borrowed-most-in-2026/",
-    "https://bushwickdaily.com/news/sen-roxanne-persaud-secures-100000-for-center-for-brooklyn-history/",
-    "https://www.amny.com/entertainment/arts-entertainment/2026-top-books-that-new-yorkers-checked-out/"
+    "https://www.brooklynpaper.com/72-year-old-woman-critically-injured-box-truck-sunset-park/",
+    "https://nypost.com/2026/12/29/us-news/heres-when-worst-ever-nycs-rockefeller-center-pedestrian-chaos-will-end/",
+    "https://www.6sqft.com/announcing-6sqfts-2026-building-of-the-year/"
    ]
   },
   {
-   "term": "dekalb ave",
-   "district_guess": "BK4",
+   "term": "rockaway beach",
+   "district_guess": "QN14",
    "signal_count_7d": 5,
-   "first_seen": "2026-12-23T17:46:03Z",
+   "first_seen": "2026-12-26T15:00:32Z",
    "sample_links": [
-    "https://www.change.org/p/revise-the-lafayette-avenue-and-dekalb-ave-bus-bike-lane-plan-before-implementation",
-    "https://newyorkyimby.com/2026/12/new-rendering-revealed-for-481-dekalb-avenue-in-clinton-hill-brooklyn.html",
-    "https://gothamist.com/news/new-york-city-department-of-transportations-plans-to-create-bus-and-cyclist-only-traffic-lanes-on-two-busy-brooklyn-avenues-are-getting-pushback-from-neighbors-who-claim-the-project-is-unfairly-costing-them-treasured-parking-spaces-in-front-of-their-bed"
-   ]
-  },
-  {
-   "term": "lincoln center",
-   "district_guess": "MN7",
-   "signal_count_7d": 5,
-   "first_seen": "2026-12-25T14:40:00Z",
-   "sample_links": [
-    "https://bushwickdaily.com/music/holly-hyun-choi-makes-ny-philharmonic-debut-at-lunar-new-year-concert/",
-    "https://www.amny.com/opinion/high-school-artists-ai-new-york-listen/",
-    "https://bushwickdaily.com/news/gospel-pioneer-thomas-dorsey-musical-gets-free-lincoln-center-reading-jan-20/"
+    "https://qns.com/2026/12/renovation-hammel-community-center-rockaway-beach/",
+    "https://www.rockawave.com/articles/santa-claus-makes-special-delivery-at-100th-precinct/",
+    "https://www.rockawave.com/articles/dayton-towers-fire-leaves-familys-home-severely-damaged/"
    ]
   }
  ]
