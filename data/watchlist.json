@@ -1,28 +1,6 @@
 {
- "generated_at": "2026-12-31T18:42:16Z",
+ "generated_at": "2027-01-01T18:50:42Z",
  "items": [
-  {
-   "term": "york public library",
-   "district_guess": "MN7",
-   "signal_count_7d": 7,
-   "first_seen": "2026-12-24T01:11:37Z",
-   "sample_links": [
-    "https://www.amny.com/entertainment/arts-entertainment/2026-top-books-that-new-yorkers-checked-out/",
-    "https://www.bxtimes.com/bronxsmart-makes-finding-local-resources-easier/",
-    "https://www.westsiderag.com/2026/12/30/an-upper-west-side-post-grads-guide-to-work-from-home-coffee-shops-and-libaries"
-   ]
-  },
-  {
-   "term": "lincoln center",
-   "district_guess": "MN7",
-   "signal_count_7d": 6,
-   "first_seen": "2026-12-25T14:40:00Z",
-   "sample_links": [
-    "https://www.amny.com/opinion/high-school-artists-ai-new-york-listen/",
-    "https://bushwickdaily.com/news/gospel-pioneer-thomas-dorsey-musical-gets-free-lincoln-center-reading-jan-20/",
-    "https://www.amny.com/entertainment/broadway/2027-preview-broadway-off-broadway-shows/"
-   ]
-  },
   {
    "term": "madison square garden",
    "district_guess": "MN7",
@@ -35,36 +13,36 @@
    ]
   },
   {
-   "term": "supreme court",
-   "district_guess": "MN9",
-   "signal_count_7d": 5,
-   "first_seen": "2026-12-24T05:00:00Z",
-   "sample_links": [
-    "https://www.harlemworldmagazine.com/hud-asks-supreme-court-to-allow-homelessness-overhaul-from-harlem-to-hollywood/",
-    "https://queensledger.com/2026/12/29/how-to-file-for-divorce-in-queens/",
-    "https://www.silive.com/nation/2026/12/trump-asks-supreme-court-to-intervene-in-4-billion-homelessness-funding-battle.html"
-   ]
-  },
-  {
-   "term": "sixth ave",
-   "district_guess": "MN5",
-   "signal_count_7d": 5,
-   "first_seen": "2026-12-24T10:58:59Z",
-   "sample_links": [
-    "https://www.brooklynpaper.com/72-year-old-woman-critically-injured-box-truck-sunset-park/",
-    "https://nypost.com/2026/12/29/us-news/heres-when-worst-ever-nycs-rockefeller-center-pedestrian-chaos-will-end/",
-    "https://www.6sqft.com/announcing-6sqfts-2026-building-of-the-year/"
-   ]
-  },
-  {
    "term": "rockaway beach",
    "district_guess": "QN14",
-   "signal_count_7d": 5,
+   "signal_count_7d": 6,
    "first_seen": "2026-12-26T15:00:32Z",
    "sample_links": [
-    "https://qns.com/2026/12/renovation-hammel-community-center-rockaway-beach/",
     "https://www.rockawave.com/articles/santa-claus-makes-special-delivery-at-100th-precinct/",
-    "https://www.rockawave.com/articles/dayton-towers-fire-leaves-familys-home-severely-damaged/"
+    "https://www.rockawave.com/articles/dayton-towers-fire-leaves-familys-home-severely-damaged/",
+    "https://www.rockawave.com/articles/rockaway-fridays-with-the-wave-on-thursday-happy-new-year/"
+   ]
+  },
+  {
+   "term": "lincoln center",
+   "district_guess": "MN7",
+   "signal_count_7d": 5,
+   "first_seen": "2026-12-25T14:40:00Z",
+   "sample_links": [
+    "https://bushwickdaily.com/music/holly-hyun-choi-makes-ny-philharmonic-debut-at-lunar-new-year-concert/",
+    "https://www.amny.com/opinion/high-school-artists-ai-new-york-listen/",
+    "https://bushwickdaily.com/news/gospel-pioneer-thomas-dorsey-musical-gets-free-lincoln-center-reading-jan-20/"
+   ]
+  },
+  {
+   "term": "rockaway beach blvd",
+   "district_guess": "QN14",
+   "signal_count_7d": 5,
+   "first_seen": "2026-12-27T12:00:56Z",
+   "sample_links": [
+    "https://www.rockawave.com/articles/letters-12-31-26/",
+    "https://www.rockawave.com/articles/editorial-rockaways-new-years-resolution-fix-our-flooding-problem/",
+    "https://newyorkyimby.com/2027/01/housing-lottery-launches-for-53-06-rockaway-beach-boulevard-in-far-rockaway-queens.html"
    ]
   }
  ]
